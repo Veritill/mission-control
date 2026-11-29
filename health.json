@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T01:33:18.985Z",
+  "at": "2026-11-29T09:21:44.408Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -104,33 +104,41 @@
       "repeated": true
     },
     {
+      "level": "warn",
+      "text": "needs you: #3227 was parked by build-health over a day ago (runs kept quitting on it) and nobody decided: status:ready to resume, or close it"
+    },
+    {
       "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
       "level": "warn",
-      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.33)",
+      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.44)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 32.77,
-    "railwayProjected": 97.33,
+    "railwayMonthToDate": 33.24,
+    "railwayProjected": 97.44,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-29T01:33:16.939Z",
+    "at": "2026-11-29T09:21:40.393Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 364,
+      "hits": 367,
       "misses": 7,
       "hydrations": 3
     },
@@ -172,7 +180,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-11-29T01:33:16.728Z",
+    "at": "2026-11-29T09:21:40.184Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -189,16 +197,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 1271,
+      "ageMin": 1739,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 1271
+      "lastGoodAgeMin": 1739
     },
     "web": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 1271,
+      "ageMin": 1739,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 1271
+      "lastGoodAgeMin": 1739
     }
   },
   "prRerun": {},
@@ -209,7 +217,7 @@
     },
     "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
       "since": "2026-11-28T04:20:50.755Z",
-      "escalated": false
+      "escalated": true
     },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
@@ -217,10 +225,14 @@
     },
     "CHAIN is empty while line \"#ad-#. ## M Data Hub slice #, piece #c, part # of #: ": {
       "since": "2026-11-28T04:20:50.755Z",
-      "escalated": false
+      "escalated": true
     },
     "SOLO is empty while line \"#b. ## M Wholesale # part #: Owed to you e#e, held cre": {
       "since": "2026-11-28T04:20:50.755Z",
+      "escalated": true
+    },
+    "needs you: ## was parked by build-health over a day ago (runs kept quitting on i": {
+      "since": "2026-11-29T09:21:04.927Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -228,5 +240,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-11-28T04:20:50.755Z"
+  "supervisorWokeAt": "2026-11-29T09:21:04.927Z"
 }
