@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T09:21:44.408Z",
+  "at": "2026-11-29T18:11:37.566Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 1,
+      "busyMin": 1,
+      "waitMin": 6,
+      "busyPct": 1
     },
     "planner": {
       "runs": 0,
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -105,7 +105,8 @@
     },
     {
       "level": "warn",
-      "text": "needs you: #3227 was parked by build-health over a day ago (runs kept quitting on it) and nobody decided: status:ready to resume, or close it"
+      "text": "needs you: #3227 was parked by build-health over a day ago (runs kept quitting on it) and nobody decided: status:ready to resume, or close it",
+      "repeated": true
     },
     {
       "level": "info",
@@ -113,29 +114,25 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.44)",
+      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.18)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 33.24,
-    "railwayProjected": 97.44,
+    "railwayMonthToDate": 33.68,
+    "railwayProjected": 97.18,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-29T09:21:40.393Z",
+    "at": "2026-11-29T18:11:35.413Z",
     "tenantContext": {
       "entries": 1,
       "hits": 367,
@@ -148,8 +145,8 @@
       "misses": 2
     },
     "derived": {
-      "hits": 57,
-      "misses": 29,
+      "hits": 64,
+      "misses": 42,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -169,18 +166,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-28T20:30:37.082Z",
+      "checkedAt": "2026-11-29T09:21:40.720Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-28T20:30:37.197Z",
+      "checkedAt": "2026-11-29T09:21:40.847Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-11-29T09:21:40.184Z",
+    "at": "2026-11-29T18:11:35.194Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -197,16 +194,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 1739,
+      "ageMin": 2269,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 1739
+      "lastGoodAgeMin": 2269
     },
     "web": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 1739,
+      "ageMin": 2269,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 1739
+      "lastGoodAgeMin": 2269
     }
   },
   "prRerun": {},
