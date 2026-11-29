@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T18:11:37.566Z",
+  "at": "2026-11-29T19:40:32.077Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -10,8 +10,8 @@
     },
     "core": {
       "runs": 1,
-      "busyMin": 1,
-      "waitMin": 6,
+      "busyMin": 0,
+      "waitMin": 0,
       "busyPct": 1
     },
     "planner": {
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 45,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 37
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -80,22 +80,8 @@
       "repeated": true
     },
     {
-      "level": "fixed",
-      "text": "lane chain had 2 ready task(s) 30+ min old and an idle runner: woke it"
-    },
-    {
-      "level": "warn",
-      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3229 — nothing builds them until a line names them",
-      "repeated": true
-    },
-    {
       "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
-      "repeated": true
-    },
-    {
-      "level": "warn",
-      "text": "CHAIN is empty while line \"131ad-4. #3208 M Data Hub slice 4, piece 3c, part 2 of 2: th...\" is eligible (#3208: open, after items closed, no PR): Core's hand-out skipped it",
       "repeated": true
     },
     {
@@ -114,7 +100,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.18)",
+      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.37)",
       "repeated": true
     },
     {
@@ -126,13 +112,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 33.68,
-    "railwayProjected": 97.18,
+    "railwayMonthToDate": 33.9,
+    "railwayProjected": 97.37,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-29T18:11:35.413Z",
+    "at": "2026-11-29T19:40:29.891Z",
     "tenantContext": {
       "entries": 1,
       "hits": 367,
@@ -166,18 +152,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-29T09:21:40.720Z",
+      "checkedAt": "2026-11-29T18:11:35.787Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-29T09:21:40.847Z",
+      "checkedAt": "2026-11-29T18:11:35.925Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-11-29T18:11:35.194Z",
+    "at": "2026-11-29T19:40:29.661Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -194,16 +180,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 2269,
+      "ageMin": 2358,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 2269
+      "lastGoodAgeMin": 2358
     },
     "web": {
       "status": "SUCCESS",
       "sha": "9c981f9",
-      "ageMin": 2269,
+      "ageMin": 2358,
       "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 2269
+      "lastGoodAgeMin": 2358
     }
   },
   "prRerun": {},
@@ -212,16 +198,8 @@
       "since": "2026-11-21T01:05:46.764Z",
       "escalated": true
     },
-    "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
-      "since": "2026-11-28T04:20:50.755Z",
-      "escalated": true
-    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
-      "escalated": true
-    },
-    "CHAIN is empty while line \"#ad-#. ## M Data Hub slice #, piece #c, part # of #: ": {
-      "since": "2026-11-28T04:20:50.755Z",
       "escalated": true
     },
     "SOLO is empty while line \"#b. ## M Wholesale # part #: Owed to you e#e, held cre": {
