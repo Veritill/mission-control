@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T19:40:32.077Z",
+  "at": "2026-11-29T20:50:57.010Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 1,
+      "runs": 0,
       "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -22,9 +22,9 @@
     },
     "ci": {
       "runs": 1,
-      "busyMin": 45,
+      "busyMin": 46,
       "waitMin": 0,
-      "busyPct": 37
+      "busyPct": 39
     }
   },
   "queue": {
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,8 +76,12 @@
   "findings": [
     {
       "level": "warn",
-      "text": "2 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
       "repeated": true
+    },
+    {
+      "level": "fixed",
+      "text": "lane chain had 2 ready task(s) 30+ min old and an idle runner: woke it"
     },
     {
       "level": "warn",
@@ -86,13 +90,7 @@
     },
     {
       "level": "warn",
-      "text": "SOLO is empty while line \"197b. #2930 M Wholesale 7 part 3: Owed to you e2e, held cred...\" is eligible (#2930: open, after items closed, no PR): Core's hand-out skipped it",
-      "repeated": true
-    },
-    {
-      "level": "warn",
-      "text": "needs you: #3227 was parked by build-health over a day ago (runs kept quitting on it) and nobody decided: status:ready to resume, or close it",
-      "repeated": true
+      "text": "CHAIN is empty while line \"131ad-4. #3208 M Data Hub slice 4, piece 3c, part 2 of 2: th...\" is eligible (#3208: open, after items closed, no PR): Core's hand-out skipped it"
     },
     {
       "level": "info",
@@ -100,25 +98,29 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $297 exceeds the $250 budget (Railway projected $97.37)",
+      "text": "projected development cost $298 exceeds the $250 budget (Railway projected $97.69)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 33.9,
-    "railwayProjected": 97.37,
+    "railwayMonthToDate": 34.18,
+    "railwayProjected": 97.69,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-29T19:40:29.891Z",
+    "at": "2026-11-29T20:50:52.308Z",
     "tenantContext": {
       "entries": 1,
       "hits": 367,
@@ -158,12 +160,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-29T18:11:35.925Z",
+      "checkedAt": "2026-11-29T19:57:22.545Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-11-29T19:40:29.661Z",
+    "at": "2026-11-29T20:50:52.087Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -179,17 +181,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "9c981f9",
-      "ageMin": 2358,
-      "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 2358
+      "sha": "666fc45",
+      "ageMin": 54,
+      "lastGoodSha": "666fc45",
+      "lastGoodAgeMin": 54
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "9c981f9",
-      "ageMin": 2358,
-      "lastGoodSha": "9c981f9",
-      "lastGoodAgeMin": 2358
+      "sha": "666fc45",
+      "ageMin": 54,
+      "lastGoodSha": "666fc45",
+      "lastGoodAgeMin": 54
     }
   },
   "prRerun": {},
@@ -202,12 +204,8 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
-    "SOLO is empty while line \"#b. ## M Wholesale # part #: Owed to you e#e, held cre": {
-      "since": "2026-11-28T04:20:50.755Z",
-      "escalated": true
-    },
-    "needs you: ## was parked by build-health over a day ago (runs kept quitting on i": {
-      "since": "2026-11-29T09:21:04.927Z",
+    "CHAIN is empty while line \"#ad-#. ## M Data Hub slice #, piece #c, part # of #: ": {
+      "since": "2026-11-29T20:50:17.848Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -215,5 +213,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-11-29T09:21:04.927Z"
+  "supervisorWokeAt": "2026-11-29T20:50:17.848Z"
 }
