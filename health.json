@@ -1,18 +1,18 @@
 {
-  "at": "2026-11-30T02:29:12.725Z",
+  "at": "2026-11-30T03:20:02.738Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 1,
-      "busyMin": 4,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 3
+      "busyPct": 1
     },
     "core": {
       "runs": 4,
-      "busyMin": 9,
-      "waitMin": 14,
-      "busyPct": 16
+      "busyMin": 8,
+      "waitMin": 3,
+      "busyPct": 13
     },
     "planner": {
       "runs": 0,
@@ -21,41 +21,41 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 51,
+      "runs": 3,
+      "busyMin": 47,
       "waitMin": 0,
-      "busyPct": 42
+      "busyPct": 26
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
       "name": "agent-runner-1",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "agent-runner-2",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "railway-noble",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "railway-noble-2",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "core-runner",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
@@ -65,8 +65,8 @@
     },
     {
       "name": "router-runner",
-      "online": true,
-      "busy": true
+      "online": false,
+      "busy": false
     }
   ],
   "conflicted": [],
@@ -76,11 +76,8 @@
   "findings": [
     {
       "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
-    },
-    {
-      "level": "fixed",
-      "text": "lane chain had 1 ready task(s) 30+ min old and an idle runner: woke it"
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "repeated": true
     },
     {
       "level": "warn",
@@ -92,12 +89,20 @@
       "text": "CHAIN is empty while line \"131af. #3136 M Data Hub slice 2: after the soak, delete the ...\" is eligible (#3136: open, after items closed, no PR): Core's hand-out skipped it"
     },
     {
+      "level": "warn",
+      "text": "SOLO is empty while line \"197b. #2930 M Wholesale 7 part 3: Owed to you e2e, held cred...\" is eligible (#2930: open, after items closed, no PR): Core's hand-out skipped it"
+    },
+    {
+      "level": "warn",
+      "text": "runner(s) offline: agent-runner-1, agent-runner-2, railway-noble, railway-noble-2, core-runner, router-runner"
+    },
+    {
       "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
       "level": "warn",
-      "text": "projected development cost $300 exceeds the $250 budget (Railway projected $99.58)",
+      "text": "projected development cost $300 exceeds the $250 budget (Railway projected $99.64)",
       "repeated": true
     },
     {
@@ -106,23 +111,23 @@
     },
     {
       "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
+      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 35.59,
-    "railwayProjected": 99.58,
+    "railwayMonthToDate": 35.78,
+    "railwayProjected": 99.64,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-30T02:29:08.443Z",
+    "at": "2026-11-30T03:19:58.387Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 367,
+      "hits": 370,
       "misses": 7,
       "hydrations": 3
     },
@@ -159,12 +164,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-30T01:47:34.805Z",
+      "checkedAt": "2026-11-30T02:40:51.930Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-11-30T02:29:08.225Z",
+    "at": "2026-11-30T03:19:58.156Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -180,17 +185,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "bef8190",
-      "ageMin": 42,
-      "lastGoodSha": "bef8190",
-      "lastGoodAgeMin": 42
+      "sha": "2465637",
+      "ageMin": 40,
+      "lastGoodSha": "2465637",
+      "lastGoodAgeMin": 40
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "bef8190",
-      "ageMin": 42,
-      "lastGoodSha": "bef8190",
-      "lastGoodAgeMin": 42
+      "sha": "2465637",
+      "ageMin": 40,
+      "lastGoodSha": "2465637",
+      "lastGoodAgeMin": 40
     }
   },
   "prRerun": {},
@@ -207,10 +212,18 @@
       "since": "2026-11-30T02:28:31.973Z",
       "escalated": false
     },
+    "SOLO is empty while line \"#b. ## M Wholesale # part #: Owed to you e#e, held cre": {
+      "since": "2026-11-30T03:19:29.323Z",
+      "escalated": false
+    },
+    "runner(s) offline: agent-runner-#, agent-runner-#, railway-noble, railway-noble-": {
+      "since": "2026-11-30T03:19:29.323Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-11-26T17:19:13.290Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-11-30T02:28:31.973Z"
+  "supervisorWokeAt": "2026-11-30T03:19:29.323Z"
 }
