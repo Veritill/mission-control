@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-01T16:34:21.372Z",
+  "at": "2026-12-01T20:11:53.611Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 4,
+      "busyMin": 48,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 40
     },
     "core": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 1
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -80,64 +80,56 @@
       "repeated": true
     },
     {
-      "level": "warn",
-      "text": "tenant-backup.yml last ran 14 h ago (over 12 h): GitHub dropped its cron, run it by hand"
-    },
-    {
       "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
       "level": "warn",
-      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $102.08)",
+      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.71)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 41.55,
-    "railwayProjected": 102.08,
+    "railwayMonthToDate": 41.84,
+    "railwayProjected": 101.71,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-01T16:34:16.967Z",
+    "at": "2026-12-01T20:11:50.730Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 447,
-      "misses": 7,
-      "hydrations": 3
+      "hits": 314,
+      "misses": 2,
+      "hydrations": 2
     },
     "platformContent": {
       "entries": 1,
-      "hits": 8,
-      "misses": 2
+      "hits": 1,
+      "misses": 1
     },
     "derived": {
-      "hits": 85,
-      "misses": 60,
+      "hits": 1,
+      "misses": 17,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
       "deadRows": 0
     },
     "requestContext": {
-      "onceHits": 10
+      "onceHits": 2
     },
     "edgePurge": {
-      "purges": 4,
-      "calls": 4,
-      "urls": 8,
+      "purges": 0,
+      "calls": 0,
+      "urls": 0,
       "failed": 0
     }
   },
@@ -145,7 +137,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-01T09:32:45.877Z",
+      "checkedAt": "2026-12-01T19:13:41.917Z",
       "error": null
     },
     "staging": {
@@ -156,7 +148,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-01T16:34:16.672Z",
+    "at": "2026-12-01T20:11:50.516Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "15cda2b",
-      "ageMin": 262,
+      "ageMin": 480,
       "lastGoodSha": "15cda2b",
-      "lastGoodAgeMin": 262
+      "lastGoodAgeMin": 480
     },
     "web": {
       "status": "SUCCESS",
       "sha": "15cda2b",
-      "ageMin": 262,
+      "ageMin": 480,
       "lastGoodSha": "15cda2b",
-      "lastGoodAgeMin": 262
+      "lastGoodAgeMin": 480
     }
   },
   "prRerun": {},
@@ -190,10 +182,6 @@
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
-    },
-    "tenant-backup.yml last ran # h ago (over # h): GitHub dropped its cron, run it b": {
-      "since": "2026-12-01T16:33:05.561Z",
-      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-11-26T17:19:13.290Z",
