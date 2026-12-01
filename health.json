@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-01T20:47:34.286Z",
+  "at": "2026-12-01T21:36:39.727Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 5,
-      "busyMin": 48,
-      "waitMin": 2,
-      "busyPct": 40
+      "runs": 3,
+      "busyMin": 8,
+      "waitMin": 0,
+      "busyPct": 7
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 6,
+      "busyMin": 18,
+      "waitMin": 21,
+      "busyPct": 31
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 9,
+      "runs": 2,
+      "busyMin": 15,
       "waitMin": 0,
-      "busyPct": 16
+      "busyPct": 26
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 58,
+      "runs": 9,
+      "busyMin": 44,
       "waitMin": 0,
-      "busyPct": 48
+      "busyPct": 37
     }
   },
   "queue": {
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -76,16 +76,12 @@
   "findings": [
     {
       "level": "warn",
-      "text": "#3269 is status:in-progress (lane chain) with no 🟢 note in 30 min, no PR and no lane run queued or running: nobody is on it"
-    },
-    {
-      "level": "warn",
-      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3265 — nothing builds them until a line names them"
-    },
-    {
-      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
+    },
+    {
+      "level": "warn",
+      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron, run it by hand"
     },
     {
       "level": "info",
@@ -93,7 +89,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.73)",
+      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $102.1)",
       "repeated": true
     },
     {
@@ -102,23 +98,23 @@
     },
     {
       "level": "fixed",
-      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 41.98,
-    "railwayProjected": 101.73,
+    "railwayMonthToDate": 42.27,
+    "railwayProjected": 102.1,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-01T20:47:30.539Z",
+    "at": "2026-12-01T21:36:35.894Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 340,
+      "hits": 343,
       "misses": 2,
       "hydrations": 2
     },
@@ -155,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-01T20:11:51.284Z",
+      "checkedAt": "2026-12-01T21:05:17.679Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-01T20:47:30.320Z",
+    "at": "2026-12-01T21:36:35.684Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -176,37 +172,33 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "15cda2b",
-      "ageMin": 516,
-      "lastGoodSha": "15cda2b",
-      "lastGoodAgeMin": 516
+      "sha": "9cd16b8",
+      "ageMin": 32,
+      "lastGoodSha": "9cd16b8",
+      "lastGoodAgeMin": 32
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "15cda2b",
-      "ageMin": 516,
-      "lastGoodSha": "15cda2b",
-      "lastGoodAgeMin": 516
+      "sha": "9cd16b8",
+      "ageMin": 32,
+      "lastGoodSha": "9cd16b8",
+      "lastGoodAgeMin": 32
     }
   },
   "prRerun": {},
   "warnSince": {
-    "## is status:in-progress (lane chain) with no 🟢 note in # min, no PR and no lan": {
-      "since": "2026-12-01T20:47:06.008Z",
-      "escalated": false
-    },
-    "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
-      "since": "2026-12-01T20:47:06.008Z",
-      "escalated": false
-    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
+    },
+    "nightly.yml last ran # h ago (over # h): GitHub dropped its cron, run it by hand": {
+      "since": "2026-12-01T21:36:00.915Z",
+      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-11-26T17:19:13.290Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-01T20:47:06.008Z"
+  "supervisorWokeAt": "2026-12-01T21:36:00.915Z"
 }
