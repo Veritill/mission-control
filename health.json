@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-01T11:13:35.380Z",
+  "at": "2026-12-01T12:09:35.750Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 2,
-      "waitMin": 0,
-      "busyPct": 1
-    },
-    "core": {
       "runs": 0,
       "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
+    },
+    "core": {
+      "runs": 3,
+      "busyMin": 17,
+      "waitMin": 12,
+      "busyPct": 28
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 51,
+      "runs": 2,
+      "busyMin": 54,
       "waitMin": 0,
-      "busyPct": 42
+      "busyPct": 45
     }
   },
   "queue": {
@@ -90,7 +90,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.98)",
+      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $102.13)",
       "repeated": true
     },
     {
@@ -102,13 +102,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 40.8,
-    "railwayProjected": 101.98,
+    "railwayMonthToDate": 41.02,
+    "railwayProjected": 102.13,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-01T11:13:32.892Z",
+    "at": "2026-12-01T12:09:32.675Z",
     "tenantContext": {
       "entries": 1,
       "hits": 447,
@@ -148,12 +148,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-01T09:32:45.955Z",
+      "checkedAt": "2026-12-01T11:18:32.534Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-01T11:13:32.682Z",
+    "at": "2026-12-01T12:09:32.453Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -169,17 +169,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "b51f056",
-      "ageMin": 1030,
-      "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 1030
+      "sha": "ce6fa8a",
+      "ageMin": 52,
+      "lastGoodSha": "ce6fa8a",
+      "lastGoodAgeMin": 52
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "b51f056",
-      "ageMin": 1030,
-      "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 1030
+      "sha": "ce6fa8a",
+      "ageMin": 52,
+      "lastGoodSha": "ce6fa8a",
+      "lastGoodAgeMin": 52
     }
   },
   "prRerun": {},
