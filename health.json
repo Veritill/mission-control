@@ -1,12 +1,12 @@
 {
-  "at": "2026-11-30T23:38:43.761Z",
+  "at": "2026-12-01T09:32:49.292Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 4,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 3
     },
     "core": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 2
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -75,8 +75,8 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "fixed",
-      "text": "1 pull request(s) green for 15+ min with no merge: woke Core"
+      "level": "warn",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
     },
     {
       "level": "warn",
@@ -85,36 +85,36 @@
     },
     {
       "level": "info",
-      "text": "174 agents runs today (over 120), but the largest same-item density is only 9 in any 15-minute window (dominant pair 9 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
       "level": "warn",
-      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $102.14)",
+      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.54)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 39.56,
-    "railwayProjected": 102.14,
+    "railwayMonthToDate": 40.4,
+    "railwayProjected": 101.54,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-11-30T23:38:41.603Z",
+    "at": "2026-12-01T09:32:45.528Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 438,
+      "hits": 447,
       "misses": 7,
       "hydrations": 3
     },
@@ -145,7 +145,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-11-30T15:07:35.465Z",
+      "checkedAt": "2026-11-30T23:38:41.954Z",
       "error": null
     },
     "staging": {
@@ -156,7 +156,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-11-30T23:38:41.368Z",
+    "at": "2026-12-01T09:32:45.298Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,20 +173,24 @@
     "api": {
       "status": "SUCCESS",
       "sha": "b51f056",
-      "ageMin": 335,
+      "ageMin": 929,
       "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 335
+      "lastGoodAgeMin": 929
     },
     "web": {
       "status": "SUCCESS",
       "sha": "b51f056",
-      "ageMin": 335,
+      "ageMin": 929,
       "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 335
+      "lastGoodAgeMin": 929
     }
   },
   "prRerun": {},
   "warnSince": {
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-01T09:32:08.175Z",
+      "escalated": false
+    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
@@ -196,5 +200,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-11-30T17:49:58.296Z"
+  "supervisorWokeAt": "2026-12-01T09:32:08.175Z"
 }
