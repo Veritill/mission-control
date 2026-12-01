@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-01T10:18:49.308Z",
+  "at": "2026-12-01T11:13:35.380Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 6,
+      "runs": 1,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 5
+      "busyPct": 1
     },
     "core": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 87,
+      "runs": 1,
+      "busyMin": 51,
       "waitMin": 0,
-      "busyPct": 72
+      "busyPct": 42
     }
   },
   "queue": {
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -76,7 +76,8 @@
   "findings": [
     {
       "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "repeated": true
     },
     {
       "level": "warn",
@@ -89,7 +90,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.7)",
+      "text": "projected development cost $302 exceeds the $250 budget (Railway projected $101.98)",
       "repeated": true
     },
     {
@@ -101,13 +102,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 40.59,
-    "railwayProjected": 101.7,
+    "railwayMonthToDate": 40.8,
+    "railwayProjected": 101.98,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-01T10:18:47.940Z",
+    "at": "2026-12-01T11:13:32.892Z",
     "tenantContext": {
       "entries": 1,
       "hits": 447,
@@ -152,7 +153,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-01T10:18:47.718Z",
+    "at": "2026-12-01T11:13:32.682Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -169,16 +170,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "b51f056",
-      "ageMin": 975,
+      "ageMin": 1030,
       "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 975
+      "lastGoodAgeMin": 1030
     },
     "web": {
       "status": "SUCCESS",
       "sha": "b51f056",
-      "ageMin": 975,
+      "ageMin": 1030,
       "lastGoodSha": "b51f056",
-      "lastGoodAgeMin": 975
+      "lastGoodAgeMin": 1030
     }
   },
   "prRerun": {},
