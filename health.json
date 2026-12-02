@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T03:42:58.076Z",
+  "at": "2026-12-02T04:28:30.836Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -10,9 +10,9 @@
     },
     "core": {
       "runs": 4,
-      "busyMin": 20,
-      "waitMin": 4,
-      "busyPct": 34
+      "busyMin": 9,
+      "waitMin": 5,
+      "busyPct": 15
     },
     "planner": {
       "runs": 0,
@@ -22,15 +22,15 @@
     },
     "ci": {
       "runs": 4,
-      "busyMin": 52,
+      "busyMin": 45,
       "waitMin": 0,
-      "busyPct": 43
+      "busyPct": 37
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 16,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -81,11 +81,7 @@
     },
     {
       "level": "warn",
-      "text": "CHAIN is empty while line \"131ao. #3240 S Data Hub slice 4: delete the old menu, prep-l...\" is eligible (#3240: open, after items closed, no PR): Core's hand-out skipped it"
-    },
-    {
-      "level": "warn",
-      "text": "main is RED (run 46779382995, failed: test) for 150 min — staging is not moving until a fix lands",
+      "text": "main is RED (run 46779382995, failed: test) for 196 min — staging is not moving until a fix lands",
       "repeated": true
     },
     {
@@ -94,7 +90,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $104.82)",
+      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $104.89)",
       "repeated": true
     },
     {
@@ -106,16 +102,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 44.47,
-    "railwayProjected": 104.82,
+    "railwayMonthToDate": 44.63,
+    "railwayProjected": 104.89,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T03:42:55.123Z",
+    "at": "2026-12-02T04:28:26.704Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 368,
+      "hits": 371,
       "misses": 2,
       "hydrations": 2
     },
@@ -152,12 +148,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T03:01:44.791Z",
+      "checkedAt": "2026-12-02T03:50:08.391Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T03:42:54.921Z",
+    "at": "2026-12-02T04:28:26.496Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,17 +169,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "766ab4c",
-      "ageMin": 42,
-      "lastGoodSha": "766ab4c",
-      "lastGoodAgeMin": 42
+      "sha": "f0e9b13",
+      "ageMin": 40,
+      "lastGoodSha": "f0e9b13",
+      "lastGoodAgeMin": 40
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "766ab4c",
-      "ageMin": 42,
-      "lastGoodSha": "766ab4c",
-      "lastGoodAgeMin": 42
+      "sha": "f0e9b13",
+      "ageMin": 40,
+      "lastGoodSha": "f0e9b13",
+      "lastGoodAgeMin": 40
     }
   },
   "prRerun": {},
@@ -191,10 +187,6 @@
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
-    },
-    "CHAIN is empty while line \"#ao. ## S Data Hub slice #: delete the old menu, prep": {
-      "since": "2026-12-02T03:00:21.637Z",
-      "escalated": false
     },
     "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
       "since": "2026-12-02T01:51:53.419Z",
