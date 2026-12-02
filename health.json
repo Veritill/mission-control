@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-01T23:14:31.290Z",
+  "at": "2026-12-02T00:04:31.838Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 45,
+      "runs": 1,
+      "busyMin": 3,
       "waitMin": 0,
-      "busyPct": 37
+      "busyPct": 3
     },
     "core": {
-      "runs": 10,
-      "busyMin": 36,
-      "waitMin": 18,
-      "busyPct": 60
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
-      "runs": 4,
-      "busyMin": 20,
-      "waitMin": 14,
-      "busyPct": 33
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 12,
-      "busyMin": 120,
+      "runs": 2,
+      "busyMin": 49,
       "waitMin": 0,
-      "busyPct": 100
+      "busyPct": 41
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 2,
-    "oldestQueuedMin": 66
+    "oldestQueuedMin": 94
   },
   "runners": [
     {
@@ -80,12 +80,8 @@
       "repeated": true
     },
     {
-      "level": "info",
-      "text": "167 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 41 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
       "level": "warn",
-      "text": "CI queue: 2 run(s) waiting 20+ min for label 'veritill' (longest 66 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+      "text": "CI queue: 2 run(s) waiting 20+ min for label 'veritill' (longest 94 min); every 'veritill' runner is online and busy — a backlog, not an outage"
     },
     {
       "level": "info",
@@ -93,32 +89,28 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $303 exceeds the $250 budget (Railway projected $103.2)",
+      "text": "projected development cost $304 exceeds the $250 budget (Railway projected $103.6)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 43,
-    "railwayProjected": 103.2,
+    "railwayMonthToDate": 43.36,
+    "railwayProjected": 103.6,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-01T23:14:25.547Z",
+    "at": "2026-12-02T00:04:28.349Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 350,
+      "hits": 353,
       "misses": 2,
       "hydrations": 2
     },
@@ -160,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-01T23:14:25.328Z",
+    "at": "2026-12-02T00:04:28.134Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -177,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "feb2793",
-      "ageMin": 17,
+      "ageMin": 67,
       "lastGoodSha": "feb2793",
-      "lastGoodAgeMin": 17
+      "lastGoodAgeMin": 67
     },
     "web": {
       "status": "SUCCESS",
       "sha": "feb2793",
-      "ageMin": 17,
+      "ageMin": 67,
       "lastGoodSha": "feb2793",
-      "lastGoodAgeMin": 17
+      "lastGoodAgeMin": 67
     }
   },
   "prRerun": {},
