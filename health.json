@@ -1,42 +1,42 @@
 {
-  "at": "2026-12-02T00:30:17.167Z",
+  "at": "2026-12-02T00:55:48.391Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 3,
+      "busyMin": 16,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 13
     },
     "core": {
-      "runs": 3,
-      "busyMin": 5,
-      "waitMin": 1,
-      "busyPct": 9
+      "runs": 7,
+      "busyMin": 13,
+      "waitMin": 4,
+      "busyPct": 21
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 7,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 11
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 2,
+      "runs": 7,
+      "busyMin": 80,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 66
     }
   },
   "queue": {
     "agentsQueued": 3,
-    "ciQueued": 0,
-    "oldestQueuedMin": 2
+    "ciQueued": 1,
+    "oldestQueuedMin": 23
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -80,33 +80,41 @@
       "repeated": true
     },
     {
+      "level": "warn",
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 23 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+    },
+    {
       "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
       "level": "warn",
-      "text": "projected development cost $304 exceeds the $250 budget (Railway projected $103.74)",
+      "text": "projected development cost $304 exceeds the $250 budget (Railway projected $103.96)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 43.52,
-    "railwayProjected": 103.74,
+    "railwayMonthToDate": 43.65,
+    "railwayProjected": 103.96,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T00:30:11.758Z",
+    "at": "2026-12-02T00:55:40.756Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 355,
+      "hits": 357,
       "misses": 2,
       "hydrations": 2
     },
@@ -143,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-01T22:57:55.747Z",
+      "checkedAt": "2026-12-02T00:36:21.210Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T00:30:11.549Z",
+    "at": "2026-12-02T00:55:40.552Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,17 +172,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "feb2793",
-      "ageMin": 93,
-      "lastGoodSha": "feb2793",
-      "lastGoodAgeMin": 93
+      "sha": "cc7319e",
+      "ageMin": 21,
+      "lastGoodSha": "cc7319e",
+      "lastGoodAgeMin": 21
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "feb2793",
-      "ageMin": 93,
-      "lastGoodSha": "feb2793",
-      "lastGoodAgeMin": 93
+      "sha": "cc7319e",
+      "ageMin": 21,
+      "lastGoodSha": "cc7319e",
+      "lastGoodAgeMin": 21
     }
   },
   "prRerun": {},
@@ -183,10 +191,14 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
+    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
+      "since": "2026-12-02T00:55:19.790Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-11-26T17:19:13.290Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-01T23:13:51.977Z"
+  "supervisorWokeAt": "2026-12-02T00:55:19.790Z"
 }
