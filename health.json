@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-02T00:55:48.391Z",
+  "at": "2026-12-02T01:52:21.275Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 16,
+      "runs": 1,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 13
+      "busyPct": 0
     },
     "core": {
-      "runs": 7,
-      "busyMin": 13,
-      "waitMin": 4,
-      "busyPct": 21
+      "runs": 2,
+      "busyMin": 3,
+      "waitMin": 9,
+      "busyPct": 6
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 7,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 11
+      "busyPct": 0
     },
     "ci": {
-      "runs": 7,
-      "busyMin": 80,
+      "runs": 4,
+      "busyMin": 43,
       "waitMin": 0,
-      "busyPct": 66
+      "busyPct": 36
     }
   },
   "queue": {
-    "agentsQueued": 3,
-    "ciQueued": 1,
-    "oldestQueuedMin": 23
+    "agentsQueued": 1,
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -81,7 +81,7 @@
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 23 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+      "text": "main is RED (run 46779382995, failed: test) for 39 min — staging is not moving until a fix lands"
     },
     {
       "level": "info",
@@ -89,7 +89,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $304 exceeds the $250 budget (Railway projected $103.96)",
+      "text": "projected development cost $304 exceeds the $250 budget (Railway projected $104.2)",
       "repeated": true
     },
     {
@@ -105,16 +105,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 43.65,
-    "railwayProjected": 103.96,
+    "railwayMonthToDate": 43.92,
+    "railwayProjected": 104.2,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T00:55:40.756Z",
+    "at": "2026-12-02T01:52:14.921Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 357,
+      "hits": 360,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T00:36:21.210Z",
+      "checkedAt": "2026-12-02T01:00:29.517Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T00:55:40.552Z",
+    "at": "2026-12-02T01:52:14.696Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -172,17 +172,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "cc7319e",
-      "ageMin": 21,
-      "lastGoodSha": "cc7319e",
-      "lastGoodAgeMin": 21
+      "sha": "cd078fd",
+      "ageMin": 53,
+      "lastGoodSha": "cd078fd",
+      "lastGoodAgeMin": 53
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "cc7319e",
-      "ageMin": 21,
-      "lastGoodSha": "cc7319e",
-      "lastGoodAgeMin": 21
+      "sha": "cd078fd",
+      "ageMin": 53,
+      "lastGoodSha": "cd078fd",
+      "lastGoodAgeMin": 53
     }
   },
   "prRerun": {},
@@ -191,8 +191,8 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
-    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
-      "since": "2026-12-02T00:55:19.790Z",
+    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
+      "since": "2026-12-02T01:51:53.419Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -200,5 +200,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-02T00:55:19.790Z"
+  "supervisorWokeAt": "2026-12-02T01:51:53.419Z"
 }
