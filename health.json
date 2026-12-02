@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-02T14:06:15.894Z",
+  "at": "2026-12-02T14:37:41.119Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 4,
-      "busyMin": 9,
+      "runs": 3,
+      "busyMin": 5,
       "waitMin": 0,
-      "busyPct": 7
+      "busyPct": 4
     },
     "core": {
-      "runs": 2,
-      "busyMin": 5,
-      "waitMin": 2,
-      "busyPct": 9
+      "runs": 3,
+      "busyMin": 4,
+      "waitMin": 0,
+      "busyPct": 7
     },
     "planner": {
       "runs": 1,
@@ -21,14 +21,14 @@
       "busyPct": 6
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 56,
+      "runs": 6,
+      "busyMin": 58,
       "waitMin": 0,
-      "busyPct": 31
+      "busyPct": 32
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -81,11 +81,11 @@
     },
     {
       "level": "info",
-      "text": "349 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 82 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "355 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 83 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $309 exceeds the $250 budget (Railway projected $108.8)",
+      "text": "projected development cost $309 exceeds the $250 budget (Railway projected $109.04)",
       "repeated": true
     },
     {
@@ -97,34 +97,34 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 48.11,
-    "railwayProjected": 108.8,
+    "railwayMonthToDate": 48.3,
+    "railwayProjected": 109.04,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T14:06:10.982Z",
+    "at": "2026-12-02T14:37:36.579Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 32,
+      "hits": 180,
       "misses": 1,
       "hydrations": 1
     },
     "platformContent": {
-      "entries": 0,
+      "entries": 1,
       "hits": 0,
-      "misses": 0
+      "misses": 1
     },
     "derived": {
       "hits": 0,
-      "misses": 0,
+      "misses": 7,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
       "deadRows": 0
     },
     "requestContext": {
-      "onceHits": 0
+      "onceHits": 1
     },
     "edgePurge": {
       "purges": 0,
@@ -143,12 +143,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T13:46:14.785Z",
+      "checkedAt": "2026-12-02T14:14:08.559Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T14:06:10.766Z",
+    "at": "2026-12-02T14:37:36.373Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,17 +164,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "0542b6d",
-      "ageMin": 21,
-      "lastGoodSha": "0542b6d",
-      "lastGoodAgeMin": 21
+      "sha": "5655e8d",
+      "ageMin": 25,
+      "lastGoodSha": "5655e8d",
+      "lastGoodAgeMin": 25
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "0542b6d",
-      "ageMin": 21,
-      "lastGoodSha": "0542b6d",
-      "lastGoodAgeMin": 21
+      "sha": "5655e8d",
+      "ageMin": 25,
+      "lastGoodSha": "5655e8d",
+      "lastGoodAgeMin": 25
     }
   },
   "prRerun": {},
