@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-02T10:39:40.081Z",
+  "at": "2026-12-02T11:15:39.992Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 3,
+      "runs": 4,
+      "busyMin": 13,
       "waitMin": 0,
-      "busyPct": 3
+      "busyPct": 11
     },
     "core": {
       "runs": 5,
@@ -15,22 +15,22 @@
       "busyPct": 29
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 9,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 14
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 29,
+      "runs": 7,
+      "busyMin": 41,
       "waitMin": 0,
-      "busyPct": 16
+      "busyPct": 23
     }
   },
   "queue": {
-    "agentsQueued": 1,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "agentsQueued": 4,
+    "ciQueued": 1,
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -75,12 +75,8 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "fixed",
-      "text": "lane solo had 2 ready task(s) 30+ min old and an idle runner: woke it"
-    },
-    {
       "level": "warn",
-      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3310, #3309 — nothing builds them until a line names them"
+      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3310 — nothing builds them until a line names them"
     },
     {
       "level": "warn",
@@ -89,32 +85,36 @@
     },
     {
       "level": "info",
-      "text": "263 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 78 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "287 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 82 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $308 exceeds the $250 budget (Railway projected $107.54)",
+      "text": "projected development cost $308 exceeds the $250 budget (Railway projected $107.56)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 46.91,
-    "railwayProjected": 107.54,
+    "railwayMonthToDate": 47.06,
+    "railwayProjected": 107.56,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T10:39:35.980Z",
+    "at": "2026-12-02T11:15:34.045Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 18,
+      "hits": 20,
       "misses": 1,
       "hydrations": 1
     },
@@ -151,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T10:33:46.816Z",
+      "checkedAt": "2026-12-02T10:39:56.845Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T10:39:35.758Z",
+    "at": "2026-12-02T11:15:33.830Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,24 +171,24 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "bd8461a",
-      "ageMin": 0,
-      "lastGoodSha": "6857dd0",
-      "lastGoodAgeMin": 6
+      "ageMin": 36,
+      "lastGoodSha": "bd8461a",
+      "lastGoodAgeMin": 36
     },
     "web": {
       "status": "SUCCESS",
       "sha": "bd8461a",
-      "ageMin": 0,
+      "ageMin": 36,
       "lastGoodSha": "bd8461a",
-      "lastGoodAgeMin": 0
+      "lastGoodAgeMin": 36
     }
   },
   "prRerun": {},
   "warnSince": {
-    "ready issue(s) with no line in docs/ops/lane-schedule.md: ##, ## — nothing build": {
-      "since": "2026-12-02T10:38:46.232Z",
+    "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
+      "since": "2026-12-02T11:14:53.560Z",
       "escalated": false
     },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
@@ -200,5 +200,5 @@
       "escalated": false
     }
   },
-  "supervisorWokeAt": "2026-12-02T10:11:49.193Z"
+  "supervisorWokeAt": "2026-12-02T11:14:53.560Z"
 }
