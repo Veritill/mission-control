@@ -1,52 +1,52 @@
 {
-  "at": "2026-12-02T08:44:30.832Z",
+  "at": "2026-12-02T09:19:03.115Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 31,
+      "runs": 4,
+      "busyMin": 26,
       "waitMin": 0,
-      "busyPct": 26
+      "busyPct": 21
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 7,
+      "busyMin": 24,
+      "waitMin": 4,
+      "busyPct": 39
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 1,
+      "busyMin": 8,
+      "waitMin": 3,
+      "busyPct": 13
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 66,
+      "runs": 6,
+      "busyMin": 52,
       "waitMin": 0,
-      "busyPct": 36
+      "busyPct": 29
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 11
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -56,12 +56,12 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,15 +81,11 @@
     },
     {
       "level": "info",
-      "text": "185 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 58 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "fixed",
-      "text": "main is red on e2e only (run 46832155374): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
+      "text": "213 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 67 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $307 exceeds the $250 budget (Railway projected $106.86)",
+      "text": "projected development cost $307 exceeds the $250 budget (Railway projected $107.06)",
       "repeated": true
     },
     {
@@ -101,16 +97,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 46.26,
-    "railwayProjected": 106.86,
+    "railwayMonthToDate": 46.5,
+    "railwayProjected": 107.06,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T08:44:25.317Z",
+    "at": "2026-12-02T09:18:57.074Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 10,
+      "hits": 13,
       "misses": 1,
       "hydrations": 1
     },
@@ -147,12 +143,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T07:28:57.247Z",
+      "checkedAt": "2026-12-02T09:08:28.025Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T08:44:25.105Z",
+    "at": "2026-12-02T09:18:56.794Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,17 +164,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "bd2f05b",
-      "ageMin": 76,
-      "lastGoodSha": "bd2f05b",
-      "lastGoodAgeMin": 76
+      "sha": "4d9c20f",
+      "ageMin": 11,
+      "lastGoodSha": "4d9c20f",
+      "lastGoodAgeMin": 11
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "bd2f05b",
-      "ageMin": 76,
-      "lastGoodSha": "bd2f05b",
-      "lastGoodAgeMin": 76
+      "sha": "4d9c20f",
+      "ageMin": 11,
+      "lastGoodSha": "4d9c20f",
+      "lastGoodAgeMin": 11
     }
   },
   "prRerun": {},
