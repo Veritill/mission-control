@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-02T05:04:09.453Z",
+  "at": "2026-12-02T05:51:38.828Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 4,
-      "busyMin": 132,
-      "waitMin": 0,
-      "busyPct": 110
+      "runs": 1,
+      "busyMin": 3,
+      "waitMin": 4,
+      "busyPct": 2
     },
     "core": {
-      "runs": 5,
-      "busyMin": 10,
-      "waitMin": 10,
-      "busyPct": 17
+      "runs": 1,
+      "busyMin": 4,
+      "waitMin": 3,
+      "busyPct": 7
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 5,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 7,
+      "runs": 3,
+      "busyMin": 73,
       "waitMin": 0,
-      "busyPct": 6
+      "busyPct": 61
     }
   },
   "queue": {
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -81,11 +81,19 @@
     },
     {
       "level": "info",
+      "text": "124 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 39 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "info",
       "text": "runner 'railway-noble-3' is offline but paused on purpose, not down (since 2026-11-27 (Kiran: \"Pause the third runner\")) — see runbook.md"
     },
     {
+      "level": "info",
+      "text": "lanes waited longer than they worked this hour (4 min queued vs 3 min building)"
+    },
+    {
       "level": "warn",
-      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $105)"
+      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $105.28)"
     },
     {
       "level": "info",
@@ -100,16 +108,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 44.83,
-    "railwayProjected": 105,
+    "railwayMonthToDate": 45.07,
+    "railwayProjected": 105.28,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T05:04:02.495Z",
+    "at": "2026-12-02T05:51:33.694Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 373,
+      "hits": 376,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,7 +159,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T05:04:02.280Z",
+    "at": "2026-12-02T05:51:33.477Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,16 +176,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "9fae4bf",
-      "ageMin": 20,
+      "ageMin": 67,
       "lastGoodSha": "9fae4bf",
-      "lastGoodAgeMin": 20
+      "lastGoodAgeMin": 67
     },
     "web": {
       "status": "SUCCESS",
       "sha": "9fae4bf",
-      "ageMin": 20,
+      "ageMin": 67,
       "lastGoodSha": "9fae4bf",
-      "lastGoodAgeMin": 20
+      "lastGoodAgeMin": 67
     }
   },
   "prRerun": {},
@@ -186,10 +194,10 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
-    "projected development cost $# exceeds the $# budget (Railway projected $#)": {
-      "since": "2026-12-02T05:03:41.014Z",
+    "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
+      "since": "2026-12-02T05:51:05.702Z",
       "escalated": false
     }
   },
-  "supervisorWokeAt": "2026-12-02T05:03:41.014Z"
+  "supervisorWokeAt": "2026-12-02T05:51:05.702Z"
 }
