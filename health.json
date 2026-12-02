@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-02T08:03:50.797Z",
+  "at": "2026-12-02T08:44:30.832Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 26,
+      "busyMin": 31,
       "waitMin": 0,
-      "busyPct": 21
+      "busyPct": 26
     },
     "core": {
-      "runs": 3,
-      "busyMin": 10,
-      "waitMin": 5,
-      "busyPct": 16
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 4,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 6
+      "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 114,
+      "runs": 2,
+      "busyMin": 66,
       "waitMin": 0,
-      "busyPct": 64
+      "busyPct": 36
     }
   },
   "queue": {
@@ -41,12 +41,12 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -81,11 +81,15 @@
     },
     {
       "level": "info",
-      "text": "181 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 56 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "185 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 58 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "fixed",
+      "text": "main is red on e2e only (run 46832155374): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
     },
     {
       "level": "warn",
-      "text": "projected development cost $306 exceeds the $250 budget (Railway projected $106.4)",
+      "text": "projected development cost $307 exceeds the $250 budget (Railway projected $106.86)",
       "repeated": true
     },
     {
@@ -97,16 +101,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 45.97,
-    "railwayProjected": 106.4,
+    "railwayMonthToDate": 46.26,
+    "railwayProjected": 106.86,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T08:03:45.300Z",
+    "at": "2026-12-02T08:44:25.317Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 8,
+      "hits": 10,
       "misses": 1,
       "hydrations": 1
     },
@@ -148,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T08:03:45.091Z",
+    "at": "2026-12-02T08:44:25.105Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "bd2f05b",
-      "ageMin": 36,
+      "ageMin": 76,
       "lastGoodSha": "bd2f05b",
-      "lastGoodAgeMin": 36
+      "lastGoodAgeMin": 76
     },
     "web": {
       "status": "SUCCESS",
       "sha": "bd2f05b",
-      "ageMin": 36,
+      "ageMin": 76,
       "lastGoodSha": "bd2f05b",
-      "lastGoodAgeMin": 36
+      "lastGoodAgeMin": 76
     }
   },
   "prRerun": {},
