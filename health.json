@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T03:01:12.815Z",
+  "at": "2026-12-02T03:42:58.076Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 5,
-      "busyMin": 27,
+      "runs": 4,
+      "busyMin": 20,
       "waitMin": 4,
-      "busyPct": 44
+      "busyPct": 34
     },
     "planner": {
       "runs": 0,
@@ -22,9 +22,9 @@
     },
     "ci": {
       "runs": 4,
-      "busyMin": 11,
+      "busyMin": 52,
       "waitMin": 0,
-      "busyPct": 6
+      "busyPct": 43
     }
   },
   "queue": {
@@ -35,27 +35,27 @@
   "runners": [
     {
       "name": "agent-runner-1",
-      "online": false,
+      "online": true,
       "busy": false
     },
     {
       "name": "agent-runner-2",
-      "online": false,
+      "online": true,
       "busy": false
     },
     {
       "name": "railway-noble",
-      "online": false,
+      "online": true,
       "busy": false
     },
     {
       "name": "railway-noble-2",
-      "online": false,
+      "online": true,
       "busy": false
     },
     {
       "name": "core-runner",
-      "online": false,
+      "online": true,
       "busy": false
     },
     {
@@ -65,8 +65,8 @@
     },
     {
       "name": "router-runner",
-      "online": false,
-      "busy": false
+      "online": true,
+      "busy": true
     }
   ],
   "conflicted": [],
@@ -85,12 +85,8 @@
     },
     {
       "level": "warn",
-      "text": "main is RED (run 46779382995, failed: test) for 108 min — staging is not moving until a fix lands",
+      "text": "main is RED (run 46779382995, failed: test) for 150 min — staging is not moving until a fix lands",
       "repeated": true
-    },
-    {
-      "level": "warn",
-      "text": "runner(s) offline: agent-runner-1, agent-runner-2, railway-noble, railway-noble-2, core-runner, router-runner"
     },
     {
       "level": "info",
@@ -98,7 +94,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $104.54)",
+      "text": "projected development cost $305 exceeds the $250 budget (Railway projected $104.82)",
       "repeated": true
     },
     {
@@ -110,16 +106,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 44.27,
-    "railwayProjected": 104.54,
+    "railwayMonthToDate": 44.47,
+    "railwayProjected": 104.82,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-02T03:01:06.302Z",
+    "at": "2026-12-02T03:42:55.123Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 365,
+      "hits": 368,
       "misses": 2,
       "hydrations": 2
     },
@@ -156,12 +152,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-02T02:52:35.892Z",
+      "checkedAt": "2026-12-02T03:01:44.791Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-02T03:01:06.098Z",
+    "at": "2026-12-02T03:42:54.921Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -176,18 +172,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "766ab4c",
-      "ageMin": 0,
-      "lastGoodSha": "f046ffb",
-      "lastGoodAgeMin": 9
+      "ageMin": 42,
+      "lastGoodSha": "766ab4c",
+      "lastGoodAgeMin": 42
     },
     "web": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "766ab4c",
-      "ageMin": 0,
-      "lastGoodSha": "f046ffb",
-      "lastGoodAgeMin": 9
+      "ageMin": 42,
+      "lastGoodSha": "766ab4c",
+      "lastGoodAgeMin": 42
     }
   },
   "prRerun": {},
@@ -202,10 +198,6 @@
     },
     "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
       "since": "2026-12-02T01:51:53.419Z",
-      "escalated": false
-    },
-    "runner(s) offline: agent-runner-#, agent-runner-#, railway-noble, railway-noble-": {
-      "since": "2026-12-02T03:00:21.637Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
