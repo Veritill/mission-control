@@ -1,34 +1,34 @@
 {
-  "at": "2026-12-03T04:07:12.883Z",
+  "at": "2026-12-03T04:34:24.169Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 31,
-      "waitMin": 4,
-      "busyPct": 26
+      "runs": 2,
+      "busyMin": 7,
+      "waitMin": 0,
+      "busyPct": 6
     },
     "core": {
       "runs": 6,
-      "busyMin": 10,
-      "waitMin": 33,
-      "busyPct": 17
+      "busyMin": 14,
+      "waitMin": 23,
+      "busyPct": 24
     },
     "planner": {
-      "runs": 11,
-      "busyMin": 51,
-      "waitMin": 18,
-      "busyPct": 85
+      "runs": 3,
+      "busyMin": 17,
+      "waitMin": 9,
+      "busyPct": 28
     },
     "ci": {
-      "runs": 12,
-      "busyMin": 138,
+      "runs": 9,
+      "busyMin": 13,
       "waitMin": 0,
-      "busyPct": 77
+      "busyPct": 7
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 1
   },
@@ -36,7 +36,7 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -81,40 +81,36 @@
     },
     {
       "level": "info",
-      "text": "247 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 15 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "268 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 17 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "main is RED (run 47025300028, failed: test) for 13 min — staging is not moving until a fix lands"
+      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron, run it by hand"
     },
     {
       "level": "warn",
-      "text": "projected development cost $315 exceeds the $250 budget (Railway projected $115.42)",
+      "text": "projected development cost $316 exceeds the $250 budget (Railway projected $115.6)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 53.85,
-    "railwayProjected": 115.42,
+    "railwayMonthToDate": 54.04,
+    "railwayProjected": 115.6,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T04:07:00.969Z",
+    "at": "2026-12-03T04:34:08.929Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 420,
+      "hits": 422,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,12 +147,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-03T04:06:41.713Z",
+      "checkedAt": "2026-12-03T04:33:33.248Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T04:07:00.758Z",
+    "at": "2026-12-03T04:34:04.106Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -172,16 +168,16 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "dfb3346",
+      "sha": "eb594f9",
       "ageMin": 1,
-      "lastGoodSha": "dfb3346",
+      "lastGoodSha": "eb594f9",
       "lastGoodAgeMin": 1
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "dfb3346",
+      "sha": "eb594f9",
       "ageMin": 1,
-      "lastGoodSha": "dfb3346",
+      "lastGoodSha": "eb594f9",
       "lastGoodAgeMin": 1
     }
   },
@@ -191,8 +187,8 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-03T04:06:34.113Z",
+    "nightly.yml last ran # h ago (over # h): GitHub dropped its cron, run it by hand": {
+      "since": "2026-12-03T04:33:28.898Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
