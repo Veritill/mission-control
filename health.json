@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T03:36:45.470Z",
+  "at": "2026-12-03T04:07:12.883Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -10,27 +10,27 @@
     },
     "core": {
       "runs": 6,
-      "busyMin": 16,
-      "waitMin": 11,
-      "busyPct": 27
+      "busyMin": 10,
+      "waitMin": 33,
+      "busyPct": 17
     },
     "planner": {
-      "runs": 8,
-      "busyMin": 33,
-      "waitMin": 2,
-      "busyPct": 54
+      "runs": 11,
+      "busyMin": 51,
+      "waitMin": 18,
+      "busyPct": 85
     },
     "ci": {
-      "runs": 10,
-      "busyMin": 58,
+      "runs": 12,
+      "busyMin": 138,
       "waitMin": 0,
-      "busyPct": 32
+      "busyPct": 77
     }
   },
   "queue": {
     "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 6
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -56,12 +56,12 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,32 +81,40 @@
     },
     {
       "level": "info",
-      "text": "199 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 12 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "247 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 15 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $315 exceeds the $250 budget (Railway projected $115.31)",
+      "text": "main is RED (run 47025300028, failed: test) for 13 min — staging is not moving until a fix lands"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $315 exceeds the $250 budget (Railway projected $115.42)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 53.68,
-    "railwayProjected": 115.31,
+    "railwayMonthToDate": 53.85,
+    "railwayProjected": 115.42,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T03:36:36.623Z",
+    "at": "2026-12-03T04:07:00.969Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 418,
+      "hits": 420,
       "misses": 2,
       "hydrations": 2
     },
@@ -143,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-03T03:31:36.157Z",
+      "checkedAt": "2026-12-03T04:06:41.713Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T03:36:36.426Z",
+    "at": "2026-12-03T04:07:00.758Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,18 +171,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
-      "sha": "d830d7d",
-      "ageMin": 0,
-      "lastGoodSha": "8ef1227",
-      "lastGoodAgeMin": 20
+      "status": "SUCCESS",
+      "sha": "dfb3346",
+      "ageMin": 1,
+      "lastGoodSha": "dfb3346",
+      "lastGoodAgeMin": 1
     },
     "web": {
-      "status": "BUILDING",
-      "sha": "d830d7d",
-      "ageMin": 0,
-      "lastGoodSha": "8ef1227",
-      "lastGoodAgeMin": 20
+      "status": "SUCCESS",
+      "sha": "dfb3346",
+      "ageMin": 1,
+      "lastGoodSha": "dfb3346",
+      "lastGoodAgeMin": 1
     }
   },
   "prRerun": {},
@@ -183,10 +191,14 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
+    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
+      "since": "2026-12-03T04:06:34.113Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-03T01:30:34.043Z",
       "escalated": false
     }
   },
-  "supervisorWokeAt": "2026-12-03T01:30:34.043Z"
+  "supervisorWokeAt": "2026-12-03T04:06:34.113Z"
 }
