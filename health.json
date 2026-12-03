@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-03T04:34:24.169Z",
+  "at": "2026-12-03T05:10:53.838Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 7,
+      "runs": 1,
+      "busyMin": 42,
       "waitMin": 0,
-      "busyPct": 6
+      "busyPct": 35
     },
     "core": {
-      "runs": 6,
-      "busyMin": 14,
-      "waitMin": 23,
-      "busyPct": 24
+      "runs": 3,
+      "busyMin": 10,
+      "waitMin": 1,
+      "busyPct": 17
     },
     "planner": {
-      "runs": 3,
-      "busyMin": 17,
-      "waitMin": 9,
-      "busyPct": 28
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 13,
+      "runs": 3,
+      "busyMin": 45,
       "waitMin": 0,
-      "busyPct": 7
+      "busyPct": 25
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 1
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,15 +81,15 @@
     },
     {
       "level": "info",
-      "text": "268 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 17 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "271 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 17 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron, run it by hand"
+      "text": "nightly.yml last ran 27 h ago (over 26 h): GitHub dropped its cron, run it by hand"
     },
     {
       "level": "warn",
-      "text": "projected development cost $316 exceeds the $250 budget (Railway projected $115.6)",
+      "text": "projected development cost $316 exceeds the $250 budget (Railway projected $116.12)",
       "repeated": true
     },
     {
@@ -101,16 +101,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 54.04,
-    "railwayProjected": 115.6,
+    "railwayMonthToDate": 54.38,
+    "railwayProjected": 116.12,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T04:34:08.929Z",
+    "at": "2026-12-03T05:10:48.638Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 422,
+      "hits": 424,
       "misses": 2,
       "hydrations": 2
     },
@@ -152,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T04:34:04.106Z",
+    "at": "2026-12-03T05:10:48.414Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -169,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "eb594f9",
-      "ageMin": 1,
+      "ageMin": 38,
       "lastGoodSha": "eb594f9",
-      "lastGoodAgeMin": 1
+      "lastGoodAgeMin": 38
     },
     "web": {
       "status": "SUCCESS",
       "sha": "eb594f9",
-      "ageMin": 1,
+      "ageMin": 38,
       "lastGoodSha": "eb594f9",
-      "lastGoodAgeMin": 1
+      "lastGoodAgeMin": 38
     }
   },
   "prRerun": {},
