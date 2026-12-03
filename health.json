@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-03T01:31:04.036Z",
+  "at": "2026-12-03T01:58:37.511Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 32,
+      "busyMin": 37,
       "waitMin": 0,
-      "busyPct": 27
+      "busyPct": 31
     },
     "core": {
-      "runs": 1,
-      "busyMin": 12,
-      "waitMin": 0,
-      "busyPct": 20
+      "runs": 12,
+      "busyMin": 42,
+      "waitMin": 6,
+      "busyPct": 70
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 91,
+      "runs": 13,
+      "busyMin": 124,
       "waitMin": 0,
-      "busyPct": 50
+      "busyPct": 69
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "ciQueued": 1,
+    "oldestQueuedMin": 2
   },
   "runners": [
     {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -81,31 +81,27 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $314 exceeds the $250 budget (Railway projected $114.28)"
+      "text": "projected development cost $315 exceeds the $250 budget (Railway projected $114.71)"
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 52.75,
-    "railwayProjected": 114.28,
+    "railwayMonthToDate": 52.98,
+    "railwayProjected": 114.71,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T01:30:58.181Z",
+    "at": "2026-12-03T01:58:30.357Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 406,
+      "hits": 411,
       "misses": 2,
       "hydrations": 2
     },
@@ -142,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-03T00:16:11.461Z",
+      "checkedAt": "2026-12-03T01:55:58.124Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T01:30:57.957Z",
+    "at": "2026-12-03T01:58:30.140Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,17 +159,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "965cf1b",
-      "ageMin": 76,
-      "lastGoodSha": "965cf1b",
-      "lastGoodAgeMin": 76
+      "sha": "6f0ebcb",
+      "ageMin": 4,
+      "lastGoodSha": "6f0ebcb",
+      "lastGoodAgeMin": 4
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "965cf1b",
-      "ageMin": 76,
-      "lastGoodSha": "965cf1b",
-      "lastGoodAgeMin": 76
+      "sha": "6f0ebcb",
+      "ageMin": 4,
+      "lastGoodSha": "6f0ebcb",
+      "lastGoodAgeMin": 4
     }
   },
   "prRerun": {},
