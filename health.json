@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-03T11:51:36.439Z",
+  "at": "2026-12-03T12:39:30.433Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 4,
-      "busyMin": 50,
-      "waitMin": 36,
-      "busyPct": 42
+      "runs": 1,
+      "busyMin": 1,
+      "waitMin": 0,
+      "busyPct": 1
     },
     "core": {
-      "runs": 8,
-      "busyMin": 16,
-      "waitMin": 21,
-      "busyPct": 27
+      "runs": 1,
+      "busyMin": 2,
+      "waitMin": 0,
+      "busyPct": 3
     },
     "planner": {
-      "runs": 2,
-      "busyMin": 8,
-      "waitMin": 9,
-      "busyPct": 14
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 115,
+      "runs": 1,
+      "busyMin": 49,
       "waitMin": 0,
-      "busyPct": 64
+      "busyPct": 27
     }
   },
   "queue": {
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -76,7 +76,7 @@
   "findings": [
     {
       "level": "warn",
-      "text": "needs you: gate-held PR #3401 is green and has waited 1 h for an \"Approved\" comment"
+      "text": "needs you: gate-held PR #3401 is green and has waited 2 h for an \"Approved\" comment"
     },
     {
       "level": "warn",
@@ -85,36 +85,32 @@
     },
     {
       "level": "info",
-      "text": "426 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 18 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "432 agents runs today (over 120), but the largest same-item density is only 12 in any 15-minute window (dominant pair 18 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $320 exceeds the $250 budget (Railway projected $120.27)",
+      "text": "projected development cost $321 exceeds the $250 budget (Railway projected $120.69)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 57.32,
-    "railwayProjected": 120.27,
+    "railwayMonthToDate": 57.63,
+    "railwayProjected": 120.69,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T11:51:27.657Z",
+    "at": "2026-12-03T12:39:24.624Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 453,
+      "hits": 456,
       "misses": 2,
       "hydrations": 2
     },
@@ -156,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T11:51:27.444Z",
+    "at": "2026-12-03T12:39:24.423Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "cceb490",
-      "ageMin": 29,
+      "ageMin": 77,
       "lastGoodSha": "cceb490",
-      "lastGoodAgeMin": 29
+      "lastGoodAgeMin": 77
     },
     "web": {
       "status": "SUCCESS",
       "sha": "cceb490",
-      "ageMin": 29,
+      "ageMin": 77,
       "lastGoodSha": "cceb490",
-      "lastGoodAgeMin": 29
+      "lastGoodAgeMin": 77
     }
   },
   "prRerun": {},
