@@ -1,57 +1,57 @@
 {
-  "at": "2026-12-03T23:01:40.204Z",
+  "at": "2026-12-03T23:27:56.380Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 2,
+      "busyMin": 28,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 23
     },
     "core": {
-      "runs": 2,
-      "busyMin": 4,
-      "waitMin": 0,
-      "busyPct": 7
+      "runs": 7,
+      "busyMin": 29,
+      "waitMin": 21,
+      "busyPct": 48
     },
     "planner": {
-      "runs": 3,
-      "busyMin": 11,
-      "waitMin": 2,
-      "busyPct": 19
+      "runs": 6,
+      "busyMin": 27,
+      "waitMin": 10,
+      "busyPct": 46
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 107,
+      "runs": 8,
+      "busyMin": 41,
       "waitMin": 0,
-      "busyPct": 59
+      "busyPct": 23
     }
   },
   "queue": {
-    "agentsQueued": 1,
-    "ciQueued": 1,
-    "oldestQueuedMin": 1
+    "agentsQueued": 2,
+    "ciQueued": 0,
+    "oldestQueuedMin": 4
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,45 +76,37 @@
   "findings": [
     {
       "level": "warn",
-      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3417 — nothing builds them until a line names them"
-    },
-    {
-      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "607 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 93 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "645 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 88 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $326 exceeds the $250 budget (Railway projected $126.26)",
+      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $126.57)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 61.81,
-    "railwayProjected": 126.26,
+    "railwayMonthToDate": 61.97,
+    "railwayProjected": 126.57,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T23:01:34.286Z",
+    "at": "2026-12-03T23:27:51.484Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 498,
+      "hits": 500,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,12 +143,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-03T21:37:13.474Z",
+      "checkedAt": "2026-12-03T23:19:45.043Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T23:01:34.078Z",
+    "at": "2026-12-03T23:27:51.279Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,26 +163,22 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "9b54ee2",
-      "ageMin": 85,
-      "lastGoodSha": "9b54ee2",
-      "lastGoodAgeMin": 85
+      "status": "BUILDING",
+      "sha": "9f9a3c1",
+      "ageMin": 0,
+      "lastGoodSha": "721469c",
+      "lastGoodAgeMin": 9
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "9b54ee2",
-      "ageMin": 85,
-      "lastGoodSha": "9b54ee2",
-      "lastGoodAgeMin": 85
+      "status": "BUILDING",
+      "sha": "9f9a3c1",
+      "ageMin": 0,
+      "lastGoodSha": "721469c",
+      "lastGoodAgeMin": 9
     }
   },
   "prRerun": {},
   "warnSince": {
-    "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
-      "since": "2026-12-03T23:01:02.943Z",
-      "escalated": false
-    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
