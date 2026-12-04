@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-04T08:59:04.673Z",
+  "at": "2026-12-04T09:16:36.491Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 2,
+      "busyMin": 14,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 11
     },
     "core": {
-      "runs": 1,
-      "busyMin": 1,
-      "waitMin": 0,
-      "busyPct": 1
+      "runs": 4,
+      "busyMin": 10,
+      "waitMin": 3,
+      "busyPct": 17
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 6,
+      "busyMin": 14,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 8
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -90,11 +90,11 @@
     },
     {
       "level": "fixed",
-      "text": "tenant-backup.yml last ran 13 h ago (over 12 h): GitHub dropped its cron — dispatched it by hand"
+      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron — dispatched it by hand"
     },
     {
       "level": "warn",
-      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $129.01)",
+      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $128.88)",
       "repeated": true
     },
     {
@@ -106,16 +106,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 64.73,
-    "railwayProjected": 129.01,
+    "railwayMonthToDate": 64.79,
+    "railwayProjected": 128.88,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T08:59:01.954Z",
+    "at": "2026-12-04T09:16:32.951Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 538,
+      "hits": 539,
       "misses": 2,
       "hydrations": 2
     },
@@ -125,8 +125,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 20,
-      "misses": 26,
+      "hits": 25,
+      "misses": 31,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -146,18 +146,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-04T02:13:27.863Z",
+      "checkedAt": "2026-12-04T08:59:02.368Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-04T05:20:26.705Z",
+      "checkedAt": "2026-12-04T09:12:13.056Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T08:59:01.738Z",
+    "at": "2026-12-04T09:16:32.673Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,17 +173,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "40bdcf1",
-      "ageMin": 220,
-      "lastGoodSha": "40bdcf1",
-      "lastGoodAgeMin": 220
+      "sha": "92f6aa6",
+      "ageMin": 5,
+      "lastGoodSha": "92f6aa6",
+      "lastGoodAgeMin": 5
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "40bdcf1",
-      "ageMin": 220,
-      "lastGoodSha": "40bdcf1",
-      "lastGoodAgeMin": 220
+      "sha": "92f6aa6",
+      "ageMin": 5,
+      "lastGoodSha": "92f6aa6",
+      "lastGoodAgeMin": 5
     }
   },
   "prRerun": {},
