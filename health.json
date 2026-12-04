@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-04T04:11:37.174Z",
+  "at": "2026-12-04T05:08:51.081Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 3,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 3
+      "busyPct": 1
     },
     "core": {
       "runs": 0,
@@ -22,9 +22,9 @@
     },
     "ci": {
       "runs": 1,
-      "busyMin": 51,
+      "busyMin": 55,
       "waitMin": 0,
-      "busyPct": 28
+      "busyPct": 31
     }
   },
   "queue": {
@@ -85,11 +85,13 @@
     },
     {
       "level": "warn",
-      "text": "SOLO is empty while line \"5. #3366 M delete a removed-for-good load's own record. SOLO...\" is eligible (#3366: open, after items closed, no PR): Core's hand-out skipped it"
+      "text": "SOLO is empty while line \"5. #3366 M delete a removed-for-good load's own record. SOLO...\" is eligible (#3366: open, after items closed, no PR): Core's hand-out skipped it",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $328 exceeds the $250 budget (Railway projected $128.21)"
+      "text": "projected development cost $328 exceeds the $250 budget (Railway projected $128.41)",
+      "repeated": true
     },
     {
       "level": "info",
@@ -100,16 +102,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 63.61,
-    "railwayProjected": 128.21,
+    "railwayMonthToDate": 63.87,
+    "railwayProjected": 128.41,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T04:11:34.993Z",
+    "at": "2026-12-04T05:08:48.112Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 519,
+      "hits": 522,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,7 +153,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T04:11:34.785Z",
+    "at": "2026-12-04T05:08:47.899Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,16 +170,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "e9c1cb9",
-      "ageMin": 76,
+      "ageMin": 134,
       "lastGoodSha": "e9c1cb9",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 134
     },
     "web": {
       "status": "SUCCESS",
       "sha": "e9c1cb9",
-      "ageMin": 76,
+      "ageMin": 134,
       "lastGoodSha": "e9c1cb9",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 134
     }
   },
   "prRerun": {},
