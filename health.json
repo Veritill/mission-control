@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T13:39:42.808Z",
+  "at": "2026-12-04T15:01:28.420Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 2,
-      "busyMin": 5,
+      "runs": 1,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 1
     },
     "planner": {
       "runs": 0,
@@ -21,8 +21,8 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 1,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
     }
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -86,11 +86,11 @@
     },
     {
       "level": "info",
-      "text": "142 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 49 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "148 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 51 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $129.98)",
+      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $130.3)",
       "repeated": true
     },
     {
@@ -102,16 +102,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 66.07,
-    "railwayProjected": 129.98,
+    "railwayMonthToDate": 66.46,
+    "railwayProjected": 130.3,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T13:39:38.130Z",
+    "at": "2026-12-04T15:01:25.374Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 556,
+      "hits": 562,
       "misses": 2,
       "hydrations": 2
     },
@@ -121,8 +121,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 27,
-      "misses": 39,
+      "hits": 39,
+      "misses": 46,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -153,7 +153,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T13:39:37.916Z",
+    "at": "2026-12-04T15:01:25.163Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -170,16 +170,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "ee05294",
-      "ageMin": 38,
+      "ageMin": 120,
       "lastGoodSha": "ee05294",
-      "lastGoodAgeMin": 38
+      "lastGoodAgeMin": 120
     },
     "web": {
       "status": "SUCCESS",
       "sha": "ee05294",
-      "ageMin": 38,
+      "ageMin": 120,
       "lastGoodSha": "ee05294",
-      "lastGoodAgeMin": 38
+      "lastGoodAgeMin": 120
     }
   },
   "prRerun": {},
