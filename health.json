@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T00:23:28.350Z",
+  "at": "2026-12-04T01:07:49.337Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -10,27 +10,27 @@
     },
     "core": {
       "runs": 1,
-      "busyMin": 1,
-      "waitMin": 10,
-      "busyPct": 2
+      "busyMin": 5,
+      "waitMin": 0,
+      "busyPct": 8
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 7,
-      "waitMin": 5,
-      "busyPct": 12
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 93,
+      "runs": 1,
+      "busyMin": 15,
       "waitMin": 0,
-      "busyPct": 52
+      "busyPct": 8
     }
   },
   "queue": {
-    "agentsQueued": 1,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "agentsQueued": 4,
+    "ciQueued": 1,
+    "oldestQueuedMin": 19
   },
   "runners": [
     {
@@ -41,17 +41,17 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,7 +81,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $127.03)",
+      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $127.25)",
       "repeated": true
     },
     {
@@ -93,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 62.36,
-    "railwayProjected": 127.03,
+    "railwayMonthToDate": 62.61,
+    "railwayProjected": 127.25,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T00:23:22.958Z",
+    "at": "2026-12-04T01:07:44.692Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 503,
+      "hits": 506,
       "misses": 2,
       "hydrations": 2
     },
@@ -144,7 +144,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T00:23:22.742Z",
+    "at": "2026-12-04T01:07:44.477Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -161,16 +161,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "5508d80",
-      "ageMin": 44,
+      "ageMin": 88,
       "lastGoodSha": "5508d80",
-      "lastGoodAgeMin": 44
+      "lastGoodAgeMin": 88
     },
     "web": {
       "status": "SUCCESS",
       "sha": "5508d80",
-      "ageMin": 44,
+      "ageMin": 88,
       "lastGoodSha": "5508d80",
-      "lastGoodAgeMin": 44
+      "lastGoodAgeMin": 88
     }
   },
   "prRerun": {},
