@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-04T11:56:31.785Z",
+  "at": "2026-12-04T12:56:11.493Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 4,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 3
+      "busyPct": 0
     },
     "core": {
-      "runs": 3,
-      "busyMin": 7,
-      "waitMin": 3,
-      "busyPct": 12
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 5,
+      "runs": 1,
+      "busyMin": 20,
       "waitMin": 0,
-      "busyPct": 3
+      "busyPct": 11
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -81,19 +81,16 @@
     },
     {
       "level": "warn",
-      "text": "SOLO is empty while line \"6. #3374 M produce and scale goods show and take a PLU, not ...\" is eligible (#3374: open, after items closed, no PR): Core's hand-out skipped it"
+      "text": "SOLO is empty while line \"6. #3374 M produce and scale goods show and take a PLU, not ...\" is eligible (#3374: open, after items closed, no PR): Core's hand-out skipped it",
+      "repeated": true
     },
     {
       "level": "info",
-      "text": "131 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 45 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "136 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 46 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "main is RED (run 47317775837, failed: test) for 27 min — staging is not moving until a fix lands"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $129.65)",
+      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $129.91)",
       "repeated": true
     },
     {
@@ -105,16 +102,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 65.58,
-    "railwayProjected": 129.65,
+    "railwayMonthToDate": 65.88,
+    "railwayProjected": 129.91,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T11:56:27.057Z",
+    "at": "2026-12-04T12:56:07.718Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 550,
+      "hits": 554,
       "misses": 2,
       "hydrations": 2
     },
@@ -151,12 +148,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-04T10:45:49.399Z",
+      "checkedAt": "2026-12-04T11:57:10.213Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T11:56:26.847Z",
+    "at": "2026-12-04T12:56:07.512Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,18 +168,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "b4eafe8",
-      "ageMin": 0,
-      "lastGoodSha": "a882ba4",
-      "lastGoodAgeMin": 72
+      "ageMin": 60,
+      "lastGoodSha": "b4eafe8",
+      "lastGoodAgeMin": 60
     },
     "web": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "b4eafe8",
-      "ageMin": 0,
-      "lastGoodSha": "a882ba4",
-      "lastGoodAgeMin": 72
+      "ageMin": 60,
+      "lastGoodSha": "b4eafe8",
+      "lastGoodAgeMin": 60
     }
   },
   "prRerun": {},
@@ -192,10 +189,6 @@
       "escalated": true
     },
     "SOLO is empty while line \"#. ## M produce and scale goods show and take a PLU, n": {
-      "since": "2026-12-04T11:29:02.405Z",
-      "escalated": false
-    },
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
       "since": "2026-12-04T11:29:02.405Z",
       "escalated": false
     },
