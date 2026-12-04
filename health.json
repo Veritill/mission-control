@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T01:07:49.337Z",
+  "at": "2026-12-04T02:13:32.636Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 1,
-      "busyMin": 5,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 15,
+      "runs": 2,
+      "busyMin": 113,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 63
     }
   },
   "queue": {
-    "agentsQueued": 4,
-    "ciQueued": 1,
-    "oldestQueuedMin": 19
+    "agentsQueued": 1,
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -81,7 +81,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $127.25)",
+      "text": "projected development cost $328 exceeds the $250 budget (Railway projected $127.77)",
       "repeated": true
     },
     {
@@ -93,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 62.61,
-    "railwayProjected": 127.25,
+    "railwayMonthToDate": 63.01,
+    "railwayProjected": 127.77,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T01:07:44.692Z",
+    "at": "2026-12-04T02:13:27.453Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 506,
+      "hits": 511,
       "misses": 2,
       "hydrations": 2
     },
@@ -144,7 +144,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T01:07:44.477Z",
+    "at": "2026-12-04T02:13:27.250Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -161,16 +161,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "5508d80",
-      "ageMin": 88,
+      "ageMin": 154,
       "lastGoodSha": "5508d80",
-      "lastGoodAgeMin": 88
+      "lastGoodAgeMin": 154
     },
     "web": {
       "status": "SUCCESS",
       "sha": "5508d80",
-      "ageMin": 88,
+      "ageMin": 154,
       "lastGoodSha": "5508d80",
-      "lastGoodAgeMin": 88
+      "lastGoodAgeMin": 154
     }
   },
   "prRerun": {},
@@ -181,7 +181,7 @@
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-03T01:30:34.043Z",
-      "escalated": false
+      "escalated": true
     }
   },
   "supervisorWokeAt": "2026-12-03T23:01:02.943Z"
