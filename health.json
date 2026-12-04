@@ -1,52 +1,52 @@
 {
-  "at": "2026-12-03T23:27:56.380Z",
+  "at": "2026-12-04T00:23:28.350Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 28,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 23
+      "busyPct": 0
     },
     "core": {
-      "runs": 7,
-      "busyMin": 29,
-      "waitMin": 21,
-      "busyPct": 48
+      "runs": 1,
+      "busyMin": 1,
+      "waitMin": 10,
+      "busyPct": 2
     },
     "planner": {
-      "runs": 6,
-      "busyMin": 27,
-      "waitMin": 10,
-      "busyPct": 46
+      "runs": 1,
+      "busyMin": 7,
+      "waitMin": 5,
+      "busyPct": 12
     },
     "ci": {
-      "runs": 8,
-      "busyMin": 41,
+      "runs": 5,
+      "busyMin": 93,
       "waitMin": 0,
-      "busyPct": 23
+      "busyPct": 52
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 4
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -80,12 +80,8 @@
       "repeated": true
     },
     {
-      "level": "info",
-      "text": "645 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 88 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
       "level": "warn",
-      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $126.57)",
+      "text": "projected development cost $327 exceeds the $250 budget (Railway projected $127.03)",
       "repeated": true
     },
     {
@@ -97,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 61.97,
-    "railwayProjected": 126.57,
+    "railwayMonthToDate": 62.36,
+    "railwayProjected": 127.03,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-03T23:27:51.484Z",
+    "at": "2026-12-04T00:23:22.958Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 500,
+      "hits": 503,
       "misses": 2,
       "hydrations": 2
     },
@@ -143,12 +139,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-03T23:19:45.043Z",
+      "checkedAt": "2026-12-03T23:40:31.430Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-03T23:27:51.279Z",
+    "at": "2026-12-04T00:23:22.742Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,18 +159,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
-      "sha": "9f9a3c1",
-      "ageMin": 0,
-      "lastGoodSha": "721469c",
-      "lastGoodAgeMin": 9
+      "status": "SUCCESS",
+      "sha": "5508d80",
+      "ageMin": 44,
+      "lastGoodSha": "5508d80",
+      "lastGoodAgeMin": 44
     },
     "web": {
-      "status": "BUILDING",
-      "sha": "9f9a3c1",
-      "ageMin": 0,
-      "lastGoodSha": "721469c",
-      "lastGoodAgeMin": 9
+      "status": "SUCCESS",
+      "sha": "5508d80",
+      "ageMin": 44,
+      "lastGoodSha": "5508d80",
+      "lastGoodAgeMin": 44
     }
   },
   "prRerun": {},
