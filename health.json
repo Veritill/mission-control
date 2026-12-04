@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-04T09:16:36.491Z",
+  "at": "2026-12-04T10:19:42.081Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 14,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 11
+      "busyPct": 0
     },
     "core": {
-      "runs": 4,
-      "busyMin": 10,
-      "waitMin": 3,
-      "busyPct": 17
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 6,
-      "busyMin": 14,
+      "runs": 1,
+      "busyMin": 48,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 27
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -56,12 +56,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -75,26 +75,13 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "fixed",
-      "text": "lane solo had 1 ready task(s) 30+ min old and an idle runner: woke it"
-    },
-    {
       "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "SOLO is empty while line \"5. #3366 M delete a removed-for-good load's own record. SOLO...\" is eligible (#3366: open, after items closed, no PR): Core's hand-out skipped it",
-      "repeated": true
-    },
-    {
-      "level": "fixed",
-      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron — dispatched it by hand"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $128.88)",
+      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $129.24)",
       "repeated": true
     },
     {
@@ -106,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 64.79,
-    "railwayProjected": 128.88,
+    "railwayMonthToDate": 65.12,
+    "railwayProjected": 129.24,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T09:16:32.951Z",
+    "at": "2026-12-04T10:19:38.415Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 539,
+      "hits": 543,
       "misses": 2,
       "hydrations": 2
     },
@@ -125,8 +112,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 25,
-      "misses": 31,
+      "hits": 27,
+      "misses": 39,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -157,7 +144,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T09:16:32.673Z",
+    "at": "2026-12-04T10:19:38.211Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -174,16 +161,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "92f6aa6",
-      "ageMin": 5,
+      "ageMin": 68,
       "lastGoodSha": "92f6aa6",
-      "lastGoodAgeMin": 5
+      "lastGoodAgeMin": 68
     },
     "web": {
       "status": "SUCCESS",
       "sha": "92f6aa6",
-      "ageMin": 5,
+      "ageMin": 68,
       "lastGoodSha": "92f6aa6",
-      "lastGoodAgeMin": 5
+      "lastGoodAgeMin": 68
     }
   },
   "prRerun": {},
@@ -191,10 +178,6 @@
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
-    },
-    "SOLO is empty while line \"#. ## M delete a removed-for-good load's own record. S": {
-      "since": "2026-12-04T03:17:38.523Z",
-      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
