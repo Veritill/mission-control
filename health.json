@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-04T03:18:07.821Z",
+  "at": "2026-12-04T04:11:37.174Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 2,
+      "busyMin": 3,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 3
     },
     "core": {
-      "runs": 3,
-      "busyMin": 9,
-      "waitMin": 5,
-      "busyPct": 15
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 2,
+      "runs": 1,
+      "busyMin": 51,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 28
     }
   },
   "queue": {
@@ -36,7 +36,7 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
@@ -89,31 +89,27 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $328 exceeds the $250 budget (Railway projected $127.99)"
+      "text": "projected development cost $328 exceeds the $250 budget (Railway projected $128.21)"
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 63.38,
-    "railwayProjected": 127.99,
+    "railwayMonthToDate": 63.61,
+    "railwayProjected": 128.21,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T03:18:04.157Z",
+    "at": "2026-12-04T04:11:34.993Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 515,
+      "hits": 519,
       "misses": 2,
       "hydrations": 2
     },
@@ -155,7 +151,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T03:18:03.940Z",
+    "at": "2026-12-04T04:11:34.785Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -172,16 +168,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "e9c1cb9",
-      "ageMin": 23,
+      "ageMin": 76,
       "lastGoodSha": "e9c1cb9",
-      "lastGoodAgeMin": 23
+      "lastGoodAgeMin": 76
     },
     "web": {
       "status": "SUCCESS",
       "sha": "e9c1cb9",
-      "ageMin": 23,
+      "ageMin": 76,
       "lastGoodSha": "e9c1cb9",
-      "lastGoodAgeMin": 23
+      "lastGoodAgeMin": 76
     }
   },
   "prRerun": {},
