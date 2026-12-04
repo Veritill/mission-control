@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T06:27:25.725Z",
+  "at": "2026-12-04T07:40:43.090Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 58,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 32
+      "busyPct": 0
     }
   },
   "queue": {
@@ -90,7 +90,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $128.7)",
+      "text": "projected development cost $329 exceeds the $250 budget (Railway projected $128.81)",
       "repeated": true
     },
     {
@@ -102,16 +102,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 64.19,
-    "railwayProjected": 128.7,
+    "railwayMonthToDate": 64.43,
+    "railwayProjected": 128.81,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T06:27:22.751Z",
+    "at": "2026-12-04T07:40:39.820Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 528,
+      "hits": 533,
       "misses": 2,
       "hydrations": 2
     },
@@ -153,7 +153,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T06:27:22.541Z",
+    "at": "2026-12-04T07:40:39.616Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -170,16 +170,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "40bdcf1",
-      "ageMin": 68,
+      "ageMin": 141,
       "lastGoodSha": "40bdcf1",
-      "lastGoodAgeMin": 68
+      "lastGoodAgeMin": 141
     },
     "web": {
       "status": "SUCCESS",
       "sha": "40bdcf1",
-      "ageMin": 68,
+      "ageMin": 141,
       "lastGoodSha": "40bdcf1",
-      "lastGoodAgeMin": 68
+      "lastGoodAgeMin": 141
     }
   },
   "prRerun": {},
