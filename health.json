@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-04T11:29:30.488Z",
+  "at": "2026-12-04T11:56:31.785Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 4,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 3
     },
     "core": {
       "runs": 3,
-      "busyMin": 5,
-      "waitMin": 1,
-      "busyPct": 9
+      "busyMin": 7,
+      "waitMin": 3,
+      "busyPct": 12
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 101,
+      "runs": 3,
+      "busyMin": 5,
       "waitMin": 0,
-      "busyPct": 56
+      "busyPct": 3
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 2,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -84,37 +84,37 @@
       "text": "SOLO is empty while line \"6. #3374 M produce and scale goods show and take a PLU, not ...\" is eligible (#3374: open, after items closed, no PR): Core's hand-out skipped it"
     },
     {
-      "level": "warn",
-      "text": "main is RED (run 47317775837, failed: test) for 0 min — staging is not moving until a fix lands"
+      "level": "info",
+      "text": "131 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 45 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $129.61)",
+      "text": "main is RED (run 47317775837, failed: test) for 27 min — staging is not moving until a fix lands"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $330 exceeds the $250 budget (Railway projected $129.65)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 65.46,
-    "railwayProjected": 129.61,
+    "railwayMonthToDate": 65.58,
+    "railwayProjected": 129.65,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T11:29:23.673Z",
+    "at": "2026-12-04T11:56:27.057Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 548,
+      "hits": 550,
       "misses": 2,
       "hydrations": 2
     },
@@ -156,7 +156,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T11:29:23.467Z",
+    "at": "2026-12-04T11:56:26.847Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,18 +171,18 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "a882ba4",
-      "ageMin": 45,
+      "status": "BUILDING",
+      "sha": "b4eafe8",
+      "ageMin": 0,
       "lastGoodSha": "a882ba4",
-      "lastGoodAgeMin": 45
+      "lastGoodAgeMin": 72
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "a882ba4",
-      "ageMin": 45,
+      "status": "BUILDING",
+      "sha": "b4eafe8",
+      "ageMin": 0,
       "lastGoodSha": "a882ba4",
-      "lastGoodAgeMin": 45
+      "lastGoodAgeMin": 72
     }
   },
   "prRerun": {},
