@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-04T23:45:05.615Z",
+  "at": "2026-12-05T00:50:24.061Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
+      "runs": 0,
       "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 54,
+      "runs": 1,
+      "busyMin": 58,
       "waitMin": 0,
-      "busyPct": 30
+      "busyPct": 32
     }
   },
   "queue": {
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -85,12 +85,8 @@
       "repeated": true
     },
     {
-      "level": "info",
-      "text": "196 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 66 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
       "level": "warn",
-      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $130.66)",
+      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.01)",
       "repeated": true
     },
     {
@@ -102,16 +98,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 67.89,
-    "railwayProjected": 130.66,
+    "railwayMonthToDate": 68.2,
+    "railwayProjected": 131.01,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-04T23:45:02.692Z",
+    "at": "2026-12-05T00:50:20.716Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 597,
+      "hits": 601,
       "misses": 2,
       "hydrations": 2
     },
@@ -153,7 +149,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-04T23:45:02.482Z",
+    "at": "2026-12-05T00:50:20.499Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -170,16 +166,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "03a886a",
-      "ageMin": 59,
+      "ageMin": 124,
       "lastGoodSha": "03a886a",
-      "lastGoodAgeMin": 59
+      "lastGoodAgeMin": 124
     },
     "web": {
       "status": "SUCCESS",
       "sha": "03a886a",
-      "ageMin": 59,
+      "ageMin": 124,
       "lastGoodSha": "03a886a",
-      "lastGoodAgeMin": 59
+      "lastGoodAgeMin": 124
     }
   },
   "prRerun": {},
