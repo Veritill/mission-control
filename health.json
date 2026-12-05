@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T09:44:03.111Z",
+  "at": "2026-12-05T18:54:12.846Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -95,7 +95,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $332 exceeds the $250 budget (Railway projected $131.54)",
+      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.17)",
       "repeated": true
     },
     {
@@ -107,16 +107,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 69.55,
-    "railwayProjected": 131.54,
+    "railwayMonthToDate": 70.15,
+    "railwayProjected": 131.17,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-05T09:44:00.076Z",
+    "at": "2026-12-05T18:54:09.357Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 637,
+      "hits": 673,
       "misses": 2,
       "hydrations": 2
     },
@@ -126,8 +126,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 39,
-      "misses": 46,
+      "hits": 46,
+      "misses": 59,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -147,18 +147,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-04T22:44:33.175Z",
+      "checkedAt": "2026-12-05T09:44:00.472Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-05T00:58:33.173Z",
+      "checkedAt": "2026-12-05T09:44:00.558Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-05T09:43:59.851Z",
+    "at": "2026-12-05T18:54:09.132Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -175,16 +175,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 526,
+      "ageMin": 1076,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 526
+      "lastGoodAgeMin": 1076
     },
     "web": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 526,
+      "ageMin": 1076,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 526
+      "lastGoodAgeMin": 1076
     }
   },
   "prRerun": {},
@@ -199,7 +199,7 @@
     },
     "SOLO is empty while line \"#. ## M produce and scale goods show and take a PLU, n": {
       "since": "2026-12-04T11:29:02.405Z",
-      "escalated": false
+      "escalated": true
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
