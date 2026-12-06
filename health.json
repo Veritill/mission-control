@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T18:54:12.846Z",
+  "at": "2026-12-06T01:10:04.443Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -95,7 +95,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.17)",
+      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.02)",
       "repeated": true
     },
     {
@@ -107,16 +107,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 70.15,
-    "railwayProjected": 131.17,
+    "railwayMonthToDate": 70.55,
+    "railwayProjected": 131.02,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-05T18:54:09.357Z",
+    "at": "2026-12-06T01:10:01.680Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 673,
+      "hits": 698,
       "misses": 2,
       "hydrations": 2
     },
@@ -147,18 +147,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-05T09:44:00.472Z",
+      "checkedAt": "2026-12-05T18:54:09.712Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-05T09:44:00.558Z",
+      "checkedAt": "2026-12-05T18:54:09.805Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-05T18:54:09.132Z",
+    "at": "2026-12-06T01:10:01.443Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -175,16 +175,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1076,
+      "ageMin": 1452,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1076
+      "lastGoodAgeMin": 1452
     },
     "web": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1076,
+      "ageMin": 1452,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1076
+      "lastGoodAgeMin": 1452
     }
   },
   "prRerun": {},
