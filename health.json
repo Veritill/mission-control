@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T01:10:04.443Z",
+  "at": "2026-12-06T09:25:30.257Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -95,7 +95,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.02)",
+      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.1)",
       "repeated": true
     },
     {
@@ -107,16 +107,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 70.55,
-    "railwayProjected": 131.02,
+    "railwayMonthToDate": 71.02,
+    "railwayProjected": 131.1,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-06T01:10:01.680Z",
+    "at": "2026-12-06T09:25:27.815Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 698,
+      "hits": 731,
       "misses": 2,
       "hydrations": 2
     },
@@ -147,18 +147,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-05T18:54:09.712Z",
+      "checkedAt": "2026-12-06T01:10:02.026Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-05T18:54:09.805Z",
+      "checkedAt": "2026-12-06T01:10:02.117Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-06T01:10:01.443Z",
+    "at": "2026-12-06T09:25:27.586Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -175,16 +175,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1452,
+      "ageMin": 1948,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1452
+      "lastGoodAgeMin": 1948
     },
     "web": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1452,
+      "ageMin": 1948,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1452
+      "lastGoodAgeMin": 1948
     }
   },
   "prRerun": {},
@@ -195,7 +195,7 @@
     },
     "CHAIN is empty while line \"#ao. ## S Data Hub slice #: delete the old menu, prep": {
       "since": "2026-12-05T01:17:05.425Z",
-      "escalated": false
+      "escalated": true
     },
     "SOLO is empty while line \"#. ## M produce and scale goods show and take a PLU, n": {
       "since": "2026-12-04T11:29:02.405Z",
