@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T09:25:30.257Z",
+  "at": "2026-12-06T17:27:57.653Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 1
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 54,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 30
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -76,6 +76,10 @@
   "findings": [
     {
       "level": "fixed",
+      "text": "lane money had 1 ready task(s) 30+ min old and an idle runner: woke it"
+    },
+    {
+      "level": "fixed",
       "text": "lane chain had 1 ready task(s) 30+ min old and an idle runner: woke it"
     },
     {
@@ -95,7 +99,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.1)",
+      "text": "projected development cost $331 exceeds the $250 budget (Railway projected $131.19)",
       "repeated": true
     },
     {
@@ -107,18 +111,18 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 71.02,
-    "railwayProjected": 131.1,
+    "railwayMonthToDate": 71.55,
+    "railwayProjected": 131.19,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-06T09:25:27.815Z",
+    "at": "2026-12-06T17:27:56.467Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 731,
-      "misses": 2,
-      "hydrations": 2
+      "hits": 762,
+      "misses": 3,
+      "hydrations": 3
     },
     "platformContent": {
       "entries": 1,
@@ -126,8 +130,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 46,
-      "misses": 59,
+      "hits": 53,
+      "misses": 72,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -147,18 +151,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-06T01:10:02.026Z",
+      "checkedAt": "2026-12-06T09:25:28.203Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-06T01:10:02.117Z",
+      "checkedAt": "2026-12-06T09:25:28.314Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-06T09:25:27.586Z",
+    "at": "2026-12-06T17:27:56.242Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -175,16 +179,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1948,
+      "ageMin": 2430,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1948
+      "lastGoodAgeMin": 2430
     },
     "web": {
       "status": "SUCCESS",
       "sha": "7af519e",
-      "ageMin": 1948,
+      "ageMin": 2430,
       "lastGoodSha": "7af519e",
-      "lastGoodAgeMin": 1948
+      "lastGoodAgeMin": 2430
     }
   },
   "prRerun": {},
