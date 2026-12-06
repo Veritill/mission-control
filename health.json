@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-06T19:25:42.017Z",
+  "at": "2026-12-06T19:56:42.254Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 21,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 18
+      "busyPct": 0
     },
     "core": {
-      "runs": 4,
+      "runs": 5,
       "busyMin": 12,
-      "waitMin": 0,
-      "busyPct": 20
+      "waitMin": 5,
+      "busyPct": 19
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 6,
-      "busyMin": 123,
+      "runs": 4,
+      "busyMin": 89,
       "waitMin": 0,
-      "busyPct": 68
+      "busyPct": 49
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 1,
-    "oldestQueuedMin": 49
+    "ciQueued": 0,
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,11 +81,11 @@
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 49 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+      "text": "SOLO is empty while line \"6. #3374 M produce and scale goods show and take a PLU, not ...\" is eligible (#3374: open, after items closed, no PR): Core's hand-out skipped it"
     },
     {
       "level": "warn",
-      "text": "projected development cost $332 exceeds the $250 budget (Railway projected $132.3)",
+      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.57)",
       "repeated": true
     },
     {
@@ -101,16 +101,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 72.31,
-    "railwayProjected": 132.3,
+    "railwayMonthToDate": 72.51,
+    "railwayProjected": 132.57,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-06T19:25:37.758Z",
+    "at": "2026-12-06T19:56:37.387Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 770,
+      "hits": 772,
       "misses": 4,
       "hydrations": 4
     },
@@ -147,12 +147,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-06T18:49:09.203Z",
+      "checkedAt": "2026-12-06T19:43:04.084Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-06T19:25:37.557Z",
+    "at": "2026-12-06T19:56:37.177Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,17 +168,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "ea2b5c9",
-      "ageMin": 37,
-      "lastGoodSha": "ea2b5c9",
-      "lastGoodAgeMin": 37
+      "sha": "7a06121",
+      "ageMin": 15,
+      "lastGoodSha": "7a06121",
+      "lastGoodAgeMin": 15
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "ea2b5c9",
-      "ageMin": 37,
-      "lastGoodSha": "ea2b5c9",
-      "lastGoodAgeMin": 37
+      "sha": "7a06121",
+      "ageMin": 15,
+      "lastGoodSha": "7a06121",
+      "lastGoodAgeMin": 15
     }
   },
   "prRerun": {},
@@ -187,8 +187,8 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
-    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
-      "since": "2026-12-06T19:25:14.217Z",
+    "SOLO is empty while line \"#. ## M produce and scale goods show and take a PLU, n": {
+      "since": "2026-12-06T19:56:17.238Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -196,5 +196,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-06T19:25:14.217Z"
+  "supervisorWokeAt": "2026-12-06T19:56:17.238Z"
 }
