@@ -1,47 +1,47 @@
 {
-  "at": "2026-12-07T06:00:54.234Z",
+  "at": "2026-12-07T06:32:01.129Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 2,
+      "busyMin": 60,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 50
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 4,
+      "busyMin": 11,
+      "waitMin": 21,
+      "busyPct": 19
     },
     "planner": {
-      "runs": 6,
-      "busyMin": 31,
-      "waitMin": 7,
-      "busyPct": 51
+      "runs": 18,
+      "busyMin": 34,
+      "waitMin": 13,
+      "busyPct": 56
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 1,
+      "runs": 9,
+      "busyMin": 83,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 46
     }
   },
   "queue": {
-    "agentsQueued": 23,
+    "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 6
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -51,17 +51,17 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,33 +76,45 @@
   "findings": [
     {
       "level": "warn",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+    },
+    {
+      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
+      "level": "info",
+      "text": "158 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
       "level": "warn",
-      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.83)",
+      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.99)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 73.88,
-    "railwayProjected": 132.83,
+    "railwayMonthToDate": 74.04,
+    "railwayProjected": 132.99,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T06:00:52.491Z",
+    "at": "2026-12-07T06:31:56.306Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 812,
+      "hits": 814,
       "misses": 4,
       "hydrations": 4
     },
@@ -139,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-07T04:27:42.789Z",
+      "checkedAt": "2026-12-07T06:31:32.645Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T06:00:52.258Z",
+    "at": "2026-12-07T06:31:56.097Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -160,21 +172,25 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "0d12641",
-      "ageMin": 94,
-      "lastGoodSha": "0d12641",
-      "lastGoodAgeMin": 94
+      "sha": "5a11636",
+      "ageMin": 1,
+      "lastGoodSha": "5a11636",
+      "lastGoodAgeMin": 1
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "0d12641",
-      "ageMin": 94,
-      "lastGoodSha": "0d12641",
-      "lastGoodAgeMin": 94
+      "sha": "5a11636",
+      "ageMin": 1,
+      "lastGoodSha": "5a11636",
+      "lastGoodAgeMin": 1
     }
   },
   "prRerun": {},
   "warnSince": {
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-07T06:31:29.174Z",
+      "escalated": false
+    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
@@ -184,5 +200,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-07T04:20:33.332Z"
+  "supervisorWokeAt": "2026-12-07T06:31:29.174Z"
 }
