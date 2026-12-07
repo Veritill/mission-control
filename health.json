@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-07T12:04:16.673Z",
+  "at": "2026-12-07T13:48:11.838Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 52,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 43
+      "busyPct": 0
     },
     "core": {
-      "runs": 4,
-      "busyMin": 11,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 19
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 64,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 36
+      "busyPct": 0
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "ciQueued": 3,
+    "oldestQueuedMin": 283
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -56,7 +56,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -76,10 +76,6 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #3480 red for 123 min with no new push (failed: test): its lane is not fixing it"
-    },
-    {
-      "level": "warn",
       "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3491 — nothing builds them until a line names them",
       "repeated": true
     },
@@ -90,11 +86,15 @@
     },
     {
       "level": "info",
-      "text": "268 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "282 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $337 exceeds the $250 budget (Railway projected $137.28)",
+      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 283 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $338 exceeds the $250 budget (Railway projected $138.33)",
       "repeated": true
     },
     {
@@ -110,16 +110,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 76.8,
-    "railwayProjected": 137.28,
+    "railwayMonthToDate": 77.53,
+    "railwayProjected": 138.33,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T12:04:11.875Z",
+    "at": "2026-12-07T13:48:05.082Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 836,
+      "hits": 843,
       "misses": 4,
       "hydrations": 4
     },
@@ -161,7 +161,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T12:04:11.650Z",
+    "at": "2026-12-07T13:48:04.863Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -178,24 +178,20 @@
     "api": {
       "status": "SUCCESS",
       "sha": "fc74401",
-      "ageMin": 34,
+      "ageMin": 138,
       "lastGoodSha": "fc74401",
-      "lastGoodAgeMin": 34
+      "lastGoodAgeMin": 138
     },
     "web": {
       "status": "SUCCESS",
       "sha": "fc74401",
-      "ageMin": 34,
+      "ageMin": 138,
       "lastGoodSha": "fc74401",
-      "lastGoodAgeMin": 34
+      "lastGoodAgeMin": 138
     }
   },
   "prRerun": {},
   "warnSince": {
-    "PR ## red for # min with no new push (failed: test): its lane is not fixing it": {
-      "since": "2026-12-07T12:03:41.540Z",
-      "escalated": false
-    },
     "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
       "since": "2026-12-07T10:53:19.137Z",
       "escalated": false
@@ -204,10 +200,14 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
+    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
+      "since": "2026-12-07T13:47:31.718Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-07T12:03:41.540Z"
+  "supervisorWokeAt": "2026-12-07T13:47:31.718Z"
 }
