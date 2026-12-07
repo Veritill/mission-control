@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-07T21:39:37.983Z",
+  "at": "2026-12-07T22:05:45.847Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 5,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 4
     },
     "core": {
-      "runs": 2,
-      "busyMin": 3,
-      "waitMin": 0,
-      "busyPct": 5
+      "runs": 7,
+      "busyMin": 20,
+      "waitMin": 12,
+      "busyPct": 33
     },
     "planner": {
       "runs": 0,
@@ -21,22 +21,22 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 5,
+      "busyMin": 37,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 20
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 2,
-    "oldestQueuedMin": 101
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -76,54 +76,37 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #3508: could not run the machine gate (exit 2); treating as green, not gate-held"
-    },
-    {
-      "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
-    },
-    {
-      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "402 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 79 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "419 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 85 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 90 min); every 'veritill' runner is online and busy — a backlog, not an outage",
-      "repeated": true
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $343 exceeds the $250 budget (Railway projected $142.56)",
+      "text": "projected development cost $343 exceeds the $250 budget (Railway projected $142.76)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 80.58,
-    "railwayProjected": 142.56,
+    "railwayMonthToDate": 80.74,
+    "railwayProjected": 142.76,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T21:39:30.932Z",
+    "at": "2026-12-07T22:05:40.706Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 875,
+      "hits": 877,
       "misses": 4,
       "hydrations": 4
     },
@@ -160,12 +143,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-07T20:05:55.218Z",
+      "checkedAt": "2026-12-07T22:00:01.793Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T21:39:30.717Z",
+    "at": "2026-12-07T22:05:40.491Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -180,37 +163,25 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "78499e9",
-      "ageMin": 95,
-      "lastGoodSha": "78499e9",
-      "lastGoodAgeMin": 95
+      "status": "BUILDING",
+      "sha": "4b48eb5",
+      "ageMin": 0,
+      "lastGoodSha": "8cd77c2",
+      "lastGoodAgeMin": 7
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "78499e9",
-      "ageMin": 95,
-      "lastGoodSha": "78499e9",
-      "lastGoodAgeMin": 95
+      "status": "BUILDING",
+      "sha": "4b48eb5",
+      "ageMin": 0,
+      "lastGoodSha": "8cd77c2",
+      "lastGoodAgeMin": 7
     }
   },
   "prRerun": {},
   "warnSince": {
-    "PR ##: could not run the machine gate (exit #); treating as green, not gate-held": {
-      "since": "2026-12-07T21:38:49.843Z",
-      "escalated": false
-    },
-    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
-      "since": "2026-12-07T21:38:49.843Z",
-      "escalated": false
-    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
-    },
-    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
-      "since": "2026-12-07T17:49:58.984Z",
-      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
