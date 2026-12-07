@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T21:09:39.782Z",
+  "at": "2026-12-07T00:34:59.234Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 4,
-      "busyMin": 15,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 25
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 57,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 32
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -81,7 +81,8 @@
     },
     {
       "level": "warn",
-      "text": "CHAIN is empty while line \"131ao. #3240 S Data Hub slice 4: delete the old menu, prep-l...\" is eligible (#3240: open, after items closed, no PR): Core's hand-out skipped it"
+      "text": "CHAIN is empty while line \"131ao. #3240 S Data Hub slice 4: delete the old menu, prep-l...\" is eligible (#3240: open, after items closed, no PR): Core's hand-out skipped it",
+      "repeated": true
     },
     {
       "level": "warn",
@@ -90,7 +91,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $133.03)",
+      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $133.09)",
       "repeated": true
     },
     {
@@ -102,16 +103,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 72.92,
-    "railwayProjected": 133.03,
+    "railwayMonthToDate": 73.39,
+    "railwayProjected": 133.09,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-06T21:09:33.881Z",
+    "at": "2026-12-07T00:34:56.944Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 777,
+      "hits": 790,
       "misses": 4,
       "hydrations": 4
     },
@@ -153,7 +154,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-06T21:09:33.650Z",
+    "at": "2026-12-07T00:34:56.718Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -170,16 +171,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "e81967b",
-      "ageMin": 48,
+      "ageMin": 253,
       "lastGoodSha": "e81967b",
-      "lastGoodAgeMin": 48
+      "lastGoodAgeMin": 253
     },
     "web": {
       "status": "SUCCESS",
       "sha": "e81967b",
-      "ageMin": 48,
+      "ageMin": 253,
       "lastGoodSha": "e81967b",
-      "lastGoodAgeMin": 48
+      "lastGoodAgeMin": 253
     }
   },
   "prRerun": {},
