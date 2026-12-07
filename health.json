@@ -1,42 +1,42 @@
 {
-  "at": "2026-12-07T04:21:07.436Z",
+  "at": "2026-12-07T06:00:54.234Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 37,
-      "waitMin": 0,
-      "busyPct": 31
-    },
-    "core": {
-      "runs": 2,
-      "busyMin": 4,
-      "waitMin": 0,
-      "busyPct": 7
-    },
-    "planner": {
-      "runs": 2,
-      "busyMin": 21,
-      "waitMin": 0,
-      "busyPct": 35
-    },
-    "ci": {
-      "runs": 1,
+      "runs": 0,
       "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
+    },
+    "core": {
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
+    },
+    "planner": {
+      "runs": 6,
+      "busyMin": 31,
+      "waitMin": 7,
+      "busyPct": 51
+    },
+    "ci": {
+      "runs": 1,
+      "busyMin": 1,
+      "waitMin": 0,
+      "busyPct": 1
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 23,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 6
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
@@ -81,41 +81,28 @@
     },
     {
       "level": "warn",
-      "text": "CHAIN is empty while line \"131ao. #3240 S Data Hub slice 4: delete the old menu, prep-l...\" is eligible (#3240: open, after items closed, no PR): Core's hand-out skipped it",
-      "repeated": true
-    },
-    {
-      "level": "warn",
-      "text": "1 agents run(s) failed in the last hour (47742792580): the build's own workflow is erroring, not a lane's tests"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.86)",
+      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.83)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 73.74,
-    "railwayProjected": 132.86,
+    "railwayMonthToDate": 73.88,
+    "railwayProjected": 132.83,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T04:21:03.694Z",
+    "at": "2026-12-07T06:00:52.491Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 805,
+      "hits": 812,
       "misses": 4,
       "hydrations": 4
     },
@@ -152,12 +139,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-06T20:22:44.798Z",
+      "checkedAt": "2026-12-07T04:27:42.789Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T04:21:03.470Z",
+    "at": "2026-12-07T06:00:52.258Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,17 +160,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "e81967b",
-      "ageMin": 479,
-      "lastGoodSha": "e81967b",
-      "lastGoodAgeMin": 479
+      "sha": "0d12641",
+      "ageMin": 94,
+      "lastGoodSha": "0d12641",
+      "lastGoodAgeMin": 94
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "e81967b",
-      "ageMin": 479,
-      "lastGoodSha": "e81967b",
-      "lastGoodAgeMin": 479
+      "sha": "0d12641",
+      "ageMin": 94,
+      "lastGoodSha": "0d12641",
+      "lastGoodAgeMin": 94
     }
   },
   "prRerun": {},
@@ -191,14 +178,6 @@
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
-    },
-    "CHAIN is empty while line \"#ao. ## S Data Hub slice #: delete the old menu, prep": {
-      "since": "2026-12-06T20:36:02.822Z",
-      "escalated": false
-    },
-    "# agents run(s) failed in the last hour (#): the build's own workflow is errorin": {
-      "since": "2026-12-07T04:20:33.332Z",
-      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
