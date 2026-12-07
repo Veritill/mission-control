@@ -1,47 +1,47 @@
 {
-  "at": "2026-12-07T06:32:01.129Z",
+  "at": "2026-12-07T07:21:54.024Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 60,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 50
+      "busyPct": 0
     },
     "core": {
-      "runs": 4,
-      "busyMin": 11,
-      "waitMin": 21,
-      "busyPct": 19
+      "runs": 2,
+      "busyMin": 8,
+      "waitMin": 2,
+      "busyPct": 13
     },
     "planner": {
-      "runs": 18,
-      "busyMin": 34,
-      "waitMin": 13,
-      "busyPct": 56
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 83,
+      "runs": 4,
+      "busyMin": 54,
       "waitMin": 0,
-      "busyPct": 46
+      "busyPct": 30
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 1
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -76,7 +76,7 @@
   "findings": [
     {
       "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+      "text": "#3461 is status:in-progress (lane solo) with no 🟢 note in 30 min, no PR and no lane run queued or running: nobody is on it"
     },
     {
       "level": "warn",
@@ -85,11 +85,11 @@
     },
     {
       "level": "info",
-      "text": "158 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "170 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $333 exceeds the $250 budget (Railway projected $132.99)",
+      "text": "projected development cost $334 exceeds the $250 budget (Railway projected $133.85)",
       "repeated": true
     },
     {
@@ -105,16 +105,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 74.04,
-    "railwayProjected": 132.99,
+    "railwayMonthToDate": 74.54,
+    "railwayProjected": 133.85,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T06:31:56.306Z",
+    "at": "2026-12-07T07:21:49.516Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 814,
+      "hits": 817,
       "misses": 4,
       "hydrations": 4
     },
@@ -151,12 +151,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-07T06:31:32.645Z",
+      "checkedAt": "2026-12-07T06:51:25.994Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T06:31:56.097Z",
+    "at": "2026-12-07T07:21:49.296Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -172,23 +172,23 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "5a11636",
-      "ageMin": 1,
-      "lastGoodSha": "5a11636",
-      "lastGoodAgeMin": 1
+      "sha": "673ff6a",
+      "ageMin": 31,
+      "lastGoodSha": "673ff6a",
+      "lastGoodAgeMin": 31
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "5a11636",
-      "ageMin": 1,
-      "lastGoodSha": "5a11636",
-      "lastGoodAgeMin": 1
+      "sha": "673ff6a",
+      "ageMin": 31,
+      "lastGoodSha": "673ff6a",
+      "lastGoodAgeMin": 31
     }
   },
   "prRerun": {},
   "warnSince": {
-    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
-      "since": "2026-12-07T06:31:29.174Z",
+    "## is status:in-progress (lane solo) with no 🟢 note in # min, no PR and no lane": {
+      "since": "2026-12-07T07:21:21.991Z",
       "escalated": false
     },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
@@ -200,5 +200,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-07T06:31:29.174Z"
+  "supervisorWokeAt": "2026-12-07T07:21:21.991Z"
 }
