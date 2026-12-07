@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-07T10:01:05.784Z",
+  "at": "2026-12-07T10:53:55.862Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
+      "runs": 2,
       "busyMin": 13,
-      "waitMin": 10,
+      "waitMin": 0,
       "busyPct": 11
     },
     "core": {
-      "runs": 4,
-      "busyMin": 15,
-      "waitMin": 5,
-      "busyPct": 25
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 7,
-      "busyMin": 177,
+      "runs": 1,
+      "busyMin": 32,
       "waitMin": 0,
-      "busyPct": 98
+      "busyPct": 18
     }
   },
   "queue": {
@@ -56,7 +56,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,37 +76,45 @@
   "findings": [
     {
       "level": "warn",
+      "text": "ready issue(s) with no line in docs/ops/lane-schedule.md: #3491 — nothing builds them until a line names them"
+    },
+    {
+      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "228 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 7 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "234 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 7 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $336 exceeds the $250 budget (Railway projected $135.79)",
+      "text": "projected development cost $336 exceeds the $250 budget (Railway projected $136.31)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 75.85,
-    "railwayProjected": 135.79,
+    "railwayMonthToDate": 76.17,
+    "railwayProjected": 136.31,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T10:01:01.451Z",
+    "at": "2026-12-07T10:53:50.967Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 828,
+      "hits": 832,
       "misses": 4,
       "hydrations": 4
     },
@@ -148,7 +156,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T10:01:01.224Z",
+    "at": "2026-12-07T10:53:50.749Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,20 +173,24 @@
     "api": {
       "status": "SUCCESS",
       "sha": "c0d645b",
-      "ageMin": 44,
+      "ageMin": 97,
       "lastGoodSha": "c0d645b",
-      "lastGoodAgeMin": 44
+      "lastGoodAgeMin": 97
     },
     "web": {
       "status": "SUCCESS",
       "sha": "c0d645b",
-      "ageMin": 44,
+      "ageMin": 97,
       "lastGoodSha": "c0d645b",
-      "lastGoodAgeMin": 44
+      "lastGoodAgeMin": 97
     }
   },
   "prRerun": {},
   "warnSince": {
+    "ready issue(s) with no line in docs/ops/lane-schedule.md: ## — nothing builds th": {
+      "since": "2026-12-07T10:53:19.137Z",
+      "escalated": false
+    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
@@ -188,5 +200,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-07T08:16:04.522Z"
+  "supervisorWokeAt": "2026-12-07T10:53:19.137Z"
 }
