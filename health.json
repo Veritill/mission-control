@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-07T07:21:54.024Z",
+  "at": "2026-12-07T08:16:42.740Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 37,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 31
     },
     "core": {
-      "runs": 2,
-      "busyMin": 8,
-      "waitMin": 2,
-      "busyPct": 13
+      "runs": 4,
+      "busyMin": 11,
+      "waitMin": 17,
+      "busyPct": 19
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 1,
+      "busyMin": 4,
+      "waitMin": 6,
+      "busyPct": 7
     },
     "ci": {
       "runs": 4,
-      "busyMin": 54,
+      "busyMin": 172,
       "waitMin": 0,
-      "busyPct": 30
+      "busyPct": 96
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "ciQueued": 2,
+    "oldestQueuedMin": 54
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -76,20 +76,20 @@
   "findings": [
     {
       "level": "warn",
-      "text": "#3461 is status:in-progress (lane solo) with no 🟢 note in 30 min, no PR and no lane run queued or running: nobody is on it"
-    },
-    {
-      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "170 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "184 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $334 exceeds the $250 budget (Railway projected $133.85)",
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 54 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $334 exceeds the $250 budget (Railway projected $134.36)",
       "repeated": true
     },
     {
@@ -105,16 +105,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 74.54,
-    "railwayProjected": 133.85,
+    "railwayMonthToDate": 74.94,
+    "railwayProjected": 134.36,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-07T07:21:49.516Z",
+    "at": "2026-12-07T08:16:37.697Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 817,
+      "hits": 821,
       "misses": 4,
       "hydrations": 4
     },
@@ -145,7 +145,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-07T00:34:57.336Z",
+      "checkedAt": "2026-12-07T07:21:49.887Z",
       "error": null
     },
     "staging": {
@@ -156,7 +156,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-07T07:21:49.296Z",
+    "at": "2026-12-07T08:16:37.471Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,32 +173,32 @@
     "api": {
       "status": "SUCCESS",
       "sha": "673ff6a",
-      "ageMin": 31,
+      "ageMin": 86,
       "lastGoodSha": "673ff6a",
-      "lastGoodAgeMin": 31
+      "lastGoodAgeMin": 86
     },
     "web": {
       "status": "SUCCESS",
       "sha": "673ff6a",
-      "ageMin": 31,
+      "ageMin": 86,
       "lastGoodSha": "673ff6a",
-      "lastGoodAgeMin": 31
+      "lastGoodAgeMin": 86
     }
   },
   "prRerun": {},
   "warnSince": {
-    "## is status:in-progress (lane solo) with no 🟢 note in # min, no PR and no lane": {
-      "since": "2026-12-07T07:21:21.991Z",
-      "escalated": false
-    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
+    },
+    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
+      "since": "2026-12-07T08:16:04.522Z",
+      "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-07T07:21:21.991Z"
+  "supervisorWokeAt": "2026-12-07T08:16:04.522Z"
 }
