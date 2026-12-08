@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-08T08:21:36.172Z",
+  "at": "2026-12-08T08:31:06.530Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 3,
-      "busyMin": 25,
+      "busyMin": 34,
       "waitMin": 0,
-      "busyPct": 20
+      "busyPct": 28
     },
     "core": {
       "runs": 6,
@@ -22,15 +22,15 @@
     },
     "ci": {
       "runs": 5,
-      "busyMin": 93,
+      "busyMin": 131,
       "waitMin": 0,
-      "busyPct": 52
+      "busyPct": 73
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 0,
     "ciQueued": 1,
-    "oldestQueuedMin": 16
+    "oldestQueuedMin": 26
   },
   "runners": [
     {
@@ -85,25 +85,33 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $347 exceeds the $250 budget (Railway projected $147.11)",
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 26 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $347 exceeds the $250 budget (Railway projected $147.18)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 84.51,
-    "railwayProjected": 147.11,
+    "railwayMonthToDate": 84.59,
+    "railwayProjected": 147.18,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-08T08:21:31.766Z",
+    "at": "2026-12-08T08:31:00.720Z",
     "tenantContext": {
       "entries": 1,
       "hits": 918,
@@ -137,7 +145,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-08T01:49:23.118Z",
+      "checkedAt": "2026-12-08T08:21:32.123Z",
       "error": null
     },
     "staging": {
@@ -148,7 +156,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-08T08:21:31.541Z",
+    "at": "2026-12-08T08:31:00.496Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +173,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "421a8d4",
-      "ageMin": 118,
+      "ageMin": 127,
       "lastGoodSha": "421a8d4",
-      "lastGoodAgeMin": 118
+      "lastGoodAgeMin": 127
     },
     "web": {
       "status": "SUCCESS",
       "sha": "421a8d4",
-      "ageMin": 118,
+      "ageMin": 127,
       "lastGoodSha": "421a8d4",
-      "lastGoodAgeMin": 118
+      "lastGoodAgeMin": 127
     }
   },
   "prRerun": {},
@@ -183,10 +191,14 @@
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
     },
+    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
+      "since": "2026-12-08T08:30:34.248Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-08T07:47:27.900Z"
+  "supervisorWokeAt": "2026-12-08T08:30:34.248Z"
 }
