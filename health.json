@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-08T20:18:26.012Z",
+  "at": "2026-12-08T20:47:59.839Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 9,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 8
     },
     "core": {
-      "runs": 1,
-      "busyMin": 1,
-      "waitMin": 0,
-      "busyPct": 1
+      "runs": 4,
+      "busyMin": 16,
+      "waitMin": 2,
+      "busyPct": 26
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 4,
+      "busyMin": 41,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 23
     }
   },
   "queue": {
-    "agentsQueued": 1,
-    "ciQueued": 4,
-    "oldestQueuedMin": 202
+    "agentsQueued": 0,
+    "ciQueued": 2,
+    "oldestQueuedMin": 113
   },
   "runners": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,16 +76,16 @@
   "findings": [
     {
       "level": "info",
-      "text": "462 agents runs today (over 120), but the largest same-item density is only 9 in any 15-minute window (dominant pair 67 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "475 agents runs today (over 120), but the largest same-item density is only 9 in any 15-minute window (dominant pair 72 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 202 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 113 min); every 'veritill' runner is online and busy — a backlog, not an outage",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $352 exceeds the $250 budget (Railway projected $152.12)",
+      "text": "projected development cost $353 exceeds the $250 budget (Railway projected $152.5)",
       "repeated": true
     },
     {
@@ -97,16 +97,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 88.92,
-    "railwayProjected": 152.12,
+    "railwayMonthToDate": 89.15,
+    "railwayProjected": 152.5,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-08T20:18:22.756Z",
+    "at": "2026-12-08T20:47:56.520Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 965,
+      "hits": 967,
       "misses": 4,
       "hydrations": 4
     },
@@ -148,7 +148,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-08T20:18:22.527Z",
+    "at": "2026-12-08T20:47:56.279Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "c394f12",
-      "ageMin": 125,
+      "ageMin": 154,
       "lastGoodSha": "c394f12",
-      "lastGoodAgeMin": 125
+      "lastGoodAgeMin": 154
     },
     "web": {
       "status": "SUCCESS",
       "sha": "c394f12",
-      "ageMin": 125,
+      "ageMin": 154,
       "lastGoodSha": "c394f12",
-      "lastGoodAgeMin": 125
+      "lastGoodAgeMin": 154
     }
   },
   "prRerun": {},
