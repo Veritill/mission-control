@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-08T06:19:49.693Z",
+  "at": "2026-12-08T07:48:02.233Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 3,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 0
     },
     "core": {
       "runs": 1,
-      "busyMin": 3,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 6
+      "busyPct": 1
     },
     "planner": {
-      "runs": 2,
-      "busyMin": 17,
-      "waitMin": 15,
-      "busyPct": 28
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 7,
-      "busyMin": 137,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 76
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 9,
+    "agentsQueued": 1,
     "ciQueued": 3,
-    "oldestQueuedMin": 61
+    "oldestQueuedMin": 126
   },
   "runners": [
     {
@@ -76,42 +76,50 @@
   "findings": [
     {
       "level": "warn",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+    },
+    {
+      "level": "warn",
       "text": "needs you: #2448, #2315, #2013, #1940, #1897, #1083 open over a day with a schedule line waiting on it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "242 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 33 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "251 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 36 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 61 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 126 min); every 'veritill' runner is online and busy — a backlog, not an outage",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $347 exceeds the $250 budget (Railway projected $146.62)",
+      "text": "projected development cost $347 exceeds the $250 budget (Railway projected $146.92)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 83.68,
-    "railwayProjected": 146.62,
+    "railwayMonthToDate": 84.24,
+    "railwayProjected": 146.92,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-08T06:19:45.825Z",
+    "at": "2026-12-08T07:47:57.435Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 909,
+      "hits": 915,
       "misses": 4,
       "hydrations": 4
     },
@@ -148,12 +156,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-08T05:18:35.057Z",
+      "checkedAt": "2026-12-08T06:24:53.380Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-08T06:19:45.600Z",
+    "at": "2026-12-08T07:47:57.213Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -169,21 +177,25 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "66f6f3f",
-      "ageMin": 62,
-      "lastGoodSha": "66f6f3f",
-      "lastGoodAgeMin": 62
+      "sha": "421a8d4",
+      "ageMin": 84,
+      "lastGoodSha": "421a8d4",
+      "lastGoodAgeMin": 84
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "66f6f3f",
-      "ageMin": 62,
-      "lastGoodSha": "66f6f3f",
-      "lastGoodAgeMin": 62
+      "sha": "421a8d4",
+      "ageMin": 84,
+      "lastGoodSha": "421a8d4",
+      "lastGoodAgeMin": 84
     }
   },
   "prRerun": {},
   "warnSince": {
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-08T07:47:27.900Z",
+      "escalated": false
+    },
     "needs you: ##, ##, ##, ##, ##, ## open over a day with a schedule line waiting o": {
       "since": "2026-11-24T15:24:18.825Z",
       "escalated": true
@@ -197,5 +209,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-08T04:59:37.592Z"
+  "supervisorWokeAt": "2026-12-08T07:47:27.900Z"
 }
