@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-08T03:09:26.774Z",
+  "at": "2026-12-08T03:58:21.229Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 19,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 16
     },
     "core": {
-      "runs": 4,
-      "busyMin": 7,
-      "waitMin": 9,
-      "busyPct": 12
+      "runs": 6,
+      "busyMin": 11,
+      "waitMin": 4,
+      "busyPct": 19
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 17,
+      "runs": 5,
+      "busyMin": 74,
       "waitMin": 0,
-      "busyPct": 10
+      "busyPct": 41
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -46,12 +46,12 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -81,7 +81,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $345 exceeds the $250 budget (Railway projected $145.28)",
+      "text": "projected development cost $346 exceeds the $250 budget (Railway projected $145.75)",
       "repeated": true
     },
     {
@@ -93,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 82.46,
-    "railwayProjected": 145.28,
+    "railwayMonthToDate": 82.77,
+    "railwayProjected": 145.75,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-08T03:09:23.763Z",
+    "at": "2026-12-08T03:58:16.890Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 897,
+      "hits": 900,
       "misses": 4,
       "hydrations": 4
     },
@@ -139,12 +139,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-08T03:09:11.362Z",
+      "checkedAt": "2026-12-08T03:19:51.518Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-08T03:09:23.551Z",
+    "at": "2026-12-08T03:58:16.675Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -160,17 +160,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "cc5d731",
-      "ageMin": 1,
-      "lastGoodSha": "cc5d731",
-      "lastGoodAgeMin": 1
+      "sha": "5053165",
+      "ageMin": 40,
+      "lastGoodSha": "5053165",
+      "lastGoodAgeMin": 40
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "cc5d731",
-      "ageMin": 1,
-      "lastGoodSha": "cc5d731",
-      "lastGoodAgeMin": 1
+      "sha": "5053165",
+      "ageMin": 40,
+      "lastGoodSha": "5053165",
+      "lastGoodAgeMin": 40
     }
   },
   "prRerun": {},
