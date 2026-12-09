@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-09T01:59:28.163Z",
+  "at": "2026-12-09T02:26:28.164Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 2,
+      "busyMin": 23,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 19
     },
     "core": {
-      "runs": 1,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 1
+      "runs": 3,
+      "busyMin": 10,
+      "waitMin": 4,
+      "busyPct": 17
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 5,
+      "busyMin": 29,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 16
     }
   },
   "queue": {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,7 +76,7 @@
   "findings": [
     {
       "level": "warn",
-      "text": "projected development cost $356 exceeds the $250 budget (Railway projected $156.25)",
+      "text": "projected development cost $357 exceeds the $250 budget (Railway projected $156.64)",
       "repeated": true
     },
     {
@@ -88,16 +88,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 91.12,
-    "railwayProjected": 156.25,
+    "railwayMonthToDate": 91.31,
+    "railwayProjected": 156.64,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-09T01:59:24.577Z",
+    "at": "2026-12-09T02:26:24.034Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 988,
+      "hits": 990,
       "misses": 4,
       "hydrations": 4
     },
@@ -134,12 +134,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T00:38:12.600Z",
+      "checkedAt": "2026-12-09T02:08:09.047Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-09T01:59:24.355Z",
+    "at": "2026-12-09T02:26:23.807Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -155,17 +155,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "7e09a3a",
-      "ageMin": 82,
-      "lastGoodSha": "7e09a3a",
-      "lastGoodAgeMin": 82
+      "sha": "cacfc78",
+      "ageMin": 19,
+      "lastGoodSha": "cacfc78",
+      "lastGoodAgeMin": 19
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "7e09a3a",
-      "ageMin": 82,
-      "lastGoodSha": "7e09a3a",
-      "lastGoodAgeMin": 82
+      "sha": "cacfc78",
+      "ageMin": 19,
+      "lastGoodSha": "cacfc78",
+      "lastGoodAgeMin": 19
     }
   },
   "prRerun": {},
