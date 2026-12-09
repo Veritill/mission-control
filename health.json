@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-09T21:35:56.087Z",
+  "at": "2026-12-09T23:45:14.654Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 8,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 7
+      "busyPct": 0
     },
     "core": {
-      "runs": 2,
-      "busyMin": 3,
-      "waitMin": 12,
-      "busyPct": 5
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 8,
-      "waitMin": 1,
-      "busyPct": 14
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 23,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 13
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 0,
-    "ciQueued": 7,
-    "oldestQueuedMin": 96
+    "agentsQueued": 1,
+    "ciQueued": 5,
+    "oldestQueuedMin": 225
   },
   "runners": [
     {
@@ -76,15 +76,16 @@
   "findings": [
     {
       "level": "info",
-      "text": "465 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 82 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "467 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 82 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "CI queue: 6 run(s) waiting 20+ min for label 'veritill' (longest 96 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+      "text": "CI queue: 5 run(s) waiting 20+ min for label 'veritill' (longest 225 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $193.58)",
+      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.36)",
       "repeated": true
     },
     {
@@ -96,13 +97,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 98.12,
-    "railwayProjected": 193.58,
+    "railwayMonthToDate": 98.82,
+    "railwayProjected": 193.36,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-09T21:35:49.767Z",
+    "at": "2026-12-09T23:45:11.855Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -115,8 +116,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 67,
-      "misses": 98,
+      "hits": 87,
+      "misses": 117,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -142,12 +143,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T20:13:38.874Z",
+      "checkedAt": "2026-12-09T22:23:04.161Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-09T21:35:49.565Z",
+    "at": "2026-12-09T23:45:11.636Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -162,17 +163,17 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "928f920",
-      "ageMin": 83,
-      "lastGoodSha": "928f920",
+      "status": "BUILDING",
+      "sha": "d1008da",
+      "ageMin": 0,
+      "lastGoodSha": "bcf180c",
       "lastGoodAgeMin": 83
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "928f920",
-      "ageMin": 83,
-      "lastGoodSha": "928f920",
+      "status": "BUILDING",
+      "sha": "d1008da",
+      "ageMin": 0,
+      "lastGoodSha": "bcf180c",
       "lastGoodAgeMin": 83
     }
   },
