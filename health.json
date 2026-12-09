@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-09T16:18:18.824Z",
+  "at": "2026-12-09T16:57:31.963Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 1,
-      "busyMin": 3,
+      "busyMin": 15,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 12
     },
     "core": {
-      "runs": 1,
-      "busyMin": 0,
+      "runs": 5,
+      "busyMin": 13,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 22
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 24,
+      "runs": 4,
+      "busyMin": 38,
       "waitMin": 0,
-      "busyPct": 13
+      "busyPct": 21
     }
   },
   "queue": {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -75,30 +75,38 @@
   "conflictWoken": {},
   "findings": [
     {
+      "level": "warn",
+      "text": "#3607 is status:in-progress (lane chain) with no 🟢 note in 30 min, no PR and no lane run queued or running: nobody is on it"
+    },
+    {
       "level": "info",
-      "text": "350 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 72 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "363 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 71 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $194.17)",
+      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $193.99)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 96.42,
-    "railwayProjected": 194.17,
+    "railwayMonthToDate": 96.59,
+    "railwayProjected": 193.99,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-09T16:18:14.763Z",
+    "at": "2026-12-09T16:57:24.145Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -138,12 +146,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T15:33:53.612Z",
+      "checkedAt": "2026-12-09T16:28:00.203Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-09T16:18:14.544Z",
+    "at": "2026-12-09T16:57:23.943Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -159,25 +167,29 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "212f9af",
-      "ageMin": 46,
-      "lastGoodSha": "212f9af",
-      "lastGoodAgeMin": 46
+      "sha": "aec38aa",
+      "ageMin": 30,
+      "lastGoodSha": "aec38aa",
+      "lastGoodAgeMin": 30
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "212f9af",
-      "ageMin": 46,
-      "lastGoodSha": "212f9af",
-      "lastGoodAgeMin": 46
+      "sha": "aec38aa",
+      "ageMin": 30,
+      "lastGoodSha": "aec38aa",
+      "lastGoodAgeMin": 30
     }
   },
   "prRerun": {},
   "warnSince": {
+    "## is status:in-progress (lane chain) with no 🟢 note in # min, no PR and no lan": {
+      "since": "2026-12-09T16:56:44.968Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-09T11:43:17.010Z"
+  "supervisorWokeAt": "2026-12-09T16:56:44.968Z"
 }
