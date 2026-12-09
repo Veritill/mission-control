@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-09T04:44:39.032Z",
+  "at": "2026-12-09T05:47:34.338Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 15,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 12
     },
     "core": {
-      "runs": 2,
-      "busyMin": 4,
-      "waitMin": 9,
-      "busyPct": 7
+      "runs": 4,
+      "busyMin": 10,
+      "waitMin": 1,
+      "busyPct": 16
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 44,
+      "runs": 5,
+      "busyMin": 140,
       "waitMin": 0,
-      "busyPct": 25
+      "busyPct": 78
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 1,
-    "oldestQueuedMin": 69
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -75,16 +75,20 @@
   "conflictWoken": {},
   "findings": [
     {
+      "level": "warn",
+      "text": "PR #3612: could not run the machine gate (exit 2); treating as green, not gate-held"
+    },
+    {
+      "level": "warn",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+    },
+    {
       "level": "info",
-      "text": "164 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 32 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "189 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 39 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 69 min); every 'veritill' runner is online and busy — a backlog, not an outage"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $359 exceeds the $250 budget (Railway projected $158.66)",
+      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $194.21)",
       "repeated": true
     },
     {
@@ -93,23 +97,23 @@
     },
     {
       "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
+      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 92.21,
-    "railwayProjected": 158.66,
+    "railwayMonthToDate": 92.65,
+    "railwayProjected": 194.21,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-09T04:44:33.136Z",
+    "at": "2026-12-09T05:47:28.791Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 999,
+      "hits": 1003,
       "misses": 4,
       "hydrations": 4
     },
@@ -146,12 +150,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T04:06:12.989Z",
+      "checkedAt": "2026-12-09T05:06:52.249Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-09T04:44:32.939Z",
+    "at": "2026-12-09T05:47:28.585Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,23 +171,27 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "1a050d4",
-      "ageMin": 39,
-      "lastGoodSha": "1a050d4",
-      "lastGoodAgeMin": 39
+      "sha": "3894127",
+      "ageMin": 42,
+      "lastGoodSha": "3894127",
+      "lastGoodAgeMin": 42
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "1a050d4",
-      "ageMin": 39,
-      "lastGoodSha": "1a050d4",
-      "lastGoodAgeMin": 39
+      "sha": "3894127",
+      "ageMin": 42,
+      "lastGoodSha": "3894127",
+      "lastGoodAgeMin": 42
     }
   },
   "prRerun": {},
   "warnSince": {
-    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
-      "since": "2026-12-09T04:44:07.882Z",
+    "PR ##: could not run the machine gate (exit #); treating as green, not gate-held": {
+      "since": "2026-12-09T05:47:03.077Z",
+      "escalated": false
+    },
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-09T05:47:03.077Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -191,5 +199,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-09T04:44:07.882Z"
+  "supervisorWokeAt": "2026-12-09T05:47:03.077Z"
 }
