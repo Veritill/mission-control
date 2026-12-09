@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-09T03:53:35.324Z",
+  "at": "2026-12-09T04:44:39.032Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 23,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 19
+      "busyPct": 0
     },
     "core": {
-      "runs": 6,
-      "busyMin": 17,
-      "waitMin": 5,
-      "busyPct": 29
+      "runs": 2,
+      "busyMin": 4,
+      "waitMin": 9,
+      "busyPct": 7
     },
     "planner": {
-      "runs": 1,
-      "busyMin": 14,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 23
+      "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 124,
+      "runs": 3,
+      "busyMin": 44,
       "waitMin": 0,
-      "busyPct": 69
+      "busyPct": 25
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 1,
     "ciQueued": 1,
-    "oldestQueuedMin": 18
+    "oldestQueuedMin": 69
   },
   "runners": [
     {
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -76,15 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "156 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 29 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "164 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 32 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "1 agents run(s) failed in the last hour (48222367999): the build's own workflow is erroring, not a lane's tests"
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 69 min); every 'veritill' runner is online and busy — a backlog, not an outage"
     },
     {
       "level": "warn",
-      "text": "projected development cost $358 exceeds the $250 budget (Railway projected $157.86)",
+      "text": "projected development cost $359 exceeds the $250 budget (Railway projected $158.66)",
       "repeated": true
     },
     {
@@ -100,16 +100,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 91.86,
-    "railwayProjected": 157.86,
+    "railwayMonthToDate": 92.21,
+    "railwayProjected": 158.66,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-09T03:53:29.069Z",
+    "at": "2026-12-09T04:44:33.136Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 996,
+      "hits": 999,
       "misses": 4,
       "hydrations": 4
     },
@@ -146,12 +146,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T03:31:15.071Z",
+      "checkedAt": "2026-12-09T04:06:12.989Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-09T03:53:28.771Z",
+    "at": "2026-12-09T04:44:32.939Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,23 +167,23 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "9fb0f70",
-      "ageMin": 23,
-      "lastGoodSha": "9fb0f70",
-      "lastGoodAgeMin": 23
+      "sha": "1a050d4",
+      "ageMin": 39,
+      "lastGoodSha": "1a050d4",
+      "lastGoodAgeMin": 39
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "9fb0f70",
-      "ageMin": 23,
-      "lastGoodSha": "9fb0f70",
-      "lastGoodAgeMin": 23
+      "sha": "1a050d4",
+      "ageMin": 39,
+      "lastGoodSha": "1a050d4",
+      "lastGoodAgeMin": 39
     }
   },
   "prRerun": {},
   "warnSince": {
-    "# agents run(s) failed in the last hour (#): the build's own workflow is errorin": {
-      "since": "2026-12-09T03:53:02.351Z",
+    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
+      "since": "2026-12-09T04:44:07.882Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -191,5 +191,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-09T03:53:02.351Z"
+  "supervisorWokeAt": "2026-12-09T04:44:07.882Z"
 }
