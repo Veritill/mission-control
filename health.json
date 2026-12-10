@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-10T00:13:25.152Z",
+  "at": "2026-12-10T01:12:29.015Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 9,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 0
     },
     "core": {
-      "runs": 7,
-      "busyMin": 15,
-      "waitMin": 6,
-      "busyPct": 26
+      "runs": 2,
+      "busyMin": 4,
+      "waitMin": 0,
+      "busyPct": 6
     },
     "planner": {
       "runs": 0,
@@ -21,22 +21,22 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 53,
+      "runs": 4,
+      "busyMin": 130,
       "waitMin": 0,
-      "busyPct": 29
+      "busyPct": 72
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 8,
-    "oldestQueuedMin": 232
+    "ciQueued": 9,
+    "oldestQueuedMin": 299
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -75,13 +75,17 @@
   "conflictWoken": {},
   "findings": [
     {
+      "level": "fixed",
+      "text": "main is red on e2e only (run 48398214891): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
+    },
+    {
       "level": "warn",
-      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 232 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "text": "CI queue: 8 run(s) waiting 20+ min for label 'veritill' (longest 299 min); every 'veritill' runner is online and busy — a backlog, not an outage",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.45)",
+      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.35)",
       "repeated": true
     },
     {
@@ -93,13 +97,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 99.02,
-    "railwayProjected": 193.45,
+    "railwayMonthToDate": 99.34,
+    "railwayProjected": 193.35,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-10T00:13:21.083Z",
+    "at": "2026-12-10T01:12:24.067Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -144,7 +148,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-10T00:13:20.863Z",
+    "at": "2026-12-10T01:12:23.841Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -161,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "d1008da",
-      "ageMin": 29,
+      "ageMin": 88,
       "lastGoodSha": "d1008da",
-      "lastGoodAgeMin": 29
+      "lastGoodAgeMin": 88
     },
     "web": {
       "status": "SUCCESS",
       "sha": "d1008da",
-      "ageMin": 29,
+      "ageMin": 88,
       "lastGoodSha": "d1008da",
-      "lastGoodAgeMin": 29
+      "lastGoodAgeMin": 88
     }
   },
   "prRerun": {},
