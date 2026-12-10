@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-10T06:16:20.085Z",
+  "at": "2026-12-10T06:48:55.364Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 1,
-      "busyMin": 32,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 26
+      "busyPct": 1
     },
     "core": {
-      "runs": 6,
-      "busyMin": 11,
-      "waitMin": 0,
-      "busyPct": 19
+      "runs": 4,
+      "busyMin": 10,
+      "waitMin": 4,
+      "busyPct": 17
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 85,
+      "runs": 3,
+      "busyMin": 115,
       "waitMin": 0,
-      "busyPct": 47
+      "busyPct": 64
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 4,
-    "oldestQueuedMin": 150
+    "ciQueued": 3,
+    "oldestQueuedMin": 66
   },
   "runners": [
     {
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,16 +76,16 @@
   "findings": [
     {
       "level": "info",
-      "text": "main's own newest run (48483385682) is still running with nothing failed yet, superseding run 48466394490's failure (?) — not yet judged red"
+      "text": "main's own newest run (48483385682) is still running with nothing failed yet, superseding run 48466861639's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "CI queue: 2 run(s) waiting 20+ min for label 'veritill' (longest 150 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 66 min); every 'veritill' runner is online and busy — a backlog, not an outage",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.24)",
+      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.17)",
       "repeated": true
     },
     {
@@ -97,13 +97,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 101.1,
-    "railwayProjected": 193.24,
+    "railwayMonthToDate": 101.27,
+    "railwayProjected": 193.17,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-10T06:16:14.797Z",
+    "at": "2026-12-10T06:48:51.232Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -137,7 +137,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-09T23:45:12.185Z",
+      "checkedAt": "2026-12-10T06:16:15.145Z",
       "error": null
     },
     "staging": {
@@ -148,7 +148,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-10T06:16:14.585Z",
+    "at": "2026-12-10T06:48:51.027Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "5d78cee",
-      "ageMin": 13,
+      "ageMin": 46,
       "lastGoodSha": "5d78cee",
-      "lastGoodAgeMin": 13
+      "lastGoodAgeMin": 46
     },
     "web": {
       "status": "SUCCESS",
       "sha": "5d78cee",
-      "ageMin": 13,
+      "ageMin": 46,
       "lastGoodSha": "5d78cee",
-      "lastGoodAgeMin": 13
+      "lastGoodAgeMin": 46
     }
   },
   "prRerun": {},
