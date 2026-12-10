@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-10T03:29:24.162Z",
+  "at": "2026-12-10T05:42:17.252Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 2,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 0
     },
     "core": {
-      "runs": 2,
-      "busyMin": 4,
-      "waitMin": 8,
-      "busyPct": 6
+      "runs": 1,
+      "busyMin": 1,
+      "waitMin": 0,
+      "busyPct": 2
     },
     "planner": {
       "runs": 0,
@@ -22,15 +22,15 @@
     },
     "ci": {
       "runs": 1,
-      "busyMin": 30,
+      "busyMin": 50,
       "waitMin": 0,
-      "busyPct": 16
+      "busyPct": 28
     }
   },
   "queue": {
     "agentsQueued": 1,
-    "ciQueued": 2,
-    "oldestQueuedMin": 428
+    "ciQueued": 3,
+    "oldestQueuedMin": 129
   },
   "runners": [
     {
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -76,42 +76,35 @@
   "findings": [
     {
       "level": "warn",
-      "text": "2 pull request(s) green for 15+ min; Core is busy (no dispatch)"
-    },
-    {
-      "level": "warn",
-      "text": "main is RED (run 48437553088, failed: test) for 84 min — staging is not moving until a fix lands"
-    },
-    {
-      "level": "warn",
-      "text": "CI queue: 2 run(s) waiting 20+ min for label 'veritill' (longest 428 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.2)",
+      "text": "CI queue: 3 run(s) waiting 20+ min for label 'veritill' (longest 129 min); every 'veritill' runner is online and busy — a backlog, not an outage",
+      "repeated": true
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $193.12)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 100.1,
-    "railwayProjected": 193.2,
+    "railwayMonthToDate": 100.86,
+    "railwayProjected": 193.12,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-10T03:29:21.579Z",
+    "at": "2026-12-10T05:42:13.911Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -151,12 +144,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-10T03:18:20.985Z",
+      "checkedAt": "2026-12-10T03:34:06.076Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-10T03:29:21.377Z",
+    "at": "2026-12-10T05:42:13.707Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -172,27 +165,23 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "33ced79",
-      "ageMin": 12,
-      "lastGoodSha": "33ced79",
-      "lastGoodAgeMin": 12
+      "sha": "7da27ef",
+      "ageMin": 129,
+      "lastGoodSha": "7da27ef",
+      "lastGoodAgeMin": 129
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "33ced79",
-      "ageMin": 12,
-      "lastGoodSha": "33ced79",
-      "lastGoodAgeMin": 12
+      "sha": "7da27ef",
+      "ageMin": 129,
+      "lastGoodSha": "7da27ef",
+      "lastGoodAgeMin": 129
     }
   },
   "prRerun": {},
   "warnSince": {
     "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
       "since": "2026-12-10T03:29:00.259Z",
-      "escalated": false
-    },
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-10T02:57:15.230Z",
       "escalated": false
     },
     "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
