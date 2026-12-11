@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-11T16:14:30.247Z",
+  "at": "2026-12-11T17:34:37.942Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 25,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 21
+      "busyPct": 0
     },
     "core": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 54,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 30
     }
   },
   "queue": {
@@ -36,7 +36,7 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,15 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "173 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 55 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "184 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 57 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "fixed",
+      "text": "main is red on e2e only (run 48823231956): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
     },
     {
       "level": "warn",
-      "text": "main is RED (run 48801117469, failed: test) for 47 min — staging is not moving until a fix lands"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $189.51)",
+      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $189.66)",
       "repeated": true
     },
     {
@@ -96,13 +96,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 110.4,
-    "railwayProjected": 189.51,
+    "railwayMonthToDate": 110.76,
+    "railwayProjected": 189.66,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-11T16:14:28.647Z",
+    "at": "2026-12-11T17:34:35.428Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -142,12 +142,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-11T13:33:09.079Z",
+      "checkedAt": "2026-12-11T16:22:00.621Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-11T16:14:28.440Z",
+    "at": "2026-12-11T17:34:35.207Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,25 +163,21 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "554e5cd",
-      "ageMin": 163,
-      "lastGoodSha": "554e5cd",
-      "lastGoodAgeMin": 163
+      "sha": "ad98fc5",
+      "ageMin": 74,
+      "lastGoodSha": "ad98fc5",
+      "lastGoodAgeMin": 74
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "554e5cd",
-      "ageMin": 163,
-      "lastGoodSha": "554e5cd",
-      "lastGoodAgeMin": 163
+      "sha": "ad98fc5",
+      "ageMin": 74,
+      "lastGoodSha": "ad98fc5",
+      "lastGoodAgeMin": 74
     }
   },
   "prRerun": {},
   "warnSince": {
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-11T15:29:03.830Z",
-      "escalated": false
-    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
