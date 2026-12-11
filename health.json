@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T19:04:44.026Z",
+  "at": "2026-12-11T20:20:45.049Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 44,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 25
+      "busyPct": 0
     }
   },
   "queue": {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -76,11 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "204 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 64 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "209 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 66 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "fixed",
+      "text": "tenant-backup.yml last ran 13 h ago (over 12 h): GitHub dropped its cron — dispatched it by hand"
     },
     {
       "level": "warn",
-      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $189.64)",
+      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $189.66)",
       "repeated": true
     },
     {
@@ -92,13 +96,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 111.1,
-    "railwayProjected": 189.64,
+    "railwayMonthToDate": 111.4,
+    "railwayProjected": 189.66,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-11T19:04:40.952Z",
+    "at": "2026-12-11T20:20:42.307Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -143,7 +147,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-11T19:04:40.735Z",
+    "at": "2026-12-11T20:20:42.100Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -160,16 +164,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "80daea7",
-      "ageMin": 76,
+      "ageMin": 152,
       "lastGoodSha": "80daea7",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 152
     },
     "web": {
       "status": "SUCCESS",
       "sha": "80daea7",
-      "ageMin": 76,
+      "ageMin": 152,
       "lastGoodSha": "80daea7",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 152
     }
   },
   "prRerun": {},
