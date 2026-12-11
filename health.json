@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-11T01:59:28.830Z",
+  "at": "2026-12-11T02:57:18.228Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 25,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 21
+      "busyPct": 0
     },
     "core": {
-      "runs": 2,
-      "busyMin": 5,
-      "waitMin": 3,
-      "busyPct": 8
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 180,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 100
+      "busyPct": 0
     }
   },
   "queue": {
@@ -46,12 +46,12 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -75,30 +75,38 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "info",
-      "text": "main's own newest run (48686761275) is still running with nothing failed yet, superseding run 48686482354's failure (test) — not yet judged red"
+      "level": "fixed",
+      "text": "tenant-backup.yml last ran 12 h ago (over 12 h): GitHub dropped its cron — dispatched it by hand"
     },
     {
       "level": "warn",
-      "text": "projected development cost $388 exceeds the $250 budget (Railway projected $188.48)",
+      "text": "main is RED (run 48686761275, failed: test) for 38 min — staging is not moving until a fix lands"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $388 exceeds the $250 budget (Railway projected $188.19)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 106.42,
-    "railwayProjected": 188.48,
+    "railwayMonthToDate": 106.65,
+    "railwayProjected": 188.19,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-11T01:59:24.573Z",
+    "at": "2026-12-11T02:57:12.969Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -143,7 +151,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-11T01:59:24.364Z",
+    "at": "2026-12-11T02:57:12.768Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -160,24 +168,28 @@
     "api": {
       "status": "SUCCESS",
       "sha": "854adea",
-      "ageMin": 52,
+      "ageMin": 110,
       "lastGoodSha": "854adea",
-      "lastGoodAgeMin": 52
+      "lastGoodAgeMin": 110
     },
     "web": {
       "status": "SUCCESS",
       "sha": "854adea",
-      "ageMin": 52,
+      "ageMin": 110,
       "lastGoodSha": "854adea",
-      "lastGoodAgeMin": 52
+      "lastGoodAgeMin": 110
     }
   },
   "prRerun": {},
   "warnSince": {
+    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
+      "since": "2026-12-11T02:56:52.313Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-10T23:51:43.639Z"
+  "supervisorWokeAt": "2026-12-11T02:56:52.313Z"
 }
