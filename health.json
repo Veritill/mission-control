@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-12T05:05:21.744Z",
+  "at": "2026-12-12T05:34:07.266Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 5,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 4
     },
     "core": {
-      "runs": 4,
-      "busyMin": 34,
-      "waitMin": 8,
-      "busyPct": 56
+      "runs": 3,
+      "busyMin": 9,
+      "waitMin": 39,
+      "busyPct": 14
     },
     "planner": {
-      "runs": 4,
-      "busyMin": 36,
+      "runs": 2,
+      "busyMin": 15,
       "waitMin": 14,
-      "busyPct": 60
+      "busyPct": 24
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 25,
+      "runs": 8,
+      "busyMin": 126,
       "waitMin": 0,
-      "busyPct": 14
+      "busyPct": 70
     }
   },
   "queue": {
-    "agentsQueued": 30,
+    "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 19
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,19 +76,21 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #3713: could not run the machine gate (exit 2); treating as green, not gate-held"
+      "text": "PR #3713: could not run the machine gate (exit 2); treating as green, not gate-held",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "repeated": true
     },
     {
       "level": "info",
-      "text": "146 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 28 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "162 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 32 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $391 exceeds the $250 budget (Railway projected $191.02)",
+      "text": "projected development cost $391 exceeds the $250 budget (Railway projected $191.37)",
       "repeated": true
     },
     {
@@ -100,13 +102,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 113.91,
-    "railwayProjected": 191.02,
+    "railwayMonthToDate": 114.11,
+    "railwayProjected": 191.37,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-12T05:05:18.886Z",
+    "at": "2026-12-12T05:34:04.426Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -146,12 +148,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-12T04:53:08.700Z",
+      "checkedAt": "2026-12-12T05:29:54.442Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-12T05:05:18.671Z",
+    "at": "2026-12-12T05:34:04.221Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,17 +169,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "7203200",
-      "ageMin": 13,
-      "lastGoodSha": "7203200",
-      "lastGoodAgeMin": 13
+      "sha": "ed75883",
+      "ageMin": 5,
+      "lastGoodSha": "ed75883",
+      "lastGoodAgeMin": 5
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "7203200",
-      "ageMin": 13,
-      "lastGoodSha": "7203200",
-      "lastGoodAgeMin": 13
+      "sha": "ed75883",
+      "ageMin": 5,
+      "lastGoodSha": "ed75883",
+      "lastGoodAgeMin": 5
     }
   },
   "prRerun": {},
