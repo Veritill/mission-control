@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-12T03:41:19.556Z",
+  "at": "2026-12-12T04:33:35.120Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 1,
-      "busyMin": 2,
+      "busyMin": 5,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 4
     },
     "core": {
-      "runs": 3,
-      "busyMin": 8,
-      "waitMin": 0,
-      "busyPct": 14
+      "runs": 6,
+      "busyMin": 14,
+      "waitMin": 1,
+      "busyPct": 23
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 104,
+      "runs": 5,
+      "busyMin": 203,
       "waitMin": 0,
-      "busyPct": 58
+      "busyPct": 113
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 3,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -76,25 +76,41 @@
   "findings": [
     {
       "level": "warn",
-      "text": "projected development cost $391 exceeds the $250 budget (Railway projected $190.5)",
+      "text": "PR #3713: could not run the machine gate (exit 2); treating as green, not gate-held"
+    },
+    {
+      "level": "warn",
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+    },
+    {
+      "level": "info",
+      "text": "main's own newest run (48927761760) is still running with nothing failed yet, superseding run 48927620346's failure (?) — not yet judged red"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $391 exceeds the $250 budget (Railway projected $191.03)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 113.39,
-    "railwayProjected": 190.5,
+    "railwayMonthToDate": 113.79,
+    "railwayProjected": 191.03,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-12T03:41:16.577Z",
+    "at": "2026-12-12T04:33:29.945Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -128,18 +144,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-11T21:32:20.475Z",
+      "checkedAt": "2026-12-12T03:41:16.852Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-12T02:52:45.150Z",
+      "checkedAt": "2026-12-12T04:32:43.814Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-12T03:41:16.369Z",
+    "at": "2026-12-12T04:33:29.735Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -155,25 +171,33 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "233fa33",
-      "ageMin": 50,
-      "lastGoodSha": "233fa33",
-      "lastGoodAgeMin": 50
+      "sha": "877386a",
+      "ageMin": 2,
+      "lastGoodSha": "877386a",
+      "lastGoodAgeMin": 2
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "233fa33",
-      "ageMin": 50,
-      "lastGoodSha": "233fa33",
-      "lastGoodAgeMin": 50
+      "sha": "877386a",
+      "ageMin": 2,
+      "lastGoodSha": "877386a",
+      "lastGoodAgeMin": 2
     }
   },
   "prRerun": {},
   "warnSince": {
+    "PR ##: could not run the machine gate (exit #); treating as green, not gate-held": {
+      "since": "2026-12-12T04:33:11.381Z",
+      "escalated": false
+    },
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-12T04:33:11.381Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-11T23:17:43.552Z"
+  "supervisorWokeAt": "2026-12-12T04:33:11.381Z"
 }
