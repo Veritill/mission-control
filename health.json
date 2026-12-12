@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-12T10:19:46.807Z",
+  "at": "2026-12-12T10:51:01.177Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 1,
+      "runs": 3,
+      "busyMin": 13,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 11
     },
     "core": {
-      "runs": 1,
-      "busyMin": 1,
-      "waitMin": 0,
-      "busyPct": 1
+      "runs": 4,
+      "busyMin": 15,
+      "waitMin": 9,
+      "busyPct": 25
     },
     "planner": {
       "runs": 0,
@@ -21,22 +21,22 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 29,
+      "runs": 6,
+      "busyMin": 40,
       "waitMin": 0,
-      "busyPct": 16
+      "busyPct": 22
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 4
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -69,12 +69,7 @@
       "busy": true
     }
   ],
-  "conflicted": [
-    {
-      "number": 3742,
-      "branch": "lane/solo/3530"
-    }
-  ],
+  "conflicted": [],
   "runless": [],
   "ciKicked": {},
   "conflictWoken": {},
@@ -90,16 +85,12 @@
       "repeated": true
     },
     {
-      "level": "warn",
-      "text": "1 pull request(s) conflicted with main; Core is busy (no dispatch)"
-    },
-    {
       "level": "info",
-      "text": "275 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 68 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "290 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 73 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $193.97)",
+      "text": "projected development cost $394 exceeds the $250 budget (Railway projected $193.99)",
       "repeated": true
     },
     {
@@ -111,13 +102,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 115.79,
-    "railwayProjected": 193.97,
+    "railwayMonthToDate": 115.87,
+    "railwayProjected": 193.99,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-12T10:19:43.543Z",
+    "at": "2026-12-12T10:50:57.912Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -157,12 +148,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-12T09:50:44.267Z",
+      "checkedAt": "2026-12-12T10:43:03.800Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-12T10:19:43.118Z",
+    "at": "2026-12-12T10:50:57.688Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -178,17 +169,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "0a68ccf",
-      "ageMin": 30,
-      "lastGoodSha": "0a68ccf",
-      "lastGoodAgeMin": 30
+      "sha": "6aa0704",
+      "ageMin": 9,
+      "lastGoodSha": "6aa0704",
+      "lastGoodAgeMin": 9
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "0a68ccf",
-      "ageMin": 30,
-      "lastGoodSha": "0a68ccf",
-      "lastGoodAgeMin": 30
+      "sha": "6aa0704",
+      "ageMin": 9,
+      "lastGoodSha": "6aa0704",
+      "lastGoodAgeMin": 9
     }
   },
   "prRerun": {},
@@ -199,10 +190,6 @@
     },
     "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
       "since": "2026-12-12T04:33:11.381Z",
-      "escalated": false
-    },
-    "# pull request(s) conflicted with main; Core is busy (no dispatch)": {
-      "since": "2026-12-12T09:47:17.532Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
