@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-12T12:04:08.538Z",
+  "at": "2026-12-12T12:07:16.111Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 3,
-      "busyMin": 35,
+      "busyMin": 39,
       "waitMin": 0,
-      "busyPct": 30
+      "busyPct": 32
     },
     "core": {
       "runs": 5,
@@ -22,15 +22,15 @@
     },
     "ci": {
       "runs": 7,
-      "busyMin": 86,
+      "busyMin": 95,
       "waitMin": 0,
-      "busyPct": 48
+      "busyPct": 53
     }
   },
   "queue": {
-    "agentsQueued": 3,
-    "ciQueued": 1,
-    "oldestQueuedMin": 19
+    "agentsQueued": 2,
+    "ciQueued": 0,
+    "oldestQueuedMin": 17
   },
   "runners": [
     {
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -112,7 +112,7 @@
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-12T12:04:04.238Z",
+    "at": "2026-12-12T12:07:12.428Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -157,7 +157,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-12T12:04:04.033Z",
+    "at": "2026-12-12T12:07:12.242Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -174,16 +174,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "02bf28a",
-      "ageMin": 21,
+      "ageMin": 25,
       "lastGoodSha": "02bf28a",
-      "lastGoodAgeMin": 21
+      "lastGoodAgeMin": 25
     },
     "web": {
       "status": "SUCCESS",
       "sha": "02bf28a",
-      "ageMin": 21,
+      "ageMin": 25,
       "lastGoodSha": "02bf28a",
-      "lastGoodAgeMin": 21
+      "lastGoodAgeMin": 25
     }
   },
   "prRerun": {},
