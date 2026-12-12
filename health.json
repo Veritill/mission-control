@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T01:13:26.777Z",
+  "at": "2026-12-12T01:39:19.727Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 14
     },
     "core": {
-      "runs": 5,
-      "busyMin": 14,
+      "runs": 6,
+      "busyMin": 16,
       "waitMin": 9,
-      "busyPct": 23
+      "busyPct": 27
     },
     "planner": {
       "runs": 1,
@@ -21,16 +21,16 @@
       "busyPct": 7
     },
     "ci": {
-      "runs": 7,
-      "busyMin": 98,
+      "runs": 6,
+      "busyMin": 128,
       "waitMin": 0,
-      "busyPct": 55
+      "busyPct": 71
     }
   },
   "queue": {
-    "agentsQueued": 2,
-    "ciQueued": 1,
-    "oldestQueuedMin": 16
+    "agentsQueued": 1,
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -76,7 +76,7 @@
   "findings": [
     {
       "level": "warn",
-      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $189.9)",
+      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $190.03)",
       "repeated": true
     },
     {
@@ -88,13 +88,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 112.61,
-    "railwayProjected": 189.9,
+    "railwayMonthToDate": 112.75,
+    "railwayProjected": 190.03,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-12T01:13:24.116Z",
+    "at": "2026-12-12T01:39:17.094Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -139,7 +139,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-12T01:13:23.909Z",
+    "at": "2026-12-12T01:39:16.888Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -156,16 +156,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "bef6261",
-      "ageMin": 8,
+      "ageMin": 34,
       "lastGoodSha": "bef6261",
-      "lastGoodAgeMin": 8
+      "lastGoodAgeMin": 34
     },
     "web": {
       "status": "SUCCESS",
       "sha": "bef6261",
-      "ageMin": 8,
+      "ageMin": 34,
       "lastGoodSha": "bef6261",
-      "lastGoodAgeMin": 8
+      "lastGoodAgeMin": 34
     }
   },
   "prRerun": {},
