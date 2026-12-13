@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T04:51:08.562Z",
+  "at": "2026-12-13T15:56:11.516Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,10 +9,10 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 4,
+      "busyMin": 11,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 18
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 5,
+      "busyMin": 33,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 27
     }
   },
   "queue": {
-    "agentsQueued": 0,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "agentsQueued": 10,
+    "ciQueued": 2,
+    "oldestQueuedMin": 8
   },
   "runners": [
     {
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -75,38 +75,35 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "fixed",
-      "text": "4 pull request(s) green for 15+ min with no merge: woke Core"
+      "level": "info",
+      "text": "main's own newest run (49130082224) is still running with nothing failed yet, superseding run 49002435855's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "runner(s) offline: railway-noble"
+      "text": "runner(s) offline: railway-noble",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $393 exceeds the $250 budget (Railway projected $192.79)",
+      "text": "projected development cost $388 exceeds the $250 budget (Railway projected $188.33)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 118.2,
-    "railwayProjected": 192.79,
+    "railwayMonthToDate": 118.5,
+    "railwayProjected": 188.33,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-13T04:51:04.864Z",
+    "at": "2026-12-13T15:56:06.725Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -140,18 +137,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-12T16:31:43.623Z",
+      "checkedAt": "2026-12-13T04:51:05.153Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-12T17:45:21.051Z",
+      "checkedAt": "2026-12-13T04:51:05.264Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-13T04:51:04.649Z",
+    "at": "2026-12-13T15:56:06.516Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "c156f12",
-      "ageMin": 667,
+      "ageMin": 1332,
       "lastGoodSha": "c156f12",
-      "lastGoodAgeMin": 667
+      "lastGoodAgeMin": 1332
     },
     "web": {
       "status": "SUCCESS",
       "sha": "c156f12",
-      "ageMin": 667,
+      "ageMin": 1332,
       "lastGoodSha": "c156f12",
-      "lastGoodAgeMin": 667
+      "lastGoodAgeMin": 1332
     }
   },
   "prRerun": {},
