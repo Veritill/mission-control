@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-14T19:33:24.098Z",
+  "at": "2026-12-14T20:07:51.661Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 32,
+      "busyMin": 37,
       "waitMin": 0,
-      "busyPct": 26
+      "busyPct": 31
     },
     "core": {
-      "runs": 4,
-      "busyMin": 8,
-      "waitMin": 5,
-      "busyPct": 14
+      "runs": 7,
+      "busyMin": 30,
+      "waitMin": 21,
+      "busyPct": 51
     },
     "planner": {
-      "runs": 2,
-      "busyMin": 6,
-      "waitMin": 4,
-      "busyPct": 11
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 85,
-      "waitMin": 0,
-      "busyPct": 47
+      "runs": 7,
+      "busyMin": 114,
+      "waitMin": 19,
+      "busyPct": 63
     }
   },
   "queue": {
     "agentsQueued": 0,
-    "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "ciQueued": 1,
+    "oldestQueuedMin": 49
   },
   "runners": [
     {
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,15 +76,19 @@
   "findings": [
     {
       "level": "info",
-      "text": "474 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "487 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "info",
+      "text": "main's own newest run (49380209817) is still running with nothing failed yet, superseding run 49370152646's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "main is RED (run 49370805505, failed: test) for 0 min — staging is not moving until a fix lands"
+      "text": "CI queue: 1 run(s) waiting 20+ min for label 'router' (longest 49 min); every 'router' runner is online and busy — a backlog, not an outage"
     },
     {
       "level": "warn",
-      "text": "projected development cost $386 exceeds the $250 budget (Railway projected $186.19)",
+      "text": "projected development cost $386 exceeds the $250 budget (Railway projected $186.29)",
       "repeated": true
     },
     {
@@ -100,13 +104,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 125.04,
-    "railwayProjected": 186.19,
+    "railwayMonthToDate": 125.28,
+    "railwayProjected": 186.29,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T19:33:17.615Z",
+    "at": "2026-12-14T20:07:46.607Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -146,12 +150,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-14T18:55:56.072Z",
+      "checkedAt": "2026-12-14T19:46:57.231Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T19:33:17.403Z",
+    "at": "2026-12-14T20:07:46.404Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,23 +171,23 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "8307fcc",
-      "ageMin": 39,
-      "lastGoodSha": "8307fcc",
-      "lastGoodAgeMin": 39
+      "sha": "9ea1273",
+      "ageMin": 22,
+      "lastGoodSha": "9ea1273",
+      "lastGoodAgeMin": 22
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "8307fcc",
-      "ageMin": 39,
-      "lastGoodSha": "8307fcc",
-      "lastGoodAgeMin": 39
+      "sha": "9ea1273",
+      "ageMin": 22,
+      "lastGoodSha": "9ea1273",
+      "lastGoodAgeMin": 22
     }
   },
   "prRerun": {},
   "warnSince": {
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-14T19:32:48.675Z",
+    "CI queue: # run(s) waiting #+ min for label 'router' (longest # min); every 'rou": {
+      "since": "2026-12-14T20:07:15.549Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -191,5 +195,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-14T19:32:48.675Z"
+  "supervisorWokeAt": "2026-12-14T20:07:15.549Z"
 }
