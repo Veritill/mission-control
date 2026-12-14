@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-14T20:36:10.411Z",
+  "at": "2026-12-14T21:11:33.116Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 4,
-      "busyMin": 43,
-      "waitMin": 9,
-      "busyPct": 36
+      "runs": 1,
+      "busyMin": 3,
+      "waitMin": 0,
+      "busyPct": 2
     },
     "core": {
-      "runs": 4,
-      "busyMin": 29,
-      "waitMin": 25,
-      "busyPct": 49
+      "runs": 1,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 1
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 89,
-      "waitMin": 0,
-      "busyPct": 50
+      "runs": 3,
+      "busyMin": 49,
+      "waitMin": 17,
+      "busyPct": 27
     }
   },
   "queue": {
@@ -36,22 +36,22 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,11 +76,7 @@
   "findings": [
     {
       "level": "info",
-      "text": "499 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "info",
-      "text": "main's own newest run (49381025866) is still running with nothing failed yet, superseding run 49370805505's failure (?) — not yet judged red"
+      "text": "507 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
@@ -96,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 125.52,
+    "railwayMonthToDate": 125.72,
     "railwayProjected": 186.48,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T20:36:06.646Z",
+    "at": "2026-12-14T21:11:30.253Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -142,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-14T20:10:18.656Z",
+      "checkedAt": "2026-12-14T20:47:13.160Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T20:36:06.438Z",
+    "at": "2026-12-14T21:11:30.052Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,17 +159,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "ed00db1",
-      "ageMin": 27,
-      "lastGoodSha": "ed00db1",
-      "lastGoodAgeMin": 27
+      "sha": "19e95ab",
+      "ageMin": 25,
+      "lastGoodSha": "19e95ab",
+      "lastGoodAgeMin": 25
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "ed00db1",
-      "ageMin": 27,
-      "lastGoodSha": "ed00db1",
-      "lastGoodAgeMin": 27
+      "sha": "19e95ab",
+      "ageMin": 25,
+      "lastGoodSha": "19e95ab",
+      "lastGoodAgeMin": 25
     }
   },
   "prRerun": {},
