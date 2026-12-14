@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-14T16:42:34.295Z",
+  "at": "2026-12-14T17:17:51.347Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 7,
-      "busyMin": 35,
-      "waitMin": 2,
-      "busyPct": 29
+      "runs": 5,
+      "busyMin": 38,
+      "waitMin": 27,
+      "busyPct": 31
     },
     "core": {
-      "runs": 3,
+      "runs": 4,
       "busyMin": 7,
-      "waitMin": 15,
+      "waitMin": 8,
       "busyPct": 12
     },
     "planner": {
-      "runs": 19,
-      "busyMin": 24,
-      "waitMin": 9,
-      "busyPct": 40
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
       "runs": 10,
-      "busyMin": 132,
-      "waitMin": 0,
-      "busyPct": 73
+      "busyMin": 244,
+      "waitMin": 20,
+      "busyPct": 136
     }
   },
   "queue": {
-    "agentsQueued": 0,
-    "ciQueued": 1,
-    "oldestQueuedMin": 72
+    "agentsQueued": 1,
+    "ciQueued": 4,
+    "oldestQueuedMin": 61
   },
   "runners": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -55,8 +55,8 @@
     },
     {
       "name": "core-runner",
-      "online": true,
-      "busy": true
+      "online": false,
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,41 +76,41 @@
   "findings": [
     {
       "level": "info",
-      "text": "409 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "424 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "info",
-      "text": "main's own newest run (49334851818) is still running with nothing failed yet, superseding run 49317229177's failure (?) — not yet judged red"
+      "text": "main's own newest run (49340601202) is still running with nothing failed yet, superseding run 49317229177's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 72 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+      "text": "CI queue: 4 run(s) waiting 20+ min for label 'veritill' (longest 61 min); every 'veritill' runner is online and busy — a backlog, not an outage"
+    },
+    {
+      "level": "info",
+      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
     },
     {
       "level": "warn",
-      "text": "projected development cost $385 exceeds the $250 budget (Railway projected $185.11)",
+      "text": "projected development cost $385 exceeds the $250 budget (Railway projected $185.45)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 123.61,
-    "railwayProjected": 185.11,
+    "railwayMonthToDate": 123.96,
+    "railwayProjected": 185.45,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T16:42:25.272Z",
+    "at": "2026-12-14T17:17:44.789Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -150,12 +150,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-14T15:47:03.206Z",
+      "checkedAt": "2026-12-14T17:17:34.124Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T16:42:25.068Z",
+    "at": "2026-12-14T17:17:44.588Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,17 +171,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "3a3e9ae",
-      "ageMin": 56,
-      "lastGoodSha": "3a3e9ae",
-      "lastGoodAgeMin": 56
+      "sha": "32a127c",
+      "ageMin": 1,
+      "lastGoodSha": "32a127c",
+      "lastGoodAgeMin": 1
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "3a3e9ae",
-      "ageMin": 56,
-      "lastGoodSha": "3a3e9ae",
-      "lastGoodAgeMin": 56
+      "sha": "32a127c",
+      "ageMin": 1,
+      "lastGoodSha": "32a127c",
+      "lastGoodAgeMin": 1
     }
   },
   "prRerun": {},
