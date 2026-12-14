@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-14T09:39:33.957Z",
+  "at": "2026-12-14T13:50:06.708Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 42,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 35
+      "busyPct": 0
     },
     "core": {
-      "runs": 10,
-      "busyMin": 36,
-      "waitMin": 14,
-      "busyPct": 61
+      "runs": 1,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 1
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 13,
-      "busyMin": 165,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 92
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -69,44 +69,71 @@
       "busy": true
     }
   ],
-  "conflicted": [],
+  "conflicted": [
+    {
+      "number": 3805,
+      "branch": "lane/solo/3776"
+    }
+  ],
   "runless": [],
   "ciKicked": {},
   "conflictWoken": {},
   "findings": [
     {
+      "level": "fixed",
+      "text": "reset 1 dead run(s) back to ready (no note movement for 3 h, no PR)"
+    },
+    {
+      "level": "warn",
+      "text": "PR #3786 red for 245 min with no new push (failed: test): its lane is not fixing it"
+    },
+    {
+      "level": "warn",
+      "text": "1 pull request(s) conflicted with main; Core is busy (no dispatch)"
+    },
+    {
+      "level": "fixed",
+      "text": "lane chain had 1 ready task(s) 30+ min old and an idle runner: woke it"
+    },
+    {
       "level": "info",
-      "text": "223 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 50 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "228 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 53 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "main is RED (run 49253386001, failed: test) for 0 min — staging is not moving until a fix lands"
+      "text": "main is RED (run 49253386001, failed: test) for 251 min — staging is not moving until a fix lands",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "runner(s) offline: core-runner"
+      "text": "runner(s) offline: core-runner",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $388 exceeds the $250 budget (Railway projected $188.15)",
+      "text": "projected development cost $385 exceeds the $250 budget (Railway projected $185.26)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 122.47,
-    "railwayProjected": 188.15,
+    "railwayMonthToDate": 122.69,
+    "railwayProjected": 185.26,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T09:39:25.807Z",
+    "at": "2026-12-14T13:50:01.348Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -151,7 +178,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T09:39:25.597Z",
+    "at": "2026-12-14T13:50:01.111Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,20 +195,28 @@
     "api": {
       "status": "SUCCESS",
       "sha": "8a136dd",
-      "ageMin": 42,
+      "ageMin": 292,
       "lastGoodSha": "8a136dd",
-      "lastGoodAgeMin": 42
+      "lastGoodAgeMin": 292
     },
     "web": {
       "status": "SUCCESS",
       "sha": "8a136dd",
-      "ageMin": 42,
+      "ageMin": 292,
       "lastGoodSha": "8a136dd",
-      "lastGoodAgeMin": 42
+      "lastGoodAgeMin": 292
     }
   },
   "prRerun": {},
   "warnSince": {
+    "PR ## red for # min with no new push (failed: test): its lane is not fixing it": {
+      "since": "2026-12-14T13:49:27.701Z",
+      "escalated": false
+    },
+    "# pull request(s) conflicted with main; Core is busy (no dispatch)": {
+      "since": "2026-12-14T13:49:27.701Z",
+      "escalated": false
+    },
     "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
       "since": "2026-12-14T09:38:59.888Z",
       "escalated": false
@@ -195,5 +230,5 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-14T09:09:34.557Z"
+  "supervisorWokeAt": "2026-12-14T13:49:27.701Z"
 }
