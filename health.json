@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-14T06:01:50.872Z",
+  "at": "2026-12-14T06:28:38.297Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 6,
-      "busyMin": 21,
+      "busyMin": 75,
       "waitMin": 4,
-      "busyPct": 17
+      "busyPct": 62
     },
     "core": {
-      "runs": 5,
-      "busyMin": 26,
-      "waitMin": 16,
-      "busyPct": 43
+      "runs": 8,
+      "busyMin": 33,
+      "waitMin": 25,
+      "busyPct": 56
     },
     "planner": {
-      "runs": 5,
-      "busyMin": 21,
-      "waitMin": 8,
-      "busyPct": 34
+      "runs": 8,
+      "busyMin": 33,
+      "waitMin": 19,
+      "busyPct": 54
     },
     "ci": {
-      "runs": 8,
-      "busyMin": 42,
+      "runs": 13,
+      "busyMin": 150,
       "waitMin": 0,
-      "busyPct": 24
+      "busyPct": 83
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 4,
     "ciQueued": 0,
-    "oldestQueuedMin": 14
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -75,8 +75,12 @@
   "conflictWoken": {},
   "findings": [
     {
+      "level": "info",
+      "text": "main's own newest run (49225120128) is still running with nothing failed yet, superseding run 49144662260's failure (?) — not yet judged red"
+    },
+    {
       "level": "warn",
-      "text": "projected development cost $387 exceeds the $250 budget (Railway projected $186.86)",
+      "text": "projected development cost $387 exceeds the $250 budget (Railway projected $187.15)",
       "repeated": true
     },
     {
@@ -88,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 120.68,
-    "railwayProjected": 186.86,
+    "railwayMonthToDate": 120.96,
+    "railwayProjected": 187.15,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T06:01:47.609Z",
+    "at": "2026-12-14T06:28:34.503Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -134,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-14T05:40:52.474Z",
+      "checkedAt": "2026-12-14T06:02:26.297Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T06:01:47.402Z",
+    "at": "2026-12-14T06:28:34.307Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -154,18 +158,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "0cef353",
-      "ageMin": 0,
-      "lastGoodSha": "994b77b",
-      "lastGoodAgeMin": 22
+      "ageMin": 27,
+      "lastGoodSha": "0cef353",
+      "lastGoodAgeMin": 27
     },
     "web": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "0cef353",
-      "ageMin": 0,
-      "lastGoodSha": "994b77b",
-      "lastGoodAgeMin": 22
+      "ageMin": 27,
+      "lastGoodSha": "0cef353",
+      "lastGoodAgeMin": 27
     }
   },
   "prRerun": {},
