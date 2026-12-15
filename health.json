@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-14T23:41:57.949Z",
+  "at": "2026-12-15T00:09:52.058Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 58,
+      "runs": 2,
+      "busyMin": 55,
       "waitMin": 0,
-      "busyPct": 49
+      "busyPct": 45
     },
     "core": {
-      "runs": 8,
-      "busyMin": 16,
-      "waitMin": 10,
-      "busyPct": 27
+      "runs": 6,
+      "busyMin": 10,
+      "waitMin": 5,
+      "busyPct": 16
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 6,
-      "busyMin": 73,
-      "waitMin": 31,
-      "busyPct": 41
+      "runs": 5,
+      "busyMin": 96,
+      "waitMin": 0,
+      "busyPct": 53
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 1
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -41,17 +41,17 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -76,19 +76,11 @@
   "findings": [
     {
       "level": "info",
-      "text": "560 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "fixed",
-      "text": "nightly.yml last ran 26 h ago (over 26 h): GitHub dropped its cron — dispatched it by hand"
-    },
-    {
-      "level": "info",
-      "text": "main's own newest run (49421028294) is still running with nothing failed yet, superseding run 49411888432's failure (?) — not yet judged red"
+      "text": "main's own newest run (49422184703) is still running with nothing failed yet, superseding run 49421028294's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "projected development cost $386 exceeds the $250 budget (Railway projected $186.45)",
+      "text": "projected development cost $387 exceeds the $250 budget (Railway projected $186.71)",
       "repeated": true
     },
     {
@@ -100,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 126.57,
-    "railwayProjected": 186.45,
+    "railwayMonthToDate": 126.83,
+    "railwayProjected": 186.71,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-14T23:41:54.996Z",
+    "at": "2026-12-15T00:09:48.598Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -119,8 +111,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 115,
-      "misses": 169,
+      "hits": 122,
+      "misses": 182,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -146,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-14T23:16:32.268Z",
+      "checkedAt": "2026-12-14T23:52:46.252Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-14T23:41:54.779Z",
+    "at": "2026-12-15T00:09:48.394Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -166,18 +158,18 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "f69afa6",
-      "ageMin": 27,
-      "lastGoodSha": "f69afa6",
-      "lastGoodAgeMin": 27
+      "status": "BUILDING",
+      "sha": "ebadaea",
+      "ageMin": 1,
+      "lastGoodSha": "710765f",
+      "lastGoodAgeMin": 18
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "f69afa6",
-      "ageMin": 27,
-      "lastGoodSha": "f69afa6",
-      "lastGoodAgeMin": 27
+      "status": "BUILDING",
+      "sha": "ebadaea",
+      "ageMin": 1,
+      "lastGoodSha": "710765f",
+      "lastGoodAgeMin": 18
     }
   },
   "prRerun": {},
