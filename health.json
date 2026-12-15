@@ -1,47 +1,47 @@
 {
-  "at": "2026-12-15T15:29:10.094Z",
+  "at": "2026-12-15T15:59:26.044Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 10,
+      "runs": 4,
+      "busyMin": 25,
       "waitMin": 0,
-      "busyPct": 8
+      "busyPct": 42
     },
     "core": {
-      "runs": 6,
-      "busyMin": 23,
-      "waitMin": 19,
-      "busyPct": 38
+      "runs": 5,
+      "busyMin": 26,
+      "waitMin": 35,
+      "busyPct": 43
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 2,
+      "busyMin": 12,
+      "waitMin": 36,
+      "busyPct": 21
     },
     "ci": {
-      "runs": 8,
-      "busyMin": 138,
+      "runs": 10,
+      "busyMin": 97,
       "waitMin": 0,
-      "busyPct": 77
+      "busyPct": 54
     }
   },
   "queue": {
-    "agentsQueued": 1,
-    "ciQueued": 0,
+    "agentsQueued": 2,
+    "ciQueued": 1,
     "oldestQueuedMin": 0
   },
   "runners": [
     {
       "name": "agent-runner-1",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -76,15 +76,19 @@
   "findings": [
     {
       "level": "info",
-      "text": "446 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 85 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "474 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 83 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "info",
-      "text": "main's own newest run (49573785083) is still running with nothing failed yet, superseding run 49566856048's failure (?) — not yet judged red"
+      "text": "main's own newest run (49581970802) is still running with nothing failed yet, superseding run 49573785083's failure (test) — not yet judged red"
+    },
+    {
+      "level": "info",
+      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): agent-runner-1"
     },
     {
       "level": "warn",
-      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $190.31)",
+      "text": "projected development cost $390 exceeds the $250 budget (Railway projected $190.46)",
       "repeated": true
     },
     {
@@ -96,13 +100,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 133.58,
-    "railwayProjected": 190.31,
+    "railwayMonthToDate": 133.82,
+    "railwayProjected": 190.46,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-15T15:29:03.950Z",
+    "at": "2026-12-15T15:59:19.616Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -142,12 +146,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-15T14:57:42.585Z",
+      "checkedAt": "2026-12-15T15:29:40.677Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-15T15:29:03.745Z",
+    "at": "2026-12-15T15:59:19.410Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -162,18 +166,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "85f36d7",
-      "ageMin": 0,
-      "lastGoodSha": "89e57df",
-      "lastGoodAgeMin": 32
+      "ageMin": 31,
+      "lastGoodSha": "85f36d7",
+      "lastGoodAgeMin": 31
     },
     "web": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "85f36d7",
-      "ageMin": 0,
-      "lastGoodSha": "89e57df",
-      "lastGoodAgeMin": 32
+      "ageMin": 31,
+      "lastGoodSha": "85f36d7",
+      "lastGoodAgeMin": 31
     }
   },
   "prRerun": {},
