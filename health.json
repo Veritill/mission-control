@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-15T10:53:58.572Z",
+  "at": "2026-12-15T11:33:10.600Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 45,
+      "busyMin": 26,
       "waitMin": 0,
-      "busyPct": 37
+      "busyPct": 22
     },
     "core": {
-      "runs": 6,
-      "busyMin": 26,
-      "waitMin": 13,
-      "busyPct": 44
+      "runs": 4,
+      "busyMin": 8,
+      "waitMin": 20,
+      "busyPct": 14
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 8,
-      "busyMin": 187,
+      "runs": 6,
+      "busyMin": 134,
       "waitMin": 0,
-      "busyPct": 104
+      "busyPct": 75
     }
   },
   "queue": {
-    "agentsQueued": 0,
-    "ciQueued": 1,
-    "oldestQueuedMin": 45
+    "agentsQueued": 1,
+    "ciQueued": 0,
+    "oldestQueuedMin": 0
   },
   "runners": [
     {
@@ -55,8 +55,8 @@
     },
     {
       "name": "core-runner",
-      "online": true,
-      "busy": true
+      "online": false,
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,41 +76,37 @@
   "findings": [
     {
       "level": "info",
-      "text": "304 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 82 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "323 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 85 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "info",
-      "text": "main's own newest run (49519867597) is still running with nothing failed yet, superseding run 49518737950's failure (test) — not yet judged red"
+      "text": "main's own newest run (49526433908) is still running with nothing failed yet, superseding run 49519867597's failure (?) — not yet judged red"
+    },
+    {
+      "level": "info",
+      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
     },
     {
       "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'veritill' (longest 45 min); every 'veritill' runner is online and busy — a backlog, not an outage"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $389 exceeds the $250 budget (Railway projected $188.51)",
+      "text": "projected development cost $389 exceeds the $250 budget (Railway projected $188.92)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 131.24,
-    "railwayProjected": 188.51,
+    "railwayMonthToDate": 131.64,
+    "railwayProjected": 188.92,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-15T10:53:50.605Z",
+    "at": "2026-12-15T11:33:05.250Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -150,12 +146,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-15T10:43:45.235Z",
+      "checkedAt": "2026-12-15T11:17:05.149Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-15T10:53:50.394Z",
+    "at": "2026-12-15T11:33:05.043Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -171,25 +167,21 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "871ec2b",
-      "ageMin": 11,
-      "lastGoodSha": "871ec2b",
-      "lastGoodAgeMin": 11
+      "sha": "ef8f924",
+      "ageMin": 17,
+      "lastGoodSha": "ef8f924",
+      "lastGoodAgeMin": 17
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "871ec2b",
-      "ageMin": 11,
-      "lastGoodSha": "871ec2b",
-      "lastGoodAgeMin": 11
+      "sha": "ef8f924",
+      "ageMin": 17,
+      "lastGoodSha": "ef8f924",
+      "lastGoodAgeMin": 17
     }
   },
   "prRerun": {},
   "warnSince": {
-    "CI queue: # run(s) waiting #+ min for label 'veritill' (longest # min); every 'v": {
-      "since": "2026-12-15T10:53:27.180Z",
-      "escalated": false
-    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
