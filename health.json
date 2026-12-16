@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-16T18:44:22.416Z",
+  "at": "2026-12-16T19:42:27.927Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 21,
+      "busyMin": 9,
       "waitMin": 0,
-      "busyPct": 17
+      "busyPct": 7
     },
     "core": {
-      "runs": 9,
-      "busyMin": 23,
-      "waitMin": 19,
-      "busyPct": 39
+      "runs": 3,
+      "busyMin": 8,
+      "waitMin": 2,
+      "busyPct": 13
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 9,
-      "busyMin": 71,
-      "waitMin": 33,
-      "busyPct": 40
+      "runs": 1,
+      "busyMin": 34,
+      "waitMin": 16,
+      "busyPct": 19
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -76,19 +76,19 @@
   "findings": [
     {
       "level": "info",
-      "text": "289 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 11 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "306 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 13 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "fixed",
-      "text": "main is red on e2e only (run 49868459266): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
+      "text": "main is red on e2e only (run 49870482481): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
     },
     {
       "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "text": "core-runner read offline on two consecutive ticks (likely its own heartbeat lag under constant load, runbook 2026-12-15) — never restarted per rule (a); not waking the supervisor on this alone"
     },
     {
       "level": "warn",
-      "text": "projected development cost $381 exceeds the $250 budget (Railway projected $180.51)",
+      "text": "projected development cost $381 exceeds the $250 budget (Railway projected $180.53)",
       "repeated": true
     },
     {
@@ -100,13 +100,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 137.57,
-    "railwayProjected": 180.51,
+    "railwayMonthToDate": 137.86,
+    "railwayProjected": 180.53,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-16T18:44:14.521Z",
+    "at": "2026-12-16T19:42:21.191Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -146,12 +146,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-16T17:13:45.013Z",
+      "checkedAt": "2026-12-16T19:04:38.766Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-16T18:44:14.318Z",
+    "at": "2026-12-16T19:42:20.978Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,17 +167,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "b33c507",
-      "ageMin": 92,
-      "lastGoodSha": "b33c507",
-      "lastGoodAgeMin": 92
+      "sha": "11857ca",
+      "ageMin": 39,
+      "lastGoodSha": "11857ca",
+      "lastGoodAgeMin": 39
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "b33c507",
-      "ageMin": 92,
-      "lastGoodSha": "b33c507",
-      "lastGoodAgeMin": 92
+      "sha": "11857ca",
+      "ageMin": 39,
+      "lastGoodSha": "11857ca",
+      "lastGoodAgeMin": 39
     }
   },
   "prRerun": {},
