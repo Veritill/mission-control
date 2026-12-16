@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T22:08:43.684Z",
+  "at": "2026-12-16T03:07:46.546Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -15,22 +15,22 @@
       "busyPct": 0
     },
     "planner": {
-      "runs": 28,
-      "busyMin": 23,
+      "runs": 4,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 39
+      "busyPct": 3
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 4,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 23,
+    "agentsQueued": 3,
     "ciQueued": 0,
-    "oldestQueuedMin": 368
+    "oldestQueuedMin": 667
   },
   "runners": [
     {
@@ -76,29 +76,21 @@
   "findings": [
     {
       "level": "warn",
-      "text": "5 pull request(s) green for 15+ min; Core is busy (no dispatch)",
-      "repeated": true
-    },
-    {
-      "level": "info",
-      "text": "583 agents runs today (over 120), but the largest same-item density is only 9 in any 15-minute window (dominant pair 10 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "fixed",
-      "text": "tenant-backup.yml last ran 13 h ago (over 12 h): GitHub dropped its cron — dispatched it by hand"
+      "text": "PR #3910: could not run the machine gate (exit 2); treating as green, not gate-held"
     },
     {
       "level": "warn",
-      "text": "run 49599039920 (agents) queued 297 min for label 'planner' and no runner with that label is online — a runner is down"
-    },
-    {
-      "level": "warn",
-      "text": "run 49589050192 (agents) queued 342 min for label 'core' and no runner with that label is online — a runner is down",
+      "text": "6 pull request(s) green for 15+ min; Core is busy (no dispatch)",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "run 49583266777 (agents) queued 368 min for label 'core' and no runner with that label is online — a runner is down",
+      "text": "run 49589050192 (agents) queued 642 min for label 'core' and no runner with that label is online — a runner is down",
+      "repeated": true
+    },
+    {
+      "level": "warn",
+      "text": "run 49583266777 (agents) queued 667 min for label 'core' and no runner with that label is online — a runner is down",
       "repeated": true
     },
     {
@@ -112,7 +104,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $387 exceeds the $250 budget (Railway projected $186.77)",
+      "text": "projected development cost $383 exceeds the $250 budget (Railway projected $183.47)",
       "repeated": true
     },
     {
@@ -121,7 +113,7 @@
     },
     {
       "level": "warn",
-      "text": "the Build supervisor's run 49589050192 has been queued 342 min: the core runner is down or held by a long Core pass",
+      "text": "the Build supervisor's run 49589050192 has been queued 642 min: the core runner is down or held by a long Core pass",
       "repeated": true
     },
     {
@@ -133,13 +125,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 134.19,
-    "railwayProjected": 186.77,
+    "railwayMonthToDate": 134.29,
+    "railwayProjected": 183.47,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-15T22:08:40.512Z",
+    "at": "2026-12-16T03:07:44.134Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -152,8 +144,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 130,
-      "misses": 194,
+      "hits": 138,
+      "misses": 206,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -173,7 +165,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-15T14:57:51.430Z",
+      "checkedAt": "2026-12-15T22:08:40.859Z",
       "error": null
     },
     "staging": {
@@ -184,7 +176,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-15T22:08:40.308Z",
+    "at": "2026-12-16T03:07:43.918Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -201,26 +193,26 @@
     "api": {
       "status": "SUCCESS",
       "sha": "4bbcff3",
-      "ageMin": 340,
+      "ageMin": 640,
       "lastGoodSha": "4bbcff3",
-      "lastGoodAgeMin": 340
+      "lastGoodAgeMin": 640
     },
     "web": {
       "status": "SUCCESS",
       "sha": "4bbcff3",
-      "ageMin": 340,
+      "ageMin": 640,
       "lastGoodSha": "4bbcff3",
-      "lastGoodAgeMin": 340
+      "lastGoodAgeMin": 640
     }
   },
   "prRerun": {},
   "warnSince": {
-    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
-      "since": "2026-12-15T16:25:08.122Z",
+    "PR ##: could not run the machine gate (exit #); treating as green, not gate-held": {
+      "since": "2026-12-16T03:07:15.179Z",
       "escalated": false
     },
-    "run # (agents) queued # min for label 'planner' and no runner with that label is": {
-      "since": "2026-12-15T22:08:02.357Z",
+    "# pull request(s) green for #+ min; Core is busy (no dispatch)": {
+      "since": "2026-12-15T16:25:08.122Z",
       "escalated": false
     },
     "run # (agents) queued # min for label 'core' and no runner with that label is on": {
@@ -240,5 +232,5 @@
       "escalated": false
     }
   },
-  "supervisorWokeAt": "2026-12-15T22:08:02.357Z"
+  "supervisorWokeAt": "2026-12-16T03:07:15.179Z"
 }
