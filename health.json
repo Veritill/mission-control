@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-16T15:57:13.123Z",
+  "at": "2026-12-16T16:24:03.769Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 4,
-      "busyMin": 61,
-      "waitMin": 0,
-      "busyPct": 51
+      "runs": 7,
+      "busyMin": 143,
+      "waitMin": 48,
+      "busyPct": 119
     },
     "core": {
-      "runs": 3,
-      "busyMin": 9,
-      "waitMin": 1,
-      "busyPct": 14
+      "runs": 6,
+      "busyMin": 11,
+      "waitMin": 4,
+      "busyPct": 18
     },
     "planner": {
-      "runs": 4,
-      "busyMin": 12,
-      "waitMin": 1,
-      "busyPct": 20
+      "runs": 2,
+      "busyMin": 8,
+      "waitMin": 4,
+      "busyPct": 13
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 67,
+      "runs": 9,
+      "busyMin": 131,
       "waitMin": 0,
-      "busyPct": 37
+      "busyPct": 73
     }
   },
   "queue": {
-    "agentsQueued": 2,
+    "agentsQueued": 3,
     "ciQueued": 0,
-    "oldestQueuedMin": 10
+    "oldestQueuedMin": 23
   },
   "runners": [
     {
@@ -46,12 +46,12 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -76,11 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "162 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 9 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "199 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 7 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
-      "level": "info",
-      "text": "main's own newest run (49832603517) is still running with nothing failed yet, superseding run 49727849110's failure (?) — not yet judged red"
+      "level": "warn",
+      "text": "main is RED (run 49841666108, failed: test) for 0 min — staging is not moving until a fix lands"
+    },
+    {
+      "level": "warn",
+      "text": "CI queue: 2 run(s) waiting 20+ min for label 'agents' (longest 23 min); every 'agents' runner is online and busy — a backlog, not an outage"
     },
     {
       "level": "info",
@@ -88,25 +92,41 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.37)",
+      "text": "1 agents run(s) failed in the last hour (49842436680): the build's own workflow is erroring, not a lane's tests"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $380 exceeds the $250 budget (Railway projected $179.61)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "warn",
+      "text": "canary: PR #3923 (gated files) merged 16 min ago and 1 build run(s) failed since (agents.yml run 49842436680): revert it unless the failure is unrelated"
+    },
+    {
+      "level": "warn",
+      "text": "canary: PR #3922 (gated files) merged 57 min ago and 1 build run(s) failed since (agents.yml run 49842436680): revert it unless the failure is unrelated"
+    },
+    {
+      "level": "fixed",
+      "text": "5 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 136.2,
-    "railwayProjected": 179.37,
+    "railwayMonthToDate": 136.45,
+    "railwayProjected": 179.61,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-16T15:57:08.976Z",
+    "at": "2026-12-16T16:23:55.454Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -146,12 +166,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-16T14:47:36.297Z",
+      "checkedAt": "2026-12-16T16:04:58.374Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-16T15:57:08.771Z",
+    "at": "2026-12-16T16:23:55.240Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -167,25 +187,41 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "97f1834",
-      "ageMin": 586,
-      "lastGoodSha": "97f1834",
-      "lastGoodAgeMin": 586
+      "sha": "20e63a7",
+      "ageMin": 20,
+      "lastGoodSha": "20e63a7",
+      "lastGoodAgeMin": 20
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "97f1834",
-      "ageMin": 586,
-      "lastGoodSha": "97f1834",
-      "lastGoodAgeMin": 586
+      "sha": "20e63a7",
+      "ageMin": 20,
+      "lastGoodSha": "20e63a7",
+      "lastGoodAgeMin": 20
     }
   },
   "prRerun": {},
   "warnSince": {
+    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
+      "since": "2026-12-16T16:23:28.765Z",
+      "escalated": false
+    },
+    "CI queue: # run(s) waiting #+ min for label 'agents' (longest # min); every 'age": {
+      "since": "2026-12-16T16:23:28.765Z",
+      "escalated": false
+    },
+    "# agents run(s) failed in the last hour (#): the build's own workflow is errorin": {
+      "since": "2026-12-16T16:23:28.765Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
+    },
+    "canary: PR ## (gated files) merged # min ago and # build run(s) failed since (ag": {
+      "since": "2026-12-16T16:23:28.765Z",
+      "escalated": false
     }
   },
-  "supervisorWokeAt": "2026-12-16T06:03:50.323Z"
+  "supervisorWokeAt": "2026-12-16T16:23:28.765Z"
 }
