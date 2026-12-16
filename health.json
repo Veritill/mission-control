@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-16T15:22:13.504Z",
+  "at": "2026-12-16T15:57:13.123Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 1,
-      "busyMin": 35,
+      "runs": 4,
+      "busyMin": 61,
       "waitMin": 0,
-      "busyPct": 29
+      "busyPct": 51
     },
     "core": {
-      "runs": 1,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 1
+      "runs": 3,
+      "busyMin": 9,
+      "waitMin": 1,
+      "busyPct": 14
     },
     "planner": {
-      "runs": 2,
-      "busyMin": 7,
+      "runs": 4,
+      "busyMin": 12,
       "waitMin": 1,
-      "busyPct": 12
+      "busyPct": 20
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 4,
+      "runs": 4,
+      "busyMin": 67,
       "waitMin": 0,
-      "busyPct": 2
+      "busyPct": 37
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 10
   },
   "runners": [
     {
@@ -41,12 +41,12 @@
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,15 +76,19 @@
   "findings": [
     {
       "level": "info",
-      "text": "133 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 27 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "162 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 9 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "text": "main's own newest run (49832603517) is still running with nothing failed yet, superseding run 49727849110's failure (?) — not yet judged red"
+    },
+    {
+      "level": "info",
+      "text": "core-runner read offline on two consecutive ticks (likely its own heartbeat lag under constant load, runbook 2026-12-15) — never restarted per rule (a); not waking the supervisor on this alone"
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.2)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.37)",
       "repeated": true
     },
     {
@@ -96,13 +100,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 135.95,
-    "railwayProjected": 179.2,
+    "railwayMonthToDate": 136.2,
+    "railwayProjected": 179.37,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-16T15:22:11.151Z",
+    "at": "2026-12-16T15:57:08.976Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -147,7 +151,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-16T15:22:10.939Z",
+    "at": "2026-12-16T15:57:08.771Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,16 +168,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "97f1834",
-      "ageMin": 551,
+      "ageMin": 586,
       "lastGoodSha": "97f1834",
-      "lastGoodAgeMin": 551
+      "lastGoodAgeMin": 586
     },
     "web": {
       "status": "SUCCESS",
       "sha": "97f1834",
-      "ageMin": 551,
+      "ageMin": 586,
       "lastGoodSha": "97f1834",
-      "lastGoodAgeMin": 551
+      "lastGoodAgeMin": 586
     }
   },
   "prRerun": {},
