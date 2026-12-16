@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-16T22:24:01.453Z",
+  "at": "2026-12-16T23:23:29.412Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 5,
+      "runs": 1,
+      "busyMin": 34,
       "waitMin": 0,
-      "busyPct": 4
+      "busyPct": 28
     },
     "core": {
-      "runs": 2,
-      "busyMin": 2,
-      "waitMin": 0,
-      "busyPct": 4
+      "runs": 5,
+      "busyMin": 8,
+      "waitMin": 7,
+      "busyPct": 13
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 32,
-      "waitMin": 18,
-      "busyPct": 18
+      "runs": 4,
+      "busyMin": 25,
+      "waitMin": 0,
+      "busyPct": 14
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -76,11 +76,11 @@
   "findings": [
     {
       "level": "info",
-      "text": "356 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 13 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "366 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 13 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $380 exceeds the $250 budget (Railway projected $180.29)",
+      "text": "projected development cost $380 exceeds the $250 budget (Railway projected $180.03)",
       "repeated": true
     },
     {
@@ -92,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 138.53,
-    "railwayProjected": 180.29,
+    "railwayMonthToDate": 138.7,
+    "railwayProjected": 180.03,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-16T22:23:58.474Z",
+    "at": "2026-12-16T23:23:25.622Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1010,
@@ -138,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-16T21:39:17.930Z",
+      "checkedAt": "2026-12-16T22:33:03.322Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-16T22:23:58.260Z",
+    "at": "2026-12-16T23:23:25.409Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -159,17 +159,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "50161bb",
-      "ageMin": 46,
-      "lastGoodSha": "50161bb",
-      "lastGoodAgeMin": 46
+      "sha": "78610d3",
+      "ageMin": 52,
+      "lastGoodSha": "78610d3",
+      "lastGoodAgeMin": 52
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "50161bb",
-      "ageMin": 46,
-      "lastGoodSha": "50161bb",
-      "lastGoodAgeMin": 46
+      "sha": "78610d3",
+      "ageMin": 52,
+      "lastGoodSha": "78610d3",
+      "lastGoodAgeMin": 52
     }
   },
   "prRerun": {},
