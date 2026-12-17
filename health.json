@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-17T06:06:37.453Z",
+  "at": "2026-12-17T06:36:47.840Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 8,
-      "busyMin": 71,
-      "waitMin": 6,
-      "busyPct": 59
+      "runs": 7,
+      "busyMin": 65,
+      "waitMin": 12,
+      "busyPct": 54
     },
     "core": {
-      "runs": 3,
-      "busyMin": 8,
-      "waitMin": 14,
-      "busyPct": 13
+      "runs": 5,
+      "busyMin": 14,
+      "waitMin": 7,
+      "busyPct": 23
     },
     "planner": {
-      "runs": 3,
-      "busyMin": 13,
-      "waitMin": 20,
-      "busyPct": 22
+      "runs": 2,
+      "busyMin": 8,
+      "waitMin": 11,
+      "busyPct": 13
     },
     "ci": {
-      "runs": 5,
-      "busyMin": 63,
+      "runs": 6,
+      "busyMin": 137,
       "waitMin": 0,
-      "busyPct": 35
+      "busyPct": 76
     }
   },
   "queue": {
     "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 3
+    "oldestQueuedMin": 4
   },
   "runners": [
     {
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
-      "online": true,
-      "busy": true
+      "online": false,
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -66,7 +66,7 @@
     {
       "name": "router-runner",
       "online": true,
-      "busy": false
+      "busy": true
     }
   ],
   "conflicted": [],
@@ -76,15 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "121 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 7 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "142 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "info",
-      "text": "main's own newest run (49986357912) is still running with nothing failed yet, superseding run 49953998272's failure (?) — not yet judged red"
+      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.95)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.24)",
       "repeated": true
     },
     {
@@ -96,16 +96,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 140.07,
-    "railwayProjected": 178.95,
+    "railwayMonthToDate": 140.35,
+    "railwayProjected": 179.24,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-17T06:06:35.339Z",
+    "at": "2026-12-17T06:36:45.949Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1060,
+      "hits": 1062,
       "misses": 4,
       "hydrations": 4
     },
@@ -142,12 +142,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-17T02:25:45.124Z",
+      "checkedAt": "2026-12-17T06:23:49.038Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-17T06:06:35.137Z",
+    "at": "2026-12-17T06:36:45.734Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -163,17 +163,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "c9c0a80",
-      "ageMin": 222,
-      "lastGoodSha": "c9c0a80",
-      "lastGoodAgeMin": 222
+      "sha": "bc77565",
+      "ageMin": 14,
+      "lastGoodSha": "bc77565",
+      "lastGoodAgeMin": 14
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "c9c0a80",
-      "ageMin": 222,
-      "lastGoodSha": "c9c0a80",
-      "lastGoodAgeMin": 222
+      "sha": "bc77565",
+      "ageMin": 14,
+      "lastGoodSha": "bc77565",
+      "lastGoodAgeMin": 14
     }
   },
   "prRerun": {},
