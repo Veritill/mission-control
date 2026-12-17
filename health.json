@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-17T05:36:14.605Z",
+  "at": "2026-12-17T06:06:37.453Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 38,
-      "waitMin": 0,
-      "busyPct": 32
+      "runs": 8,
+      "busyMin": 71,
+      "waitMin": 6,
+      "busyPct": 59
     },
     "core": {
-      "runs": 2,
-      "busyMin": 14,
-      "waitMin": 5,
-      "busyPct": 24
+      "runs": 3,
+      "busyMin": 8,
+      "waitMin": 14,
+      "busyPct": 13
     },
     "planner": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 3,
+      "busyMin": 13,
+      "waitMin": 20,
+      "busyPct": 22
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 22,
+      "runs": 5,
+      "busyMin": 63,
       "waitMin": 0,
-      "busyPct": 12
+      "busyPct": 35
     }
   },
   "queue": {
-    "agentsQueued": 7,
+    "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 4
+    "oldestQueuedMin": 3
   },
   "runners": [
     {
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -66,7 +66,7 @@
     {
       "name": "router-runner",
       "online": true,
-      "busy": true
+      "busy": false
     }
   ],
   "conflicted": [],
@@ -75,55 +75,55 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "warn",
-      "text": "main is RED (run 49980010649, failed: test) for 20 min — staging is not moving until a fix lands"
+      "level": "info",
+      "text": "121 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 7 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+    },
+    {
+      "level": "info",
+      "text": "main's own newest run (49986357912) is still running with nothing failed yet, superseding run 49953998272's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.71)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.95)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 139.82,
-    "railwayProjected": 178.71,
+    "railwayMonthToDate": 140.07,
+    "railwayProjected": 178.95,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-17T05:36:11.231Z",
+    "at": "2026-12-17T06:06:35.339Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1010,
+      "hits": 1060,
       "misses": 4,
       "hydrations": 4
     },
     "platformContent": {
       "entries": 1,
-      "hits": 0,
+      "hits": 2,
       "misses": 1
     },
     "derived": {
-      "hits": 149,
-      "misses": 214,
+      "hits": 157,
+      "misses": 221,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
       "deadRows": 0
     },
     "requestContext": {
-      "onceHits": 1
+      "onceHits": 3
     },
     "edgePurge": {
       "purges": 0,
@@ -147,7 +147,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-17T05:36:11.015Z",
+    "at": "2026-12-17T06:06:35.137Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,24 +164,20 @@
     "api": {
       "status": "SUCCESS",
       "sha": "c9c0a80",
-      "ageMin": 192,
+      "ageMin": 222,
       "lastGoodSha": "c9c0a80",
-      "lastGoodAgeMin": 192
+      "lastGoodAgeMin": 222
     },
     "web": {
       "status": "SUCCESS",
       "sha": "c9c0a80",
-      "ageMin": 192,
+      "ageMin": 222,
       "lastGoodSha": "c9c0a80",
-      "lastGoodAgeMin": 192
+      "lastGoodAgeMin": 222
     }
   },
   "prRerun": {},
   "warnSince": {
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-17T05:35:50.329Z",
-      "escalated": false
-    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
