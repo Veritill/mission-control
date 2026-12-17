@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-17T10:21:53.410Z",
+  "at": "2026-12-17T10:51:32.393Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 1,
-      "busyMin": 32,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 27
+      "busyPct": 0
     },
     "core": {
-      "runs": 3,
-      "busyMin": 4,
+      "runs": 1,
+      "busyMin": 2,
       "waitMin": 1,
-      "busyPct": 7
+      "busyPct": 3
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 37,
+      "runs": 1,
+      "busyMin": 2,
       "waitMin": 0,
-      "busyPct": 21
+      "busyPct": 1
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -76,11 +76,11 @@
   "findings": [
     {
       "level": "info",
-      "text": "209 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 11 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "212 agents runs today (over 120), but the largest same-item density is only 7 in any 15-minute window (dominant pair 11 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "projected development cost $380 exceeds the $250 budget (Railway projected $179.86)",
+      "text": "projected development cost $380 exceeds the $250 budget (Railway projected $179.76)",
       "repeated": true
     },
     {
@@ -92,16 +92,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 141.63,
-    "railwayProjected": 179.86,
+    "railwayMonthToDate": 141.7,
+    "railwayProjected": 179.76,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-17T10:21:50.020Z",
+    "at": "2026-12-17T10:51:29.643Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1076,
+      "hits": 1078,
       "misses": 4,
       "hydrations": 4
     },
@@ -138,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-17T09:20:00.564Z",
+      "checkedAt": "2026-12-17T10:22:40.089Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-17T10:21:49.830Z",
+    "at": "2026-12-17T10:51:29.425Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -158,18 +158,18 @@
   },
   "staging": {
     "api": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 1,
-      "lastGoodSha": "d659cee",
-      "lastGoodAgeMin": 63
+      "ageMin": 30,
+      "lastGoodSha": "52f4d3f",
+      "lastGoodAgeMin": 30
     },
     "web": {
-      "status": "BUILDING",
+      "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 1,
-      "lastGoodSha": "d659cee",
-      "lastGoodAgeMin": 63
+      "ageMin": 30,
+      "lastGoodSha": "52f4d3f",
+      "lastGoodAgeMin": 30
     }
   },
   "prRerun": {},
