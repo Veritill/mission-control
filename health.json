@@ -1,42 +1,42 @@
 {
-  "at": "2026-12-17T14:59:00.936Z",
+  "at": "2026-12-17T15:43:15.396Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 7,
-      "busyMin": 116,
-      "waitMin": 33,
-      "busyPct": 97
+      "runs": 4,
+      "busyMin": 8,
+      "waitMin": 8,
+      "busyPct": 6
     },
     "core": {
-      "runs": 1,
-      "busyMin": 38,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 63
+      "busyPct": 0
     },
     "planner": {
-      "runs": 4,
-      "busyMin": 47,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 79
+      "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 35,
-      "waitMin": 0,
-      "busyPct": 20
+      "runs": 5,
+      "busyMin": 97,
+      "waitMin": 20,
+      "busyPct": 54
     }
   },
   "queue": {
-    "agentsQueued": 5,
+    "agentsQueued": 4,
     "ciQueued": 0,
-    "oldestQueuedMin": 214
+    "oldestQueuedMin": 258
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -66,7 +66,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     }
   ],
   "conflicted": [],
@@ -76,27 +76,27 @@
   "findings": [
     {
       "level": "warn",
-      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)"
+      "text": "1 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "repeated": true
     },
     {
       "level": "info",
-      "text": "274 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "288 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "run 50075055065 (agents) queued 34 min for label 'core' and no runner with that label is online — a runner is down"
+      "text": "run 50075055065 (agents) queued 79 min for label 'core' and no runner with that label is online — a runner is down",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "run 50067036766 (agents) queued 74 min for label 'planner' and no runner with that label is online — a runner is down"
+      "text": "run 50067036766 (agents) queued 118 min for label 'planner' and no runner with that label is online — a runner is down",
+      "repeated": true
     },
     {
       "level": "warn",
-      "text": "run 50041677650 (agents) queued 214 min for label 'core' and no runner with that label is online — a runner is down"
-    },
-    {
-      "level": "warn",
-      "text": "CI queue: 1 run(s) waiting 20+ min for label 'agents' (longest 31 min); every 'agents' runner is online and busy — a backlog, not an outage"
+      "text": "run 50041677650 (agents) queued 258 min for label 'core' and no runner with that label is online — a runner is down",
+      "repeated": true
     },
     {
       "level": "info",
@@ -104,7 +104,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.6)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.88)",
       "repeated": true
     },
     {
@@ -113,27 +113,23 @@
     },
     {
       "level": "warn",
-      "text": "the Build supervisor's run 50075055065 has been queued 34 min: the core runner is down or held by a long Core pass"
-    },
-    {
-      "level": "fixed",
-      "text": "2 new finding(s) this script cannot fix itself: woke the Build supervisor"
+      "text": "the Build supervisor's run 50075055065 has been queued 79 min: the core runner is down or held by a long Core pass"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 142.16,
-    "railwayProjected": 178.6,
+    "railwayMonthToDate": 142.49,
+    "railwayProjected": 178.88,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-17T14:58:58.437Z",
+    "at": "2026-12-17T15:43:14.204Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1095,
+      "hits": 1098,
       "misses": 4,
       "hydrations": 4
     },
@@ -175,7 +171,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-17T14:58:58.220Z",
+    "at": "2026-12-17T15:43:13.987Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -192,16 +188,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 278,
+      "ageMin": 322,
       "lastGoodSha": "52f4d3f",
-      "lastGoodAgeMin": 278
+      "lastGoodAgeMin": 322
     },
     "web": {
       "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 278,
+      "ageMin": 322,
       "lastGoodSha": "52f4d3f",
-      "lastGoodAgeMin": 278
+      "lastGoodAgeMin": 322
     }
   },
   "prRerun": {},
@@ -216,10 +212,6 @@
     },
     "run # (agents) queued # min for label 'planner' and no runner with that label is": {
       "since": "2026-12-17T14:23:28.190Z",
-      "escalated": false
-    },
-    "CI queue: # run(s) waiting #+ min for label 'agents' (longest # min); every 'age": {
-      "since": "2026-12-17T14:58:23.269Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
