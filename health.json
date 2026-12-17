@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-17T16:14:14.850Z",
+  "at": "2026-12-17T17:07:06.464Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 36,
+      "busyMin": 3,
       "waitMin": 0,
-      "busyPct": 30
+      "busyPct": 2
     },
     "core": {
-      "runs": 3,
-      "busyMin": 30,
+      "runs": 1,
+      "busyMin": 53,
       "waitMin": 0,
-      "busyPct": 51
+      "busyPct": 89
     },
     "planner": {
       "runs": 0,
@@ -21,16 +21,16 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 2,
+      "busyMin": 31,
+      "waitMin": 12,
+      "busyPct": 17
     }
   },
   "queue": {
-    "agentsQueued": 3,
-    "ciQueued": 0,
-    "oldestQueuedMin": 289
+    "agentsQueued": 6,
+    "ciQueued": 1,
+    "oldestQueuedMin": 342
   },
   "runners": [
     {
@@ -76,26 +76,26 @@
   "findings": [
     {
       "level": "warn",
-      "text": "3 pull request(s) green for 15+ min; Core is busy (no dispatch)",
+      "text": "4 pull request(s) green for 15+ min; Core is busy (no dispatch)",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "297 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
+      "text": "304 agents runs today (over 120), but the largest same-item density is only 8 in any 15-minute window (dominant pair 8 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "warn",
-      "text": "run 50075055065 (agents) queued 110 min for label 'core' and no runner with that label is online — a runner is down",
+      "text": "run 50075055065 (agents) queued 162 min for label 'core' and no runner with that label is online — a runner is down",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "run 50067036766 (agents) queued 149 min for label 'planner' and no runner with that label is online — a runner is down",
+      "text": "run 50067036766 (agents) queued 202 min for label 'planner' and no runner with that label is online — a runner is down",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "run 50041677650 (agents) queued 289 min for label 'core' and no runner with that label is online — a runner is down",
+      "text": "run 50041677650 (agents) queued 342 min for label 'core' and no runner with that label is online — a runner is down",
       "repeated": true
     },
     {
@@ -104,7 +104,7 @@
     },
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.97)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $178.85)",
       "repeated": true
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "level": "warn",
-      "text": "the Build supervisor's run 50075055065 has been queued 110 min: the core runner is down or held by a long Core pass",
+      "text": "the Build supervisor's run 50075055065 has been queued 162 min: the core runner is down or held by a long Core pass",
       "repeated": true
     }
   ],
@@ -121,16 +121,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 142.67,
-    "railwayProjected": 178.97,
+    "railwayMonthToDate": 142.83,
+    "railwayProjected": 178.85,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-17T16:14:13.724Z",
+    "at": "2026-12-17T17:07:05.483Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1100,
+      "hits": 1104,
       "misses": 4,
       "hydrations": 4
     },
@@ -167,12 +167,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-17T10:22:40.089Z",
+      "checkedAt": "2026-12-17T16:23:03.975Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-17T16:14:13.521Z",
+    "at": "2026-12-17T17:07:05.276Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -189,16 +189,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 353,
+      "ageMin": 406,
       "lastGoodSha": "52f4d3f",
-      "lastGoodAgeMin": 353
+      "lastGoodAgeMin": 406
     },
     "web": {
       "status": "SUCCESS",
       "sha": "52f4d3f",
-      "ageMin": 353,
+      "ageMin": 406,
       "lastGoodSha": "52f4d3f",
-      "lastGoodAgeMin": 353
+      "lastGoodAgeMin": 406
     }
   },
   "prRerun": {},
