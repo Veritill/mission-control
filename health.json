@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-18T00:14:57.334Z",
+  "at": "2026-12-18T00:43:06.079Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 3,
-      "busyMin": 37,
+      "busyMin": 58,
       "waitMin": 0,
-      "busyPct": 31
+      "busyPct": 48
     },
     "core": {
-      "runs": 6,
-      "busyMin": 11,
-      "waitMin": 9,
-      "busyPct": 19
+      "runs": 7,
+      "busyMin": 15,
+      "waitMin": 15,
+      "busyPct": 25
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 55,
-      "waitMin": 33,
-      "busyPct": 31
+      "runs": 6,
+      "busyMin": 42,
+      "waitMin": 0,
+      "busyPct": 23
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
@@ -76,28 +76,36 @@
   "findings": [
     {
       "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.07)",
+      "text": "main is RED (run 50190793710, failed: test) for 11 min — staging is not moving until a fix lands"
+    },
+    {
+      "level": "warn",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.16)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 144.76,
-    "railwayProjected": 179.07,
+    "railwayMonthToDate": 144.92,
+    "railwayProjected": 179.16,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-18T00:14:46.290Z",
+    "at": "2026-12-18T00:42:56.491Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1132,
+      "hits": 1134,
       "misses": 4,
       "hydrations": 4
     },
@@ -134,12 +142,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-18T00:09:04.835Z",
+      "checkedAt": "2026-12-18T00:19:57.889Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-18T00:14:46.076Z",
+    "at": "2026-12-18T00:42:56.278Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -155,27 +163,31 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "aeaff5b",
-      "ageMin": 7,
-      "lastGoodSha": "aeaff5b",
-      "lastGoodAgeMin": 7
+      "sha": "29a629f",
+      "ageMin": 24,
+      "lastGoodSha": "29a629f",
+      "lastGoodAgeMin": 24
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "aeaff5b",
-      "ageMin": 7,
-      "lastGoodSha": "aeaff5b",
-      "lastGoodAgeMin": 7
+      "sha": "29a629f",
+      "ageMin": 24,
+      "lastGoodSha": "29a629f",
+      "lastGoodAgeMin": 24
     }
   },
   "prRerun": {},
   "warnSince": {
+    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
+      "since": "2026-12-18T00:42:34.361Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-17T22:28:37.239Z",
+  "supervisorWokeAt": "2026-12-18T00:42:34.361Z",
   "runnerRestarts": {
     "agent-runner-1": {
       "offlineSince": null,
