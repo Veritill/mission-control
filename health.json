@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-18T00:43:06.079Z",
+  "at": "2026-12-18T01:24:20.527Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 3,
-      "busyMin": 58,
+      "runs": 1,
+      "busyMin": 37,
       "waitMin": 0,
-      "busyPct": 48
+      "busyPct": 30
     },
     "core": {
-      "runs": 7,
-      "busyMin": 15,
-      "waitMin": 15,
-      "busyPct": 25
+      "runs": 4,
+      "busyMin": 6,
+      "waitMin": 13,
+      "busyPct": 11
     },
     "planner": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 6,
-      "busyMin": 42,
+      "runs": 5,
+      "busyMin": 49,
       "waitMin": 0,
-      "busyPct": 23
+      "busyPct": 27
     }
   },
   "queue": {
@@ -36,12 +36,12 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "core-runner",
@@ -51,7 +51,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -76,36 +76,28 @@
   "findings": [
     {
       "level": "warn",
-      "text": "main is RED (run 50190793710, failed: test) for 11 min — staging is not moving until a fix lands"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.16)",
+      "text": "projected development cost $379 exceeds the $250 budget (Railway projected $179.23)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
-    },
-    {
-      "level": "fixed",
-      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 144.92,
-    "railwayProjected": 179.16,
+    "railwayMonthToDate": 145.14,
+    "railwayProjected": 179.23,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-18T00:42:56.491Z",
+    "at": "2026-12-18T01:24:14.855Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1134,
+      "hits": 1137,
       "misses": 4,
       "hydrations": 4
     },
@@ -147,7 +139,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-18T00:42:56.278Z",
+    "at": "2026-12-18T01:24:14.646Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -162,26 +154,22 @@
   },
   "staging": {
     "api": {
-      "status": "SUCCESS",
-      "sha": "29a629f",
-      "ageMin": 24,
+      "status": "BUILDING",
+      "sha": "eda2c1a",
+      "ageMin": 1,
       "lastGoodSha": "29a629f",
-      "lastGoodAgeMin": 24
+      "lastGoodAgeMin": 66
     },
     "web": {
-      "status": "SUCCESS",
-      "sha": "29a629f",
-      "ageMin": 24,
+      "status": "BUILDING",
+      "sha": "eda2c1a",
+      "ageMin": 1,
       "lastGoodSha": "29a629f",
-      "lastGoodAgeMin": 24
+      "lastGoodAgeMin": 66
     }
   },
   "prRerun": {},
   "warnSince": {
-    "main is RED (run #, failed: test) for # min — staging is not moving until a fix ": {
-      "since": "2026-12-18T00:42:34.361Z",
-      "escalated": false
-    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
