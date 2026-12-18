@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-18T10:58:59.034Z",
+  "at": "2026-12-18T11:28:03.568Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 20,
+      "runs": 3,
+      "busyMin": 29,
       "waitMin": 0,
-      "busyPct": 17
+      "busyPct": 24
     },
     "core": {
-      "runs": 4,
-      "busyMin": 7,
-      "waitMin": 8,
-      "busyPct": 12
+      "runs": 6,
+      "busyMin": 15,
+      "waitMin": 20,
+      "busyPct": 25
     },
     "planner": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 4,
-      "busyMin": 62,
-      "waitMin": 0,
-      "busyPct": 34
+      "runs": 8,
+      "busyMin": 53,
+      "waitMin": 52,
+      "busyPct": 29
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -45,18 +45,18 @@
     },
     {
       "name": "core-runner",
-      "online": false,
-      "busy": false
+      "online": true,
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -66,7 +66,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     }
   ],
   "conflicted": [],
@@ -76,19 +76,15 @@
   "findings": [
     {
       "level": "info",
-      "text": "233 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 10 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
-    },
-    {
-      "level": "info",
-      "text": "core-runner read offline on two consecutive ticks (likely its own heartbeat lag under constant load, runbook 2026-12-15) — never restarted per rule (a); not waking the supervisor on this alone"
+      "text": "255 agents runs today (over 120), but the largest same-item density is only 6 in any 15-minute window (dominant pair 10 total across the whole day): a fast real night (multi-label issue creation + merge chains fan out a short burst per real item), not a loop"
     },
     {
       "level": "fixed",
-      "text": "restarted core-runner on Railway: offline 37 min with no job in progress (at most once an hour per runner; Kiran 2026-12-17)"
+      "text": "main is red on e2e only (run 50277441472): re-ran the failed jobs once (the flaky pattern); if it fails again a lane owns it"
     },
     {
       "level": "warn",
-      "text": "projected development cost $381 exceeds the $250 budget (Railway projected $180.64)",
+      "text": "projected development cost $381 exceeds the $250 budget (Railway projected $180.76)",
       "repeated": true
     },
     {
@@ -100,13 +96,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 148.32,
-    "railwayProjected": 180.64,
+    "railwayMonthToDate": 148.5,
+    "railwayProjected": 180.76,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-18T10:58:54.845Z",
+    "at": "2026-12-18T11:27:58.907Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1153,
@@ -151,7 +147,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-18T10:58:54.595Z",
+    "at": "2026-12-18T11:27:58.686Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -168,16 +164,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "130412f",
-      "ageMin": 86,
+      "ageMin": 116,
       "lastGoodSha": "130412f",
-      "lastGoodAgeMin": 86
+      "lastGoodAgeMin": 116
     },
     "web": {
       "status": "SUCCESS",
       "sha": "130412f",
-      "ageMin": 86,
+      "ageMin": 116,
       "lastGoodSha": "130412f",
-      "lastGoodAgeMin": 86
+      "lastGoodAgeMin": 116
     }
   },
   "prRerun": {},
@@ -198,7 +194,7 @@
       "lastRestartAt": null
     },
     "core-runner": {
-      "offlineSince": "2026-12-18T10:21:05.146Z",
+      "offlineSince": null,
       "lastRestartAt": "2026-12-18T10:58:08.266Z"
     },
     "railway-noble": {
