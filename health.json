@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T21:10:51.362Z",
+  "at": "2026-12-19T21:45:55.981Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,7 +9,7 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 0,
+      "runs": 1,
       "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
@@ -22,13 +22,13 @@
     },
     "ci": {
       "runs": 1,
-      "busyMin": 13,
-      "waitMin": 0,
-      "busyPct": 7
+      "busyMin": 32,
+      "waitMin": 15,
+      "busyPct": 18
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 1,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -55,8 +55,8 @@
     },
     {
       "name": "core-runner",
-      "online": false,
-      "busy": false
+      "online": true,
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -76,34 +76,38 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #4035 red for 1902 min with no new push (failed: test): its lane is not fixing it",
+      "text": "PR #4035 red for 1937 min with no new push (failed: test): its lane is not fixing it",
       "repeated": true
     },
     {
-      "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "level": "warn",
+      "text": "2 agents run(s) failed in the last hour (50541951343, 50540412650): the build's own workflow is erroring, not a lane's tests"
     },
     {
       "level": "warn",
-      "text": "projected development cost $373 exceeds the $250 budget (Railway projected $172.5)",
+      "text": "projected development cost $372 exceeds the $250 budget (Railway projected $172.49)",
       "repeated": true
     },
     {
       "level": "info",
       "text": "security: quiet hour (0 export, 0 purge, 0 support access, 0 owner passkey add, 0 rate-limit hit, 0 AI budget refusal)"
+    },
+    {
+      "level": "fixed",
+      "text": "1 new finding(s) this script cannot fix itself: woke the Build supervisor"
     }
   ],
   "cost": {
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 151.21,
-    "railwayProjected": 172.5,
+    "railwayMonthToDate": 151.32,
+    "railwayProjected": 172.49,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-19T21:10:48.827Z",
+    "at": "2026-12-19T21:45:53.011Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -148,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-19T21:10:48.605Z",
+    "at": "2026-12-19T21:45:52.793Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "7bc9f00",
-      "ageMin": 893,
+      "ageMin": 929,
       "lastGoodSha": "7bc9f00",
-      "lastGoodAgeMin": 893
+      "lastGoodAgeMin": 929
     },
     "web": {
       "status": "SUCCESS",
       "sha": "7bc9f00",
-      "ageMin": 893,
+      "ageMin": 929,
       "lastGoodSha": "7bc9f00",
-      "lastGoodAgeMin": 893
+      "lastGoodAgeMin": 929
     }
   },
   "prRerun": {},
@@ -183,12 +187,16 @@
       "since": "2026-12-18T15:43:50.625Z",
       "escalated": true
     },
+    "# agents run(s) failed in the last hour (#, #): the build's own workflow is erro": {
+      "since": "2026-12-19T21:45:37.038Z",
+      "escalated": false
+    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-19T05:48:10.930Z",
+  "supervisorWokeAt": "2026-12-19T21:45:37.038Z",
   "runnerRestarts": {
     "agent-runner-1": {
       "offlineSince": null,
@@ -207,7 +215,7 @@
       "lastRestartAt": null
     },
     "core-runner": {
-      "offlineSince": "2026-12-19T21:10:29.618Z",
+      "offlineSince": null,
       "lastRestartAt": "2026-12-18T10:58:08.266Z"
     },
     "railway-noble-3": {
