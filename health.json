@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T06:13:50.386Z",
+  "at": "2026-12-19T10:58:15.917Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -9,7 +9,7 @@
       "busyPct": 0
     },
     "core": {
-      "runs": 1,
+      "runs": 0,
       "busyMin": 0,
       "waitMin": 0,
       "busyPct": 0
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 67,
+      "runs": 0,
+      "busyMin": 0,
       "waitMin": 0,
-      "busyPct": 37
+      "busyPct": 0
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -76,16 +76,12 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #4035 red for 1005 min with no new push (failed: test): its lane is not fixing it",
+      "text": "PR #4035 red for 1290 min with no new push (failed: test): its lane is not fixing it",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "2 agents run(s) failed in the last hour (50450822152, 50447773630): the build's own workflow is erroring, not a lane's tests"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $377 exceeds the $250 budget (Railway projected $176.6)",
+      "text": "projected development cost $375 exceeds the $250 budget (Railway projected $175.3)",
       "repeated": true
     },
     {
@@ -97,16 +93,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 150.73,
-    "railwayProjected": 176.6,
+    "railwayMonthToDate": 150.9,
+    "railwayProjected": 175.3,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-19T06:13:48.637Z",
+    "at": "2026-12-19T10:58:13.676Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1211,
+      "hits": 1230,
       "misses": 4,
       "hydrations": 4
     },
@@ -143,12 +139,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-19T03:45:17.798Z",
+      "checkedAt": "2026-12-19T06:18:38.285Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-19T06:13:48.426Z",
+    "at": "2026-12-19T10:58:13.466Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,27 +160,23 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "783663f",
-      "ageMin": 870,
-      "lastGoodSha": "783663f",
-      "lastGoodAgeMin": 870
+      "sha": "7bc9f00",
+      "ageMin": 281,
+      "lastGoodSha": "7bc9f00",
+      "lastGoodAgeMin": 281
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "783663f",
-      "ageMin": 870,
-      "lastGoodSha": "783663f",
-      "lastGoodAgeMin": 870
+      "sha": "7bc9f00",
+      "ageMin": 281,
+      "lastGoodSha": "7bc9f00",
+      "lastGoodAgeMin": 281
     }
   },
   "prRerun": {},
   "warnSince": {
     "PR ## red for # min with no new push (failed: test): its lane is not fixing it": {
       "since": "2026-12-18T15:43:50.625Z",
-      "escalated": false
-    },
-    "# agents run(s) failed in the last hour (#, #): the build's own workflow is erro": {
-      "since": "2026-12-19T06:13:30.812Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
