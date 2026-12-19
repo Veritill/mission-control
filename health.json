@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T05:15:02.637Z",
+  "at": "2026-12-19T05:48:30.668Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -15,16 +15,16 @@
       "busyPct": 0
     },
     "planner": {
-      "runs": 4,
-      "busyMin": 1,
-      "waitMin": 2,
-      "busyPct": 2
+      "runs": 0,
+      "busyMin": 0,
+      "waitMin": 0,
+      "busyPct": 0
     },
     "ci": {
-      "runs": 2,
-      "busyMin": 43,
+      "runs": 3,
+      "busyMin": 73,
       "waitMin": 0,
-      "busyPct": 24
+      "busyPct": 41
     }
   },
   "queue": {
@@ -46,7 +46,7 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -55,13 +55,13 @@
     },
     {
       "name": "core-runner",
-      "online": false,
-      "busy": false
+      "online": true,
+      "busy": true
     },
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -76,20 +76,16 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #4035 red for 946 min with no new push (failed: test): its lane is not fixing it",
+      "text": "PR #4035 red for 980 min with no new push (failed: test): its lane is not fixing it",
       "repeated": true
     },
     {
-      "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "level": "warn",
+      "text": "1 agents run(s) failed in the last hour (50447773630): the build's own workflow is erroring, not a lane's tests"
     },
     {
       "level": "warn",
-      "text": "7 agents run(s) failed in the last hour (50442996167, 50442991485, 50442991501): the build's own workflow is erroring, not a lane's tests"
-    },
-    {
-      "level": "warn",
-      "text": "projected development cost $376 exceeds the $250 budget (Railway projected $176.47)",
+      "text": "projected development cost $377 exceeds the $250 budget (Railway projected $176.6)",
       "repeated": true
     },
     {
@@ -105,16 +101,16 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 150.45,
-    "railwayProjected": 176.47,
+    "railwayMonthToDate": 150.64,
+    "railwayProjected": 176.6,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-19T05:14:58.873Z",
+    "at": "2026-12-19T05:48:28.530Z",
     "tenantContext": {
       "entries": 1,
-      "hits": 1208,
+      "hits": 1210,
       "misses": 4,
       "hydrations": 4
     },
@@ -145,7 +141,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-18T20:52:03.807Z",
+      "checkedAt": "2026-12-19T05:14:59.132Z",
       "error": null
     },
     "staging": {
@@ -156,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-19T05:14:58.666Z",
+    "at": "2026-12-19T05:48:28.310Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -173,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "783663f",
-      "ageMin": 812,
+      "ageMin": 845,
       "lastGoodSha": "783663f",
-      "lastGoodAgeMin": 812
+      "lastGoodAgeMin": 845
     },
     "web": {
       "status": "SUCCESS",
       "sha": "783663f",
-      "ageMin": 812,
+      "ageMin": 845,
       "lastGoodSha": "783663f",
-      "lastGoodAgeMin": 812
+      "lastGoodAgeMin": 845
     }
   },
   "prRerun": {},
@@ -191,8 +187,8 @@
       "since": "2026-12-18T15:43:50.625Z",
       "escalated": false
     },
-    "# agents run(s) failed in the last hour (#, #, #): the build's own workflow is e": {
-      "since": "2026-12-19T05:14:38.361Z",
+    "# agents run(s) failed in the last hour (#): the build's own workflow is errorin": {
+      "since": "2026-12-19T05:48:10.930Z",
       "escalated": false
     },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
@@ -200,7 +196,7 @@
       "escalated": true
     }
   },
-  "supervisorWokeAt": "2026-12-19T05:14:38.361Z",
+  "supervisorWokeAt": "2026-12-19T05:48:10.930Z",
   "runnerRestarts": {
     "agent-runner-1": {
       "offlineSince": null,
@@ -219,7 +215,7 @@
       "lastRestartAt": null
     },
     "core-runner": {
-      "offlineSince": "2026-12-19T05:14:38.361Z",
+      "offlineSince": null,
       "lastRestartAt": "2026-12-18T10:58:08.266Z"
     },
     "railway-noble-3": {
