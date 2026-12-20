@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-20T13:10:54.428Z",
+  "at": "2026-12-20T13:41:49.018Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 2,
-      "busyMin": 60,
-      "waitMin": 0,
-      "busyPct": 50
+      "busyMin": 3,
+      "waitMin": 1,
+      "busyPct": 3
     },
     "core": {
-      "runs": 0,
-      "busyMin": 0,
-      "waitMin": 0,
-      "busyPct": 0
+      "runs": 3,
+      "busyMin": 5,
+      "waitMin": 1,
+      "busyPct": 9
     },
     "planner": {
       "runs": 0,
@@ -21,32 +21,32 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 1,
+      "runs": 4,
+      "busyMin": 42,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 23
     }
   },
   "queue": {
-    "agentsQueued": 0,
+    "agentsQueued": 2,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 1
   },
   "runners": [
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -56,7 +56,7 @@
     {
       "name": "core-runner",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-3",
@@ -75,13 +75,12 @@
   "conflictWoken": {},
   "findings": [
     {
-      "level": "warn",
-      "text": "PR #4035 red for 2862 min with no new push (failed: test): its lane is not fixing it",
-      "repeated": true
+      "level": "info",
+      "text": "main's own newest run (50632017568) is still running with nothing failed yet, superseding run 50543704432's failure (?) — not yet judged red"
     },
     {
       "level": "warn",
-      "text": "projected development cost $370 exceeds the $250 budget (Railway projected $169.96)",
+      "text": "projected development cost $370 exceeds the $250 budget (Railway projected $170.04)",
       "repeated": true
     },
     {
@@ -93,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 152.45,
-    "railwayProjected": 169.96,
+    "railwayMonthToDate": 152.59,
+    "railwayProjected": 170.04,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-20T13:10:52.348Z",
+    "at": "2026-12-20T13:41:46.066Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -133,7 +132,7 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-20T07:00:37.973Z",
+      "checkedAt": "2026-12-20T13:10:52.801Z",
       "error": null
     },
     "staging": {
@@ -144,7 +143,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-20T13:10:52.121Z",
+    "at": "2026-12-20T13:41:45.843Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -161,24 +160,20 @@
     "api": {
       "status": "SUCCESS",
       "sha": "844ea63",
-      "ageMin": 625,
+      "ageMin": 656,
       "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 625
+      "lastGoodAgeMin": 656
     },
     "web": {
       "status": "SUCCESS",
       "sha": "844ea63",
-      "ageMin": 625,
+      "ageMin": 656,
       "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 625
+      "lastGoodAgeMin": 656
     }
   },
   "prRerun": {},
   "warnSince": {
-    "PR ## red for # min with no new push (failed: test): its lane is not fixing it": {
-      "since": "2026-12-18T15:43:50.625Z",
-      "escalated": true
-    },
     "projected development cost $# exceeds the $# budget (Railway projected $#.#)": {
       "since": "2026-12-04T03:17:38.523Z",
       "escalated": true
