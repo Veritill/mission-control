@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-20T14:09:10.718Z",
+  "at": "2026-12-20T14:37:41.147Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 2,
-      "busyMin": 15,
-      "waitMin": 1,
-      "busyPct": 13
+      "runs": 4,
+      "busyMin": 45,
+      "waitMin": 0,
+      "busyPct": 75
     },
     "core": {
-      "runs": 4,
-      "busyMin": 6,
-      "waitMin": 3,
-      "busyPct": 9
+      "runs": 6,
+      "busyMin": 14,
+      "waitMin": 8,
+      "busyPct": 23
     },
     "planner": {
       "runs": 0,
@@ -21,32 +21,32 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 7,
-      "busyMin": 112,
+      "runs": 10,
+      "busyMin": 79,
       "waitMin": 0,
-      "busyPct": 62
+      "busyPct": 44
     }
   },
   "queue": {
     "agentsQueued": 1,
     "ciQueued": 0,
-    "oldestQueuedMin": 0
+    "oldestQueuedMin": 3
   },
   "runners": [
     {
       "name": "agent-runner-1",
-      "online": true,
+      "online": false,
       "busy": false
     },
     {
       "name": "agent-runner-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "railway-noble-2",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "router-runner",
@@ -75,8 +75,12 @@
   "conflictWoken": {},
   "findings": [
     {
+      "level": "info",
+      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): agent-runner-1"
+    },
+    {
       "level": "warn",
-      "text": "projected development cost $370 exceeds the $250 budget (Railway projected $170.24)",
+      "text": "projected development cost $370 exceeds the $250 budget (Railway projected $170.45)",
       "repeated": true
     },
     {
@@ -88,13 +92,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 152.8,
-    "railwayProjected": 170.24,
+    "railwayMonthToDate": 153.01,
+    "railwayProjected": 170.45,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-20T14:09:07.713Z",
+    "at": "2026-12-20T14:37:36.636Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -134,12 +138,12 @@
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-20T08:47:20.733Z",
+      "checkedAt": "2026-12-20T14:18:15.836Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-20T14:09:07.497Z",
+    "at": "2026-12-20T14:37:36.417Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -155,17 +159,17 @@
   "staging": {
     "api": {
       "status": "SUCCESS",
-      "sha": "844ea63",
-      "ageMin": 683,
-      "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 683
+      "sha": "353c7e9",
+      "ageMin": 20,
+      "lastGoodSha": "353c7e9",
+      "lastGoodAgeMin": 20
     },
     "web": {
       "status": "SUCCESS",
-      "sha": "844ea63",
-      "ageMin": 683,
-      "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 683
+      "sha": "353c7e9",
+      "ageMin": 20,
+      "lastGoodSha": "353c7e9",
+      "lastGoodAgeMin": 20
     }
   },
   "prRerun": {},
@@ -178,7 +182,7 @@
   "supervisorWokeAt": "2026-12-20T02:00:45.905Z",
   "runnerRestarts": {
     "agent-runner-1": {
-      "offlineSince": null,
+      "offlineSince": "2026-12-20T14:37:16.124Z",
       "lastRestartAt": null
     },
     "agent-runner-2": {
