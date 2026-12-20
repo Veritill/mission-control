@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-20T07:00:39.792Z",
+  "at": "2026-12-20T13:10:54.428Z",
   "windowHours": 1,
   "roles": {
     "lane": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 2,
+      "busyMin": 60,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 50
     },
     "core": {
       "runs": 0,
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 0,
-      "busyMin": 0,
+      "runs": 1,
+      "busyMin": 1,
       "waitMin": 0,
-      "busyPct": 0
+      "busyPct": 1
     }
   },
   "queue": {
@@ -36,7 +36,7 @@
     {
       "name": "agent-runner-1",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "agent-runner-2",
@@ -51,12 +51,12 @@
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-3",
@@ -66,7 +66,7 @@
     {
       "name": "router-runner",
       "online": true,
-      "busy": false
+      "busy": true
     }
   ],
   "conflicted": [],
@@ -76,12 +76,12 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #4035 red for 2492 min with no new push (failed: test): its lane is not fixing it",
+      "text": "PR #4035 red for 2862 min with no new push (failed: test): its lane is not fixing it",
       "repeated": true
     },
     {
       "level": "warn",
-      "text": "projected development cost $371 exceeds the $250 budget (Railway projected $171.11)",
+      "text": "projected development cost $370 exceeds the $250 budget (Railway projected $169.96)",
       "repeated": true
     },
     {
@@ -93,13 +93,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 152.18,
-    "railwayProjected": 171.11,
+    "railwayMonthToDate": 152.45,
+    "railwayProjected": 169.96,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-20T07:00:37.686Z",
+    "at": "2026-12-20T13:10:52.348Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -112,8 +112,8 @@
       "misses": 1
     },
     "derived": {
-      "hits": 183,
-      "misses": 254,
+      "hits": 190,
+      "misses": 267,
       "refreshes": 0,
       "refreshFailures": 0,
       "oldestQueuedAgeSec": null,
@@ -133,18 +133,18 @@
     "production": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-19T22:21:48.636Z",
+      "checkedAt": "2026-12-20T07:00:37.973Z",
       "error": null
     },
     "staging": {
       "configured": true,
       "ok": true,
-      "checkedAt": "2026-12-20T02:46:56.016Z",
+      "checkedAt": "2026-12-20T08:47:20.733Z",
       "error": null
     }
   },
   "securityPulse": {
-    "at": "2026-12-20T07:00:37.474Z",
+    "at": "2026-12-20T13:10:52.121Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -161,16 +161,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "844ea63",
-      "ageMin": 255,
+      "ageMin": 625,
       "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 255
+      "lastGoodAgeMin": 625
     },
     "web": {
       "status": "SUCCESS",
       "sha": "844ea63",
-      "ageMin": 255,
+      "ageMin": 625,
       "lastGoodSha": "844ea63",
-      "lastGoodAgeMin": 255
+      "lastGoodAgeMin": 625
     }
   },
   "prRerun": {},
