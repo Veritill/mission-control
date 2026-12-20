@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T00:15:08.149Z",
+  "at": "2026-12-20T01:16:08.895Z",
   "windowHours": 1,
   "roles": {
     "lane": {
@@ -21,10 +21,10 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 1,
-      "busyMin": 2,
+      "runs": 2,
+      "busyMin": 57,
       "waitMin": 0,
-      "busyPct": 1
+      "busyPct": 32
     }
   },
   "queue": {
@@ -76,16 +76,20 @@
   "findings": [
     {
       "level": "warn",
-      "text": "PR #4035 red for 2087 min with no new push (failed: test): its lane is not fixing it",
+      "text": "PR #4035 red for 2147 min with no new push (failed: test): its lane is not fixing it",
       "repeated": true
     },
     {
       "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "text": "core-runner read offline on two consecutive ticks (likely its own heartbeat lag under constant load, runbook 2026-12-15) — never restarted per rule (a); not waking the supervisor on this alone"
+    },
+    {
+      "level": "fixed",
+      "text": "restarted core-runner on Railway: offline 61 min with no job in progress (at most once an hour per runner; Kiran 2026-12-17)"
     },
     {
       "level": "warn",
-      "text": "projected development cost $372 exceeds the $250 budget (Railway projected $172.14)",
+      "text": "projected development cost $372 exceeds the $250 budget (Railway projected $172.1)",
       "repeated": true
     },
     {
@@ -97,13 +101,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 151.58,
-    "railwayProjected": 172.14,
+    "railwayMonthToDate": 151.76,
+    "railwayProjected": 172.1,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-20T00:15:06.259Z",
+    "at": "2026-12-20T01:16:06.819Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -148,7 +152,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-20T00:15:06.051Z",
+    "at": "2026-12-20T01:16:06.600Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -165,16 +169,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "4602a77",
-      "ageMin": 76,
+      "ageMin": 137,
       "lastGoodSha": "4602a77",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 137
     },
     "web": {
       "status": "SUCCESS",
       "sha": "4602a77",
-      "ageMin": 76,
+      "ageMin": 137,
       "lastGoodSha": "4602a77",
-      "lastGoodAgeMin": 76
+      "lastGoodAgeMin": 137
     }
   },
   "prRerun": {},
@@ -208,7 +212,7 @@
     },
     "core-runner": {
       "offlineSince": "2026-12-20T00:14:46.169Z",
-      "lastRestartAt": "2026-12-18T10:58:08.266Z"
+      "lastRestartAt": "2026-12-20T01:15:27.498Z"
     },
     "railway-noble-3": {
       "offlineSince": null,
