@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-20T16:04:12.703Z",
+  "at": "2026-12-20T16:32:44.824Z",
   "windowHours": 1,
   "roles": {
     "lane": {
       "runs": 5,
-      "busyMin": 40,
+      "busyMin": 13,
       "waitMin": 0,
-      "busyPct": 33
+      "busyPct": 11
     },
     "core": {
       "runs": 0,
@@ -21,14 +21,14 @@
       "busyPct": 0
     },
     "ci": {
-      "runs": 3,
-      "busyMin": 39,
-      "waitMin": 0,
-      "busyPct": 21
+      "runs": 5,
+      "busyMin": 68,
+      "waitMin": 15,
+      "busyPct": 38
     }
   },
   "queue": {
-    "agentsQueued": 1,
+    "agentsQueued": 0,
     "ciQueued": 0,
     "oldestQueuedMin": 0
   },
@@ -46,12 +46,12 @@
     {
       "name": "railway-noble",
       "online": true,
-      "busy": true
+      "busy": false
     },
     {
       "name": "railway-noble-2",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "core-runner",
@@ -61,7 +61,7 @@
     {
       "name": "railway-noble-3",
       "online": true,
-      "busy": false
+      "busy": true
     },
     {
       "name": "router-runner",
@@ -76,15 +76,16 @@
   "findings": [
     {
       "level": "warn",
-      "text": "main is RED (run 50637245918, failed: test) for 21 min — staging is not moving until a fix lands"
+      "text": "main is RED (run 50637245918, failed: test) for 49 min — staging is not moving until a fix lands",
+      "repeated": true
     },
     {
       "level": "info",
-      "text": "runner(s) read offline this tick only, not yet confirmed on a second read (may be a momentary blip between jobs): core-runner"
+      "text": "core-runner read offline on two consecutive ticks (likely its own heartbeat lag under constant load, runbook 2026-12-15) — never restarted per rule (a); not waking the supervisor on this alone"
     },
     {
       "level": "warn",
-      "text": "projected development cost $371 exceeds the $250 budget (Railway projected $170.67)",
+      "text": "projected development cost $371 exceeds the $250 budget (Railway projected $170.81)",
       "repeated": true
     },
     {
@@ -96,13 +97,13 @@
     "claudeMonthly": 200,
     "budget": 250,
     "otherBudget": 50,
-    "railwayMonthToDate": 153.4,
-    "railwayProjected": 170.67,
+    "railwayMonthToDate": 153.57,
+    "railwayProjected": 170.81,
     "source": "railway-api",
     "note": "usage × Railway's published rates; the plan base fee is not included"
   },
   "cache": {
-    "at": "2026-12-20T16:04:09.424Z",
+    "at": "2026-12-20T16:32:41.450Z",
     "tenantContext": {
       "entries": 1,
       "hits": 1269,
@@ -147,7 +148,7 @@
     }
   },
   "securityPulse": {
-    "at": "2026-12-20T16:04:09.214Z",
+    "at": "2026-12-20T16:32:41.238Z",
     "windowMinutes": 60,
     "counts": {
       "passkey.add_owner": 0
@@ -164,16 +165,16 @@
     "api": {
       "status": "SUCCESS",
       "sha": "353c7e9",
-      "ageMin": 107,
+      "ageMin": 136,
       "lastGoodSha": "353c7e9",
-      "lastGoodAgeMin": 107
+      "lastGoodAgeMin": 136
     },
     "web": {
       "status": "SUCCESS",
       "sha": "353c7e9",
-      "ageMin": 107,
+      "ageMin": 136,
       "lastGoodSha": "353c7e9",
-      "lastGoodAgeMin": 107
+      "lastGoodAgeMin": 136
     }
   },
   "prRerun": {},
